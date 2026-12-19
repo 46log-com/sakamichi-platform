@@ -24,29 +24,7 @@ npm run preview
 
 ## 部署到 Cloudflare Pages
 
-### 方式1：通过 Cloudflare Dashboard
-
-1. 登录 Cloudflare Dashboard
-2. 进入 Pages 板块
-3. 创建新项目
-4. 连接 Git 仓库
-5. 配置构建设置：
-   - **构建命令**: `npm run build`
-   - **构建输出目录**: `dist`
-   - **Node 版本**: `22.12.0`
-
-### 方式2：使用 Wrangler CLI
-
-```bash
-# 安装 Wrangler
-npm install -g wrangler
-
-# 登录
-wrangler login
-
-# 部署
-wrangler pages deploy dist
-```
+合并到 `sakamichi-platform` 分支后，GitHub Actions 自动测试、构建并部署（`.github/workflows/deploy.yml`）。预览、回退和手动部署的规则见 [AGENTS.md](AGENTS.md)。
 
 ## Cloudflare Workers
 
