@@ -73458,61 +73458,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          136.9175487,
-          35.1872779
-        ]
-      },
-      "properties": {
-        "id": "mymaps:14Otcijw10dc-Fyu1P-q-BygLgiLK2sQ:43d3752a1fc631e35331",
-        "sourceKey": "mymaps:14Otcijw10dc-Fyu1P-q-BygLgiLK2sQ:43d3752a1fc631e35331",
-        "name": "天然酵母の食パン専門店つばめパン＆Milk 尼ヶ坂本店",
-        "category": "日向ちゃんねる関連",
-        "subcategory": "日向ちゃんねる関連",
-        "categoryColor": "#5BC2AE",
-        "address": "",
-        "sceneTitle": "天然酵母の食パン専門店つばめパン＆Milk 尼ヶ坂本店",
-        "sceneNote": "日向坂ちゃんねる 【名古屋遠征】あんこを愛する平岡海月が調べた名古屋のあんバターベスト3を紹介します【ほっぺ落ちました】 https://www.youtube.com/watch?v=IrCRiwpIMUs&t=20s",
-        "sourceLabel": "清水ひなた 日向坂46聖地マイマップ",
-        "sourceUrl": "https://www.google.com/maps/d/viewer?mid=14Otcijw10dc-Fyu1P-q-BygLgiLK2sQ",
-        "referenceUrl": "https://www.google.com/maps/d/viewer?mid=14Otcijw10dc-Fyu1P-q-BygLgiLK2sQ",
-        "tags": [
-          "日向坂46",
-          "日向ちゃんねる関連"
-        ],
-        "images": [
-          "/api/proxy-image?url=https%3A%2F%2Fmymaps.usercontent.google.com%2Fhostedimage%2Fm%2F%2A%2F3AAjQbR7KsZ1sUzxq8R4HN6qHbRJc0iRKvSl1TBN1QcUQF1_IYPggCi-hna9LKen9Y16BOjR4UOqEE00hnw4XiV2sNd9Jbh5t0-BP7MhATHM8ZAp77yu33-RDx391Zmpl5AH4SqneF-NFLPST0CWMroGwUHlTdUgtpC2kYUn9jL2zgLZcHavh-o-RbP6VjClTshec9O2jqYtyVyqHRdhPTEe7WD5zn8qZ-HDlAQwadJMJi2qZa4BctD1LOz1p0xI%3Ffife%3Ds16383"
-        ],
-        "members": [],
-        "source": {
-          "provider": "清水ひなた 日向坂46聖地マイマップ",
-          "url": "https://www.google.com/maps/d/viewer?mid=14Otcijw10dc-Fyu1P-q-BygLgiLK2sQ",
-          "mapId": "14Otcijw10dc-Fyu1P-q-BygLgiLK2sQ",
-          "layer": "日向ちゃんねる関連",
-          "tags": [
-            "日向坂46",
-            "日向ちゃんねる関連"
-          ],
-          "name": "天然酵母の食パン専門店つばめパン＆Milk 尼ヶ坂本店",
-          "group": "日向坂46"
-        },
-        "classification": {
-          "category": "日向ちゃんねる関連",
-          "subcategory": "日向ちゃんねる関連",
-          "method": "source-layer",
-          "status": "source"
-        },
-        "classificationCandidates": {
-          "members": [],
-          "projects": [],
-          "contentTypes": []
-        }
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           135.7592518,
           34.9842055
         ]
@@ -263752,6 +263697,61 @@
         "classification": {
           "category": "映画・ドラマ・TV番組・雑誌・新聞",
           "subcategory": "映画・ドラマ・TV番組・雑誌・新聞",
+          "method": "source-layer",
+          "status": "source"
+        },
+        "classificationCandidates": {
+          "members": [],
+          "projects": [],
+          "contentTypes": []
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          136.9175487,
+          35.1872779
+        ]
+      },
+      "properties": {
+        "id": "mymaps:14Otcijw10dc-Fyu1P-q-BygLgiLK2sQ:43d3752a1fc631e35331",
+        "sourceKey": "mymaps:14Otcijw10dc-Fyu1P-q-BygLgiLK2sQ:43d3752a1fc631e35331",
+        "name": "天然酵母の食パン専門店つばめパン＆Milk 尼ヶ坂本店",
+        "category": "日向ちゃんねる関連",
+        "subcategory": "日向ちゃんねる関連",
+        "categoryColor": "#5BC2AE",
+        "address": "",
+        "sceneTitle": "天然酵母の食パン専門店つばめパン＆Milk 尼ヶ坂本店",
+        "sceneNote": "日向坂ちゃんねる 【名古屋遠征】あんこを愛する平岡海月が調べた名古屋のあんバターベスト3を紹介します【ほっぺ落ちました】 https://www.youtube.com/watch?v=IrCRiwpIMUs&t=20s",
+        "sourceLabel": "清水ひなた 日向坂46聖地マイマップ",
+        "sourceUrl": "https://www.google.com/maps/d/viewer?mid=14Otcijw10dc-Fyu1P-q-BygLgiLK2sQ",
+        "referenceUrl": "https://www.google.com/maps/d/viewer?mid=14Otcijw10dc-Fyu1P-q-BygLgiLK2sQ",
+        "tags": [
+          "日向坂46",
+          "日向ちゃんねる関連"
+        ],
+        "images": [
+          "/api/proxy-image?url=https%3A%2F%2Fmymaps.usercontent.google.com%2Fhostedimage%2Fm%2F%2A%2F3AAjQbR7KsZ1sUzxq8R4HN6qHbRJc0iRKvSl1TBN1QcUQF1_IYPggCi-hna9LKen9Y16BOjR4UOqEE00hnw4XiV2sNd9Jbh5t0-BP7MhATHM8ZAp77yu33-RDx391Zmpl5AH4SqneF-NFLPST0CWMroGwUHlTdUgtpC2kYUn9jL2zgLZcHavh-o-RbP6VjClTshec9O2jqYtyVyqHRdhPTEe7WD5zn8qZ-HDlAQwadJMJi2qZa4BctD1LOz1p0xI%3Ffife%3Ds16383"
+        ],
+        "members": [],
+        "source": {
+          "provider": "清水ひなた 日向坂46聖地マイマップ",
+          "url": "https://www.google.com/maps/d/viewer?mid=14Otcijw10dc-Fyu1P-q-BygLgiLK2sQ",
+          "mapId": "14Otcijw10dc-Fyu1P-q-BygLgiLK2sQ",
+          "layer": "日向ちゃんねる関連",
+          "tags": [
+            "日向坂46",
+            "日向ちゃんねる関連"
+          ],
+          "name": "天然酵母の食パン専門店つばめパン＆Milk 尼ヶ坂本店",
+          "group": "日向坂46"
+        },
+        "classification": {
+          "category": "日向ちゃんねる関連",
+          "subcategory": "日向ちゃんねる関連",
           "method": "source-layer",
           "status": "source"
         },
