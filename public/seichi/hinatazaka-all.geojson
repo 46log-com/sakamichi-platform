@@ -62001,61 +62001,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          139.7862639,
-          35.6757774
-        ]
-      },
-      "properties": {
-        "id": "mymaps:14Otcijw10dc-Fyu1P-q-BygLgiLK2sQ:0b253ce263e650b64eeb",
-        "sourceKey": "mymaps:14Otcijw10dc-Fyu1P-q-BygLgiLK2sQ:0b253ce263e650b64eeb",
-        "name": "スタジオフロード",
-        "category": "写真集関連",
-        "subcategory": "写真集関連",
-        "categoryColor": "#5BC2AE",
-        "address": "",
-        "sceneTitle": "スタジオフロード",
-        "sceneNote": "藤嶌果歩1st写真集『果実の歩幅』 SNS企画の撮影地 https://x.com/kahorin1st/status/2063788098941779998",
-        "sourceLabel": "清水ひなた 日向坂46聖地マイマップ",
-        "sourceUrl": "https://www.google.com/maps/d/viewer?mid=14Otcijw10dc-Fyu1P-q-BygLgiLK2sQ",
-        "referenceUrl": "https://www.google.com/maps/d/viewer?mid=14Otcijw10dc-Fyu1P-q-BygLgiLK2sQ",
-        "tags": [
-          "日向坂46",
-          "写真集関連"
-        ],
-        "images": [
-          "/api/proxy-image?url=https%3A%2F%2Fmymaps.usercontent.google.com%2Fhostedimage%2Fm%2F%2A%2F3AAjQbR7LFt8z3amJjM8DGHG7wPtuftcnhHyDLsJ3Rai7BBn3tKtCngAHs_rQlN1adta6U8qHVs9ppXe8gVak7oyjN5sQFMvxbbe6j6ndV7jKOYEjDqvgTtselPL5hU8XjGHQA4pqTB9ti4iq02m0nS-y-0EWWvV08N7fFIQ5JajbDo4GlFwJgdWFk-7x8f8Tvchr0kfcyEC7VhAGg_7R4Cns4cT8Ovfe3taCFj_flDmkAYLPxMU10jDY_jSE4J0%3Ffife%3Ds16383"
-        ],
-        "members": [],
-        "source": {
-          "provider": "清水ひなた 日向坂46聖地マイマップ",
-          "url": "https://www.google.com/maps/d/viewer?mid=14Otcijw10dc-Fyu1P-q-BygLgiLK2sQ",
-          "mapId": "14Otcijw10dc-Fyu1P-q-BygLgiLK2sQ",
-          "layer": "写真集関連",
-          "tags": [
-            "日向坂46",
-            "写真集関連"
-          ],
-          "name": "スタジオフロード",
-          "group": "日向坂46"
-        },
-        "classification": {
-          "category": "写真集関連",
-          "subcategory": "写真集関連",
-          "method": "source-layer",
-          "status": "source"
-        },
-        "classificationCandidates": {
-          "members": [],
-          "projects": [],
-          "contentTypes": []
-        }
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           139.7861841,
           35.6757657
         ]
@@ -62146,226 +62091,6 @@
             "写真集関連"
           ],
           "name": "札幌市時計台",
-          "group": "日向坂46"
-        },
-        "classification": {
-          "category": "写真集関連",
-          "subcategory": "写真集関連",
-          "method": "source-layer",
-          "status": "source"
-        },
-        "classificationCandidates": {
-          "members": [],
-          "projects": [],
-          "contentTypes": []
-        }
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          139.7863688,
-          35.6757302
-        ]
-      },
-      "properties": {
-        "id": "mymaps:14Otcijw10dc-Fyu1P-q-BygLgiLK2sQ:ea325176f597ab32ab52",
-        "sourceKey": "mymaps:14Otcijw10dc-Fyu1P-q-BygLgiLK2sQ:c4e5b17d6d3465c26474",
-        "name": "中央区立新川公園(3)",
-        "category": "写真集関連",
-        "subcategory": "写真集関連",
-        "categoryColor": "#5BC2AE",
-        "address": "",
-        "sceneTitle": "中央区立新川公園(3)",
-        "sceneNote": "藤嶌果歩1st写真集『果実の歩幅』 写真集発売まであと42日の撮影地 https://x.com/kahorin1st/status/2069223915965022281",
-        "sourceLabel": "清水ひなた 日向坂46聖地マイマップ",
-        "sourceUrl": "https://www.google.com/maps/d/viewer?mid=14Otcijw10dc-Fyu1P-q-BygLgiLK2sQ",
-        "referenceUrl": "https://www.google.com/maps/d/viewer?mid=14Otcijw10dc-Fyu1P-q-BygLgiLK2sQ",
-        "tags": [
-          "日向坂46",
-          "写真集関連"
-        ],
-        "images": [
-          "/api/proxy-image?url=https%3A%2F%2Fmymaps.usercontent.google.com%2Fhostedimage%2Fm%2F%2A%2F3AAjQbR7I7xYhz0F3YJtzTUz3O__kRTqoJxp8bj_LlcSEijVLdJAxfQDT9bzePfH2PT-u_HYMk3eOkOXnzsUCy_CPRIUruseWgjvdfATVXVNYfRu7BMBGUc4M9gROZe5teF8hX6SyBbIv2VOBgzSG9crCb1gnmDl-rHLJBkxKVv0EmcurWFcU5Q0VVIcfKzA5ROcmc4DUDmFAzgfV1Azikfqa5l5zksOSovs3pJHUlD6Xpc8X4xmxDddzDLsa_U8%3Ffife%3Ds16383"
-        ],
-        "members": [],
-        "source": {
-          "provider": "清水ひなた 日向坂46聖地マイマップ",
-          "url": "https://www.google.com/maps/d/viewer?mid=14Otcijw10dc-Fyu1P-q-BygLgiLK2sQ",
-          "mapId": "14Otcijw10dc-Fyu1P-q-BygLgiLK2sQ",
-          "layer": "写真集関連",
-          "tags": [
-            "日向坂46",
-            "写真集関連"
-          ],
-          "name": "中央区立新川公園(3)",
-          "group": "日向坂46"
-        },
-        "classification": {
-          "category": "写真集関連",
-          "subcategory": "写真集関連",
-          "method": "source-layer",
-          "status": "source"
-        },
-        "classificationCandidates": {
-          "members": [],
-          "projects": [],
-          "contentTypes": []
-        }
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          139.7863876,
-          35.675752
-        ]
-      },
-      "properties": {
-        "id": "mymaps:14Otcijw10dc-Fyu1P-q-BygLgiLK2sQ:c05182eff714680e8564",
-        "sourceKey": "mymaps:14Otcijw10dc-Fyu1P-q-BygLgiLK2sQ:623ae0e360c296716b46",
-        "name": "中央区立新川公園(4)",
-        "category": "写真集関連",
-        "subcategory": "写真集関連",
-        "categoryColor": "#5BC2AE",
-        "address": "",
-        "sceneTitle": "中央区立新川公園(4)",
-        "sceneNote": "藤嶌果歩1st写真集『果実の歩幅』 写真集発売まであと38日の撮影地 https://x.com/kahorin1st/status/2070673466744037677",
-        "sourceLabel": "清水ひなた 日向坂46聖地マイマップ",
-        "sourceUrl": "https://www.google.com/maps/d/viewer?mid=14Otcijw10dc-Fyu1P-q-BygLgiLK2sQ",
-        "referenceUrl": "https://www.google.com/maps/d/viewer?mid=14Otcijw10dc-Fyu1P-q-BygLgiLK2sQ",
-        "tags": [
-          "日向坂46",
-          "写真集関連"
-        ],
-        "images": [
-          "/api/proxy-image?url=https%3A%2F%2Fmymaps.usercontent.google.com%2Fhostedimage%2Fm%2F%2A%2F3AAjQbR6WAzj9VtweCHJxGtWf00IkpkPcEgUz77Onj8Cu7kOU0MShXoi103Q4jwU2MFsmzjwzP6IxAGsuY2NZ8Th9SejgzHlX_dKK1BrA6nVMnMir-TXKcyP3oe1JBo-BfMpdscwGJ_n3gtQa3V3GstwrrQsHvh39Smp6ZLOhMe2c62_G9I010aHmcw5GH87wsGf4zhXYcaMtFy1WkSejviT9m-x8fMBU_LN9xpuMaSufgxpIOck0BCJHovP4XJM%3Ffife%3Ds16383"
-        ],
-        "members": [],
-        "source": {
-          "provider": "清水ひなた 日向坂46聖地マイマップ",
-          "url": "https://www.google.com/maps/d/viewer?mid=14Otcijw10dc-Fyu1P-q-BygLgiLK2sQ",
-          "mapId": "14Otcijw10dc-Fyu1P-q-BygLgiLK2sQ",
-          "layer": "写真集関連",
-          "tags": [
-            "日向坂46",
-            "写真集関連"
-          ],
-          "name": "中央区立新川公園(4)",
-          "group": "日向坂46"
-        },
-        "classification": {
-          "category": "写真集関連",
-          "subcategory": "写真集関連",
-          "method": "source-layer",
-          "status": "source"
-        },
-        "classificationCandidates": {
-          "members": [],
-          "projects": [],
-          "contentTypes": []
-        }
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          139.7864422,
-          35.675913
-        ]
-      },
-      "properties": {
-        "id": "mymaps:14Otcijw10dc-Fyu1P-q-BygLgiLK2sQ:c71f45d1a2312d420724",
-        "sourceKey": "mymaps:14Otcijw10dc-Fyu1P-q-BygLgiLK2sQ:8b8098fd7803f257e37d",
-        "name": "中央区立新川公園(5)",
-        "category": "写真集関連",
-        "subcategory": "写真集関連",
-        "categoryColor": "#5BC2AE",
-        "address": "",
-        "sceneTitle": "中央区立新川公園(5)",
-        "sceneNote": "藤嶌果歩1st写真集『果実の歩幅』 写真集発売まであと34日の撮影地 https://x.com/kahorin1st/status/2072123028197323136",
-        "sourceLabel": "清水ひなた 日向坂46聖地マイマップ",
-        "sourceUrl": "https://www.google.com/maps/d/viewer?mid=14Otcijw10dc-Fyu1P-q-BygLgiLK2sQ",
-        "referenceUrl": "https://www.google.com/maps/d/viewer?mid=14Otcijw10dc-Fyu1P-q-BygLgiLK2sQ",
-        "tags": [
-          "日向坂46",
-          "写真集関連"
-        ],
-        "images": [
-          "/api/proxy-image?url=https%3A%2F%2Fmymaps.usercontent.google.com%2Fhostedimage%2Fm%2F%2A%2F3AAjQbR51jrSsyYuOsAv1xRzTaKAi8-j1mkWfmfL9ysRiBig2uHh_rbnqHgSYyrhzWnhxhpdanivke-vOKXAxhRpbwkcSvBsnUhsloqBOaOCQ7VmXoClYAG4n2DF4gPBHxnYLclNU77PYWKXQxZe4LtPK24bJ6eIZGEm6J9guqTcSegOMpt8QSLz-bmV6SdYg5ZYYyAZnoI_fcSCSBG-kInBxT1rd7tmTq4uLGw5GWNjfySQwxa0Pk44JkEqSEgA%3Ffife%3Ds16383"
-        ],
-        "members": [],
-        "source": {
-          "provider": "清水ひなた 日向坂46聖地マイマップ",
-          "url": "https://www.google.com/maps/d/viewer?mid=14Otcijw10dc-Fyu1P-q-BygLgiLK2sQ",
-          "mapId": "14Otcijw10dc-Fyu1P-q-BygLgiLK2sQ",
-          "layer": "写真集関連",
-          "tags": [
-            "日向坂46",
-            "写真集関連"
-          ],
-          "name": "中央区立新川公園(5)",
-          "group": "日向坂46"
-        },
-        "classification": {
-          "category": "写真集関連",
-          "subcategory": "写真集関連",
-          "method": "source-layer",
-          "status": "source"
-        },
-        "classificationCandidates": {
-          "members": [],
-          "projects": [],
-          "contentTypes": []
-        }
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          139.7866139,
-          35.6761864
-        ]
-      },
-      "properties": {
-        "id": "mymaps:14Otcijw10dc-Fyu1P-q-BygLgiLK2sQ:b1773b2527d8cffcd5ba",
-        "sourceKey": "mymaps:14Otcijw10dc-Fyu1P-q-BygLgiLK2sQ:c9a50fece84a0997c045",
-        "name": "中央区立新川公園(6)",
-        "category": "写真集関連",
-        "subcategory": "写真集関連",
-        "categoryColor": "#5BC2AE",
-        "address": "",
-        "sceneTitle": "中央区立新川公園(6)",
-        "sceneNote": "藤嶌果歩1st写真集『果実の歩幅』 写真集発売まであと26日の撮影地 https://x.com/kahorin1st/status/2075022121324236909",
-        "sourceLabel": "清水ひなた 日向坂46聖地マイマップ",
-        "sourceUrl": "https://www.google.com/maps/d/viewer?mid=14Otcijw10dc-Fyu1P-q-BygLgiLK2sQ",
-        "referenceUrl": "https://www.google.com/maps/d/viewer?mid=14Otcijw10dc-Fyu1P-q-BygLgiLK2sQ",
-        "tags": [
-          "日向坂46",
-          "写真集関連"
-        ],
-        "images": [
-          "/api/proxy-image?url=https%3A%2F%2Fmymaps.usercontent.google.com%2Fhostedimage%2Fm%2F%2A%2F3AAjQbR6Elvc_M5W6E3ihpYkqQVFJ9R4J-flrV1Pf8DYf2hjoWWlA9Ex4j5TQiR_Yy6Muca7s3crQ_TFdoRHei_5l1qZZdW5nTEY1pvLqrJVmeBuM_om2oQLOfAi71algfsdnb8X7nrFjE5AbS-NrqcR7IVXsnBbWymx2Ycb4mhVcl2UDi8c_VovgjrRjPfdI5Kdj9YM7eLczWxOx16scOIamdp1renZH_S0UOUL46ZSY4TjQM9iY_O_7cjbqyvs%3Ffife%3Ds16383"
-        ],
-        "members": [],
-        "source": {
-          "provider": "清水ひなた 日向坂46聖地マイマップ",
-          "url": "https://www.google.com/maps/d/viewer?mid=14Otcijw10dc-Fyu1P-q-BygLgiLK2sQ",
-          "mapId": "14Otcijw10dc-Fyu1P-q-BygLgiLK2sQ",
-          "layer": "写真集関連",
-          "tags": [
-            "日向坂46",
-            "写真集関連"
-          ],
-          "name": "中央区立新川公園(6)",
           "group": "日向坂46"
         },
         "classification": {
@@ -157985,66 +157710,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          139.7862639,
-          35.6757774
-        ]
-      },
-      "properties": {
-        "id": "mymaps:14Otcijw10dc-Fyu1P-q-BygLgiLK2sQ:05697966476e09beefc2",
-        "sourceKey": "mymaps:14Otcijw10dc-Fyu1P-q-BygLgiLK2sQ:05697966476e09beefc2",
-        "name": "STUDIO FROD",
-        "category": "映画・ドラマ・TV番組・雑誌・新聞",
-        "subcategory": "映画・ドラマ・TV番組・雑誌・新聞",
-        "categoryColor": "#5BC2AE",
-        "address": "",
-        "sceneTitle": "STUDIO FROD",
-        "sceneNote": "2018.12.26発売「FLASHスペシャルグラビアBEST」2019新年号 齊藤京子ソログラビア撮影場所。",
-        "sourceLabel": "清水ひなた 日向坂46聖地マイマップ",
-        "sourceUrl": "https://www.google.com/maps/d/viewer?mid=14Otcijw10dc-Fyu1P-q-BygLgiLK2sQ",
-        "referenceUrl": "https://www.google.com/maps/d/viewer?mid=14Otcijw10dc-Fyu1P-q-BygLgiLK2sQ",
-        "tags": [
-          "日向坂46",
-          "映画・ドラマ・TV番組・雑誌・新聞"
-        ],
-        "images": [
-          "/api/proxy-image?url=https%3A%2F%2Fmymaps.usercontent.google.com%2Fhostedimage%2Fm%2F%2A%2F3ABkJAZg-Xx95rxfLE6I-pBQ7v0D4bm-IqMGC9cf9uqunA-tLnXeU6lI1c4Ar7Tk0vJrc8jsGGSjWSQsNbnVN9UyoFoQZyPtSS06vQVTYqAj2mf8NaAZ7qdYwfqNl1eCTrBlkQuKxmt_PunziCNUn_0Qorx1hEzB1LT8xwc6tfUOV1PoHF4O6R3YXgSJkOQ2Hf7388Y0gUBqMJnqOUe2IOpB1A8J7dzuSpVsmdVr0pyM5JvHA9nDfTUKVx-5m6ZQ%3Ffife%3Ds16383",
-          "/api/proxy-image?url=https%3A%2F%2Fmymaps.usercontent.google.com%2Fhostedimage%2Fm%2F%2A%2F3ABkJAZhUYxm-Kq-jIEMYgZHBFDQBLMJ5EKhTkESSrQJR5tASQpCuvNG3P585ZIOx0vtDYSc715_WWeXzsu3Zl_awr0URsHpWZv24LOj2Gle-WZ5-G3AcMAucnqLngcRGvHz72wDwx4X2Dui97a0faGVQCc1lPZJ1fSEnJGe1gsy_HJ0aVxSrMrqh1qGR-XypDPV_BXob55LRw34ZNBAPpJToZM7-dgV8dzHpuo4SikUTTcwYnnpEMIVVuMorY6w%3Ffife%3Ds16383",
-          "/api/proxy-image?url=https%3A%2F%2Fmymaps.usercontent.google.com%2Fhostedimage%2Fm%2F%2A%2F3ABkJAZi9kLls7sM1W2uFgsMnJrAeTL_tLE9IoowGGzT7RwRYR3FEjPvzUA9zmW1otCm5KxGFpoiFzlI5KC4vyixcsBez1MOMhJySnY5vXGcrCVqCuGN_zf9Noga5HhTUK-rl9WsLNtydCGIcewY97GR-FVrLiPA3xN6KoNYMKQjIDtUydw4FdBqM1x1azn2-GHfQ11iu9XJFzcOawjgcjpPp-qjYfGumKJgVXpbH01kYRXo0MYshanSKZk9Zyno%3Ffife%3Ds16383",
-          "/api/proxy-image?url=https%3A%2F%2Fmymaps.usercontent.google.com%2Fhostedimage%2Fm%2F%2A%2F3ABkJAZhzLog6iDTBRNpNCYNMrJP2_i2plt6yh4wAEC4vn27bUdFPN_KGHG28zrvNbhDkcOaPU_1YVlGkAIL9jK7Kzhdx4UruGR1dOov21TKqzsQnnwzMS1pbeCDHksYbOVp_36JlzhVRi9OHZakbJ7HG1D_TaXlcJC990EE7RVpTH0YIDzjfdApMw3XAMjzBBTmMT5Jy0d5t6FQUeKEtB5pS_naL6aJ4HIwb9Tz0E6poAkxM-2kP68Vkubc7Hpk%3Ffife%3Ds16383",
-          "/api/proxy-image?url=https%3A%2F%2Fmymaps.usercontent.google.com%2Fhostedimage%2Fm%2F%2A%2F3ABkJAZjG_ZmfcTj6AezoJYel9MwoTjBGUEGxLDnc0izt9K_I1yrZNalj0GN7KVa7rn5PjqceE3GUhDYC5kr5N134yIjfe-RbSUl-PRBIfKuwHzePKNNZSvdtXNgrp1a-H1TR9g4wlbvg5oT6XsAGyGXYGEY9KTz0NvnGoOC0cXvH0C9GxqUZIF9m89l3Ejl3dbe8GNppgUCco4ZmaIH3hTKS_y5qI9JyI6K9pMCosJeOKvZT89_khlS5GgJI0Ds%3Ffife%3Ds16383",
-          "/api/proxy-image?url=https%3A%2F%2Fmymaps.usercontent.google.com%2Fhostedimage%2Fm%2F%2A%2F3ABkJAZiocmaMx7jDnjDBidBFZbtnLgZvWImVAs3TNdBu1E-kWeZiEZABufIflVZczZrWaSPjaTaF5S7vZbzDEmGQ0nMFxI-JpVL5k8hZGJiQ9Vd1h9cA1mUBlhnYXEl0OVfAIwLGidRKmE34M3bLddMtaSVbMSgV5-lqmu-Kf7GqofsAJ5lDDBo5OJM9cP5_R5R7WU6siHxpWnNG-A4YYnkLKaTOXOsh1ahcP_hBUCcGtDXoL0deuWRaDq0hUsc%3Ffife%3Ds16383"
-        ],
-        "members": [],
-        "source": {
-          "provider": "清水ひなた 日向坂46聖地マイマップ",
-          "url": "https://www.google.com/maps/d/viewer?mid=14Otcijw10dc-Fyu1P-q-BygLgiLK2sQ",
-          "mapId": "14Otcijw10dc-Fyu1P-q-BygLgiLK2sQ",
-          "layer": "映画・ドラマ・TV番組・雑誌・新聞",
-          "tags": [
-            "日向坂46",
-            "映画・ドラマ・TV番組・雑誌・新聞"
-          ],
-          "name": "STUDIO FROD",
-          "group": "日向坂46"
-        },
-        "classification": {
-          "category": "映画・ドラマ・TV番組・雑誌・新聞",
-          "subcategory": "映画・ドラマ・TV番組・雑誌・新聞",
-          "method": "source-layer",
-          "status": "source"
-        },
-        "classificationCandidates": {
-          "members": [],
-          "projects": [],
-          "contentTypes": []
-        }
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           139.7005596,
           35.659482
         ]
@@ -159733,75 +159398,6 @@
             "映画・ドラマ・TV番組・雑誌・新聞"
           ],
           "name": "相模湖発電所のモニュメント",
-          "group": "日向坂46"
-        },
-        "classification": {
-          "category": "映画・ドラマ・TV番組・雑誌・新聞",
-          "subcategory": "映画・ドラマ・TV番組・雑誌・新聞",
-          "method": "source-layer",
-          "status": "source"
-        },
-        "classificationCandidates": {
-          "members": [],
-          "projects": [],
-          "contentTypes": []
-        }
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          139.7862438,
-          35.6757769
-        ]
-      },
-      "properties": {
-        "id": "mymaps:14Otcijw10dc-Fyu1P-q-BygLgiLK2sQ:8a01fc95d19fdd2a3f3b",
-        "sourceKey": "mymaps:14Otcijw10dc-Fyu1P-q-BygLgiLK2sQ:8a01fc95d19fdd2a3f3b",
-        "name": "STUDIO FROD",
-        "category": "映画・ドラマ・TV番組・雑誌・新聞",
-        "subcategory": "映画・ドラマ・TV番組・雑誌・新聞",
-        "categoryColor": "#5BC2AE",
-        "address": "",
-        "sceneTitle": "STUDIO FROD",
-        "sceneNote": "2019.12.26発売「FLASHスペシャルグラビアBEST」2020年新年号 加藤史帆、齊藤京子、小坂菜緒のグラビア撮影場所。2Fと４Fを使用。",
-        "sourceLabel": "清水ひなた 日向坂46聖地マイマップ",
-        "sourceUrl": "https://www.google.com/maps/d/viewer?mid=14Otcijw10dc-Fyu1P-q-BygLgiLK2sQ",
-        "referenceUrl": "https://www.google.com/maps/d/viewer?mid=14Otcijw10dc-Fyu1P-q-BygLgiLK2sQ",
-        "tags": [
-          "日向坂46",
-          "映画・ドラマ・TV番組・雑誌・新聞"
-        ],
-        "images": [
-          "/api/proxy-image?url=https%3A%2F%2Fmymaps.usercontent.google.com%2Fhostedimage%2Fm%2F%2A%2F3ABkJAZi3KLy8br6RjQf4sC3GNSrhNOcg-U__F5XU5t4ndvGfWij2iyGN40T936wIVFgq7q_wp_cMOhUi_PluZ_PucXJUsAsV2ci-1YvBbLjco2qXZZtFQK1ZucO0v7WyMFbYeVphHBHGMnOSGlBTtGDHTmGtqSViXy1sgkLjzi28Vh6Voyv-KSComrOLlgNKmesITTuqkWBaKA1N4GGa-VPKsBy0QbgqAAGGmBzMQbZOU_iD3dznfjS5pYTNdiI%3Ffife%3Ds16383",
-          "/api/proxy-image?url=https%3A%2F%2Fmymaps.usercontent.google.com%2Fhostedimage%2Fm%2F%2A%2F3ABkJAZg_pOgGwUxOglXEwHpzkaYC4YR6PyU9UkcZ9Jkj6mGEIpM3zGhmjwbHzPws1vIUF8FHUsqvZI2VGb6a0zosumzRUMBMMctR4TEcaNPurQrUOUo-UW_Wsi0Z4BdLg_QL6iVJvz8JhnEUQKiT4vLRzpHBl6YaHImNFhIn6yTxiQeZpzaC7EDuqU8URxKgG8-DELp3G0GPvbYV1B1_BcbpWoqxaMhvEhMihsue1T5mjoxvUWCGIL-wVhb5n-Q%3Ffife%3Ds16383",
-          "/api/proxy-image?url=https%3A%2F%2Fmymaps.usercontent.google.com%2Fhostedimage%2Fm%2F%2A%2F3ABkJAZivqHhGf-NhgSFL8ax7qWRM4kgOxsIcc-zLyAnCdQqh0A5kw45H3x7mdzLSU01dYQAyMa3f6Gqb4RXEK6h2zCZ87Ao_6g2Wmr630fBD59t76ecF_D-YugcW8zMVHXklpCN1n1BzRga0KwVAmDDngwowGSNwk9COIvoP04QQwVJCNU5GlARlJmXPXpoDIur-XdiBCw-FvWfmfL4LfhA8113OdQtWjlc690WVXG6lwKYVPiCFjPoXaiHzBio%3Ffife%3Ds16383",
-          "/api/proxy-image?url=https%3A%2F%2Fmymaps.usercontent.google.com%2Fhostedimage%2Fm%2F%2A%2F3ABkJAZhhJHrSaxjGQg-KOxFnJlKXtjLUOjbbfhDY0Bq7jiqSwcrSTbnilLARunEg6DU2EKK-7k-VRiuRGhAl6zuwSr8nAHeFCgJN1PLPj4VN9Cui3Tf2xyA91DaaFu21-auRmTR_U7ZywtOQJ8EujKcPzVwkz-i04aLO12rwXIqS208p1lih9BSBYCT3n31teUD6UIe6oF82z32YHPcuGnfNJhlXM4HFJqlW_E1mOtZu9lI2Gmo3t8Aq1ZaPLYU%3Ffife%3Ds16383",
-          "/api/proxy-image?url=https%3A%2F%2Fmymaps.usercontent.google.com%2Fhostedimage%2Fm%2F%2A%2F3ABkJAZjyvvd6Xalm1DUnd4fv_PAVb2qBsN9eTbwKake9u31k84vsOzoguZKAEU0gxnot-zqclazJym11B1KLgqQQMRH08P7-L5u8ATX1eBe7EpDbqrJK2jBybl72wqT6xuORKlrvkLREGPS0WCAfjABlcee65kg_kGRPESRgTVB17rjEBE3cfZWZfQqgj4zX2rVUyrEyHR54M7Pv5FmGrEFjX7UNDeguahKbPlthwUR2Y_3O_-iCWkhSzAQChow%3Ffife%3Ds16383",
-          "/api/proxy-image?url=https%3A%2F%2Fmymaps.usercontent.google.com%2Fhostedimage%2Fm%2F%2A%2F3ABkJAZiVP5M2hoqIS0hfi4WDCLRELRF58vwvdPKtJveTynCoScWk4rEc6zPliTuIPyUFXR0MSGmeer2myOJaQfubpfqTM333fkiSX6VrjNRkpEy9ALsJCuYdK8kXcAXot-sg07RRxv3NtnMMRnVgP1WslZGZmQkeGwlx-WRdxS4bRPJSu8I5IKVoBuANKQQpA2SFcCfiJdu_vi1YKObr7cS61g4xt-qPNqe1AIFhfCl_8e1FxW3dWps3l7QmVLc%3Ffife%3Ds16383",
-          "/api/proxy-image?url=https%3A%2F%2Fmymaps.usercontent.google.com%2Fhostedimage%2Fm%2F%2A%2F3ABkJAZhjX8PUgEcGw26AlA08QgFgQN1Xczdck9kRZafQVa8DlP9DAd7AhrnbZHjN5X4AHFAZwzXIJps-XRYKESmf5nSGkO-CXy4xPU7EQ6p3pKhZ0kShJj8y8YprL662Z8CAmbGbqLJdjsCo1bm-0Gm-a0LmXx8sEuaPTgNG7qkC9L4f1dGLU8uyQbXIwR5tJn5Hp_ZdJ6-ctHw7Xc3hJf7pty9yQnyRYqkuPIHY2a7nN8MVQdx20_sjCzE1VSA%3Ffife%3Ds16383",
-          "/api/proxy-image?url=https%3A%2F%2Fmymaps.usercontent.google.com%2Fhostedimage%2Fm%2F%2A%2F3ABkJAZh0CDLmrFyBSt6YC1scZ7N_JOi7GJt_XnyX0O1YDuaoUP1AOt3yjtbFfKUxzDEonvLjEgRRNmgdGwgoNTacG-7dD4PWHWPYOjNh2ijb_bSD4uUDPzN-p07YMzQiwct_NuAloQdcpBFYfd6uuRYm2zangOxNiI_ZW_K0xQQyaykvS4qp9LJbXsQMobCkAFb5GdbUfnvF2rzxGuZzL5b_tkZfQPJ2B2_YtEYfPZ2YOLA9N170z6gp3FE71Hk%3Ffife%3Ds16383",
-          "/api/proxy-image?url=https%3A%2F%2Fmymaps.usercontent.google.com%2Fhostedimage%2Fm%2F%2A%2F3ABkJAZiuoyviM3NVe86gxhEfsRMBLO1DNFYyt7VYoYmlebw48tz0B3EKoAinKS1yU3hBdbZAC-xFi7KHfdO_Winwb_lduAPjybv6Qrh_6v0CVKqPnsVT862O6h2AKx2lxtTUAjn1j5fb3fkzFgBtGYueBGa7v7gWlC5UGOe_gjTCcNtib47KeaQl5xK_zOVW1Pq6nVonJDgstx_ZO-ZuKfKZv6xALlocSrT2Bhnu9TnkIEgNnVo6i46QXye8zTM%3Ffife%3Ds16383",
-          "/api/proxy-image?url=https%3A%2F%2Fmymaps.usercontent.google.com%2Fhostedimage%2Fm%2F%2A%2F3ABkJAZhRRMK6-7Gb11vxWRcpy_o8YXSFzLe9LIW7PuHmTFGRpx9K3swVhlrfWtCLjde1lnv_Wiq0HLcyrnsv8V5qjnBlyBTnmm3x4FlhPtiytNG2Se3GpCCPsZNQZb8QEEkB4ctN3gZY-BuudqfoFYnY1zAKFC71taNbVMlZRsgzTmdD8XN1-c5cK6dauWUqwrI4lD5kDgvuf-fKIaDGb3e9-CXcSX17gxU92o9RIM6bKqK5dG5h1756HbCNXuw%3Ffife%3Ds16383",
-          "/api/proxy-image?url=https%3A%2F%2Fmymaps.usercontent.google.com%2Fhostedimage%2Fm%2F%2A%2F3ABkJAZj6aHyAMkqXE_RN28bFTRzsA_Kev7k47hTOG01ZhKDY9SH5Y7MYMtigfsHIgSEeMEHrFHv0XGArfoMbkB9l-Qd3biwfJa_rtVoqxuaOFDZxgSEKy-JbtEyj3iZY9KGUHdGlr2XnTtsQj6Xk1rWFAizUL3e5d_FClfPTmUnUl1WoK8zlXHcRn5I_SgFtGt981-9UfPafnPfmyqajWFJUdQoOLAjF4b_gImhdeOogIFjiBE5y42_7-T_Gk7s%3Ffife%3Ds16383",
-          "/api/proxy-image?url=https%3A%2F%2Fmymaps.usercontent.google.com%2Fhostedimage%2Fm%2F%2A%2F3ABkJAZjD6yQHiyaILA33pH5pKTAn6HVNNsOI71MoFk82xiKX9FTkqg4Gazwg7F2L715qBdQCnXlUCA6Rb8yJrT3fIYddX-bDMozVu-Gb2DtRF_O77S98UIf_XY8CckMZTlL5OImuSYwDIPKs60f76wabo-MFE5db7gFQHjsvxcnuIYu9izU5UvZVqhlmJFCx2_v6rKNAas-jRGCh5pJ_wLWYqMujFkU5s40BJPpqPu7KHu1nOe02Podb0mPoXHo%3Ffife%3Ds16383",
-          "/api/proxy-image?url=https%3A%2F%2Fmymaps.usercontent.google.com%2Fhostedimage%2Fm%2F%2A%2F3ABkJAZgZdooc48QZkAs83WiuZbXyciXGoLd01dMgKvXMzY-ul3H2fRCNAifVF4Y6sdZZFV7Cbz60dHaRxRCogy8ESRA7GM_zUOxomXYvCk2JFKeo3duagCIquIxQ5nnpKSksp0HHa_ZLFtqY20WT6e-HNqoRuha18S1g3eF7QWSgMoPpaUJ-tzkzcdO740cuOBMw-UVj3V1n1w69PFh4X4p4zQOWKWKse8MA-BFVkPwWTjaX92kkEH6iP6YyOlc%3Ffife%3Ds16383",
-          "/api/proxy-image?url=https%3A%2F%2Fmymaps.usercontent.google.com%2Fhostedimage%2Fm%2F%2A%2F3ABkJAZixIS46-vhlLEiWHQ04P_Xwo-sbcRBxnYXiLVi65u1FuW62g7hprQouVmDZAmVatyKZyUacsS2rV6IrdZfrHhQh6enOJPyPMuDvBcs37qMxiwQDP7Y8eimK5HNhTwZX6ydmQWXmh0tRoV7xpkgJ6D8nYrG7TfqB8f7uX6gJefsHfebneMWeSAU6RPDXEMiwo4cAuerJsZWjpwdCuwJlMn9_EsOtVvsbDL9mjx0cTsn0F22_NlxiTvHx_j8%3Ffife%3Ds16383",
-          "/api/proxy-image?url=https%3A%2F%2Fmymaps.usercontent.google.com%2Fhostedimage%2Fm%2F%2A%2F3ABkJAZgQGWGvlreoCrm9uXfMeDUxPhwSBcMTDIAeKt3tP2TrRmE8rg4aD9rVKheKl-SQZwKxcR2TlzdeVMCBV-vlre0nobTxenD3Lg9_qTwX-8OfnKGwPoe1c60t52pWbuk4OMIF_d7sl5Iz7eXh4njlSf13MkWbqgcqZSFQyOACCOlddhyFiGgFI4vEYXSBfEm8yGQSw0RR2p6ebWR1rDCROk5NXUo2lb3EZIDcs_cWYEX47vlCx1u-zjsmRqM%3Ffife%3Ds16383"
-        ],
-        "members": [],
-        "source": {
-          "provider": "清水ひなた 日向坂46聖地マイマップ",
-          "url": "https://www.google.com/maps/d/viewer?mid=14Otcijw10dc-Fyu1P-q-BygLgiLK2sQ",
-          "mapId": "14Otcijw10dc-Fyu1P-q-BygLgiLK2sQ",
-          "layer": "映画・ドラマ・TV番組・雑誌・新聞",
-          "tags": [
-            "日向坂46",
-            "映画・ドラマ・TV番組・雑誌・新聞"
-          ],
-          "name": "STUDIO FROD",
           "group": "日向坂46"
         },
         "classification": {
@@ -168481,6 +168077,66 @@
             "映画・ドラマ・TV番組・雑誌・新聞"
           ],
           "name": "Rapture Studio(2)",
+          "group": "日向坂46"
+        },
+        "classification": {
+          "category": "映画・ドラマ・TV番組・雑誌・新聞",
+          "subcategory": "映画・ドラマ・TV番組・雑誌・新聞",
+          "method": "source-layer",
+          "status": "source"
+        },
+        "classificationCandidates": {
+          "members": [],
+          "projects": [],
+          "contentTypes": []
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          139.7638502,
+          35.6796253
+        ]
+      },
+      "properties": {
+        "id": "mymaps:14Otcijw10dc-Fyu1P-q-BygLgiLK2sQ:7f72807baeacf2c8c0fe",
+        "sourceKey": "mymaps:14Otcijw10dc-Fyu1P-q-BygLgiLK2sQ:7f72807baeacf2c8c0fe",
+        "name": "Sky Hop Bus Tokyo (Hop on & Hop off)",
+        "category": "映画・ドラマ・TV番組・雑誌・新聞",
+        "subcategory": "映画・ドラマ・TV番組・雑誌・新聞",
+        "categoryColor": "#5BC2AE",
+        "address": "",
+        "sceneTitle": "Sky Hop Bus Tokyo (Hop on & Hop off)",
+        "sceneNote": "2023.08.04 O.A.のひなたアカデミー#1ロケスタート地点。（佐々木久美）",
+        "sourceLabel": "清水ひなた 日向坂46聖地マイマップ",
+        "sourceUrl": "https://www.google.com/maps/d/viewer?mid=14Otcijw10dc-Fyu1P-q-BygLgiLK2sQ",
+        "referenceUrl": "https://www.google.com/maps/d/viewer?mid=14Otcijw10dc-Fyu1P-q-BygLgiLK2sQ",
+        "tags": [
+          "日向坂46",
+          "映画・ドラマ・TV番組・雑誌・新聞"
+        ],
+        "images": [
+          "/api/proxy-image?url=https%3A%2F%2Fmymaps.usercontent.google.com%2Fhostedimage%2Fm%2F%2A%2F3AAjQbR6gSCwn3EfXn1XBF4h9llRqBN_gNbs7ASYBxWuWgEuwLMRZ8C3pfb-ZFmflJzl-_XU3ayv-z6j8MWqE_FUKgKsmGvt8xNgR0UmdMz7mQkjC8GlDLC-TgpXFCIjeJyNs_3hBdTrfemsHJvqZcT5JMgUct_6tzVcSqxzHuq4y8fyOg96t2aK0pxh7hRh_wGBDg__3esqhEQKb_IUSsbsXjNYQPv1ah1HHe6dUS3AomjotGQKggFA9ND8SkB8%3Ffife%3Ds16383",
+          "/api/proxy-image?url=https%3A%2F%2Fmymaps.usercontent.google.com%2Fhostedimage%2Fm%2F%2A%2F3AAjQbR7LnfM5RDJhcMtQmAJp2ENFIfvRaXH4ESBepb5dKwz_Q4PpACU1Ztit18BQdkLiw0fJzFn0NPURIMAZMucXMC6LmaO9pZIa5bPSOpjrgFoL2XOVH5ZFLYc--TTUSPCoe3T4qUc-j5Du6Q73cmp13aj2swRWOP5gwewI3MGxY350wL6TLJ_jYZrBS30Tq22NY69XMpv50S2TyYTqgXWHXvgWOm6YkXMp81co_RzpLzbRy5BwDMUN9QW6iew%3Ffife%3Ds16383",
+          "/api/proxy-image?url=https%3A%2F%2Fmymaps.usercontent.google.com%2Fhostedimage%2Fm%2F%2A%2F3AAjQbR6IsridhQJorlhL8Frw9Ko6ZTNMIU9Wrz_8mNTaZG0r-_lkiBMiQ0rRdo3EQQQNbpGXslTYtrsfM5WjnRDEDN_X5r7o95c1NccKKBZa3vg_kcrGK-8TB_2TmDwI8zrXDdMXH11wy12LgwA5Rn9reTN8y9XBOhEcH9Lpn9QIojHibbiCAle8k5JcF3cVPWoxV3R_8-usrJUeilk8fqjXYVln4_kIlDOPSAhkD7WAikpbpUeib-w7rJDaZEc%3Ffife%3Ds16383",
+          "/api/proxy-image?url=https%3A%2F%2Fmymaps.usercontent.google.com%2Fhostedimage%2Fm%2F%2A%2F3AAjQbR4yLl-ovMLF3W1RleLC7IS9vpL9dFM05g_uZe2werMA7GLiR7yQZJfah6ilEnczkvrIlAqL37JJNL-alkYLx0esyxzEYGMOx9f2ANl3EBg9sDcztBxjVt1Ci1DoQ4Lwus6lT_ZjpbfIIMQDfsurQ8qEUelh-SHzK3_8f9YnCsgsxG-mOI4VQ7cH0jQt1zCjYJKn7Y31LYduePlyMhiF249d8CFrgS2iR51wh8FWRmhhfc6DdISS_CYreko%3Ffife%3Ds16383",
+          "/api/proxy-image?url=https%3A%2F%2Fmymaps.usercontent.google.com%2Fhostedimage%2Fm%2F%2A%2F3AAjQbR6YsYGCrWttpu4csfnjwc1Y8Jg9QrlwmkXC8OoqJ-LIbo-AanwHkOZQg_6qTZGwqWgFjWIBto-LLsm7g6CAmVJyBXzsQnFcVBGl9JQc_oVQ_HSx-yjb7pHEDoThjpRnDjivICp7kn--dStXAYCFWCD54mEBtrHNLAWaV1ZSRazkg_e5AGye3IYVGZ1GqdAjQ0yt36OXgaHfz-XdAaJZMC116uocZm789a1Q7FZV68QJD2zj33uRk8BQvF4%3Ffife%3Ds16383",
+          "/api/proxy-image?url=https%3A%2F%2Fmymaps.usercontent.google.com%2Fhostedimage%2Fm%2F%2A%2F3AAjQbR4j1W7TtCB7proKAA2uz8CslezveApPDoDfNWwPQTjcu0c8lfJIoUzno6jxtW3rnbaevR0NtBltNG4p9TEkfbaMOCQ0QTZoLeerg7ebIYJiMVDx0Pqd2WhlFDSXmplYZN4L7LBuCbkksqoDg-YhKCseN08nxbRN23niYX2dVYwGXSppEZ5OzDKUMXBziX2YLGZDBi-Gijq7m7U3vDU6LRAD0KhlE5059-KfYoCmwwDXyORVOARlvuh04uk%3Ffife%3Ds16383"
+        ],
+        "members": [],
+        "source": {
+          "provider": "清水ひなた 日向坂46聖地マイマップ",
+          "url": "https://www.google.com/maps/d/viewer?mid=14Otcijw10dc-Fyu1P-q-BygLgiLK2sQ",
+          "mapId": "14Otcijw10dc-Fyu1P-q-BygLgiLK2sQ",
+          "layer": "映画・ドラマ・TV番組・雑誌・新聞",
+          "tags": [
+            "日向坂46",
+            "映画・ドラマ・TV番組・雑誌・新聞"
+          ],
+          "name": "Sky Hop Bus Tokyo (Hop on & Hop off)",
           "group": "日向坂46"
         },
         "classification": {
@@ -263587,20 +263243,20 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          139.7638502,
-          35.6796253
+          139.7862448,
+          35.675776
         ]
       },
       "properties": {
-        "id": "mymaps:14Otcijw10dc-Fyu1P-q-BygLgiLK2sQ:7f72807baeacf2c8c0fe",
-        "sourceKey": "mymaps:14Otcijw10dc-Fyu1P-q-BygLgiLK2sQ:7f72807baeacf2c8c0fe",
-        "name": "Sky Hop Bus Tokyo (Hop on & Hop off)",
+        "id": "mymaps:14Otcijw10dc-Fyu1P-q-BygLgiLK2sQ:d8c1fc7d95938564e6f6",
+        "sourceKey": "mymaps:14Otcijw10dc-Fyu1P-q-BygLgiLK2sQ:d8c1fc7d95938564e6f6",
+        "name": "STUDIO FROD(1)",
         "category": "映画・ドラマ・TV番組・雑誌・新聞",
         "subcategory": "映画・ドラマ・TV番組・雑誌・新聞",
         "categoryColor": "#5BC2AE",
         "address": "",
-        "sceneTitle": "Sky Hop Bus Tokyo (Hop on & Hop off)",
-        "sceneNote": "2023.08.04 O.A.のひなたアカデミー#1ロケスタート地点。（佐々木久美）",
+        "sceneTitle": "STUDIO FROD(1)",
+        "sceneNote": "2017.04.04発売「日経エンタテインメント！」2017年5月号増刊グラビア撮影場所。(井口眞緒、潮紗理菜、加藤史帆、佐々木久美、高瀬愛奈、高本彩花、長濱ねる、東村芽依）",
         "sourceLabel": "清水ひなた 日向坂46聖地マイマップ",
         "sourceUrl": "https://www.google.com/maps/d/viewer?mid=14Otcijw10dc-Fyu1P-q-BygLgiLK2sQ",
         "referenceUrl": "https://www.google.com/maps/d/viewer?mid=14Otcijw10dc-Fyu1P-q-BygLgiLK2sQ",
@@ -263609,12 +263265,18 @@
           "映画・ドラマ・TV番組・雑誌・新聞"
         ],
         "images": [
-          "/api/proxy-image?url=https%3A%2F%2Fmymaps.usercontent.google.com%2Fhostedimage%2Fm%2F%2A%2F3AAjQbR6gSCwn3EfXn1XBF4h9llRqBN_gNbs7ASYBxWuWgEuwLMRZ8C3pfb-ZFmflJzl-_XU3ayv-z6j8MWqE_FUKgKsmGvt8xNgR0UmdMz7mQkjC8GlDLC-TgpXFCIjeJyNs_3hBdTrfemsHJvqZcT5JMgUct_6tzVcSqxzHuq4y8fyOg96t2aK0pxh7hRh_wGBDg__3esqhEQKb_IUSsbsXjNYQPv1ah1HHe6dUS3AomjotGQKggFA9ND8SkB8%3Ffife%3Ds16383",
-          "/api/proxy-image?url=https%3A%2F%2Fmymaps.usercontent.google.com%2Fhostedimage%2Fm%2F%2A%2F3AAjQbR7LnfM5RDJhcMtQmAJp2ENFIfvRaXH4ESBepb5dKwz_Q4PpACU1Ztit18BQdkLiw0fJzFn0NPURIMAZMucXMC6LmaO9pZIa5bPSOpjrgFoL2XOVH5ZFLYc--TTUSPCoe3T4qUc-j5Du6Q73cmp13aj2swRWOP5gwewI3MGxY350wL6TLJ_jYZrBS30Tq22NY69XMpv50S2TyYTqgXWHXvgWOm6YkXMp81co_RzpLzbRy5BwDMUN9QW6iew%3Ffife%3Ds16383",
-          "/api/proxy-image?url=https%3A%2F%2Fmymaps.usercontent.google.com%2Fhostedimage%2Fm%2F%2A%2F3AAjQbR6IsridhQJorlhL8Frw9Ko6ZTNMIU9Wrz_8mNTaZG0r-_lkiBMiQ0rRdo3EQQQNbpGXslTYtrsfM5WjnRDEDN_X5r7o95c1NccKKBZa3vg_kcrGK-8TB_2TmDwI8zrXDdMXH11wy12LgwA5Rn9reTN8y9XBOhEcH9Lpn9QIojHibbiCAle8k5JcF3cVPWoxV3R_8-usrJUeilk8fqjXYVln4_kIlDOPSAhkD7WAikpbpUeib-w7rJDaZEc%3Ffife%3Ds16383",
-          "/api/proxy-image?url=https%3A%2F%2Fmymaps.usercontent.google.com%2Fhostedimage%2Fm%2F%2A%2F3AAjQbR4yLl-ovMLF3W1RleLC7IS9vpL9dFM05g_uZe2werMA7GLiR7yQZJfah6ilEnczkvrIlAqL37JJNL-alkYLx0esyxzEYGMOx9f2ANl3EBg9sDcztBxjVt1Ci1DoQ4Lwus6lT_ZjpbfIIMQDfsurQ8qEUelh-SHzK3_8f9YnCsgsxG-mOI4VQ7cH0jQt1zCjYJKn7Y31LYduePlyMhiF249d8CFrgS2iR51wh8FWRmhhfc6DdISS_CYreko%3Ffife%3Ds16383",
-          "/api/proxy-image?url=https%3A%2F%2Fmymaps.usercontent.google.com%2Fhostedimage%2Fm%2F%2A%2F3AAjQbR6YsYGCrWttpu4csfnjwc1Y8Jg9QrlwmkXC8OoqJ-LIbo-AanwHkOZQg_6qTZGwqWgFjWIBto-LLsm7g6CAmVJyBXzsQnFcVBGl9JQc_oVQ_HSx-yjb7pHEDoThjpRnDjivICp7kn--dStXAYCFWCD54mEBtrHNLAWaV1ZSRazkg_e5AGye3IYVGZ1GqdAjQ0yt36OXgaHfz-XdAaJZMC116uocZm789a1Q7FZV68QJD2zj33uRk8BQvF4%3Ffife%3Ds16383",
-          "/api/proxy-image?url=https%3A%2F%2Fmymaps.usercontent.google.com%2Fhostedimage%2Fm%2F%2A%2F3AAjQbR4j1W7TtCB7proKAA2uz8CslezveApPDoDfNWwPQTjcu0c8lfJIoUzno6jxtW3rnbaevR0NtBltNG4p9TEkfbaMOCQ0QTZoLeerg7ebIYJiMVDx0Pqd2WhlFDSXmplYZN4L7LBuCbkksqoDg-YhKCseN08nxbRN23niYX2dVYwGXSppEZ5OzDKUMXBziX2YLGZDBi-Gijq7m7U3vDU6LRAD0KhlE5059-KfYoCmwwDXyORVOARlvuh04uk%3Ffife%3Ds16383"
+          "/api/proxy-image?url=https%3A%2F%2Fmymaps.usercontent.google.com%2Fhostedimage%2Fm%2F%2A%2F3ABkJAZhzmcP-NQs6aImcZXsZc0Sx5cboFuv9wKgZhqLsAwF9CmQE98oahtuDps4mlc5Q9xURyjR_AXsHunwNI6rd4yqXdovhh-qW3n4vLgbLp2nzjk1Om96Jnz4Cjs2PUX2xtk33jleeClT8VsxE_zLXjHhh179S_WkP5BBMTn4f_oVeGU31enRw53E8nt8VyLU5vApiPVnJPxO0tG_LQ9zxrh5ShvlwHxGYfLiLivjWqFEQwlQlwPCr2p7JPro%3Ffife%3Ds16383",
+          "/api/proxy-image?url=https%3A%2F%2Fmymaps.usercontent.google.com%2Fhostedimage%2Fm%2F%2A%2F3ABkJAZjtVHwcO7ExKG6Lta4Uo3b9iJd5xD3q-5HLHESXrQ7cR7AzrB2fXJ3iHTFV5b465gF1FMeE7ReBxMk0KxmKpDj0QyCzKLsRTwxe3KdPJ00EM-QMmGdpO3kO_AkCZtH24o4ekMJ7ajuQkO48ugYWoM5kz35EtZKhHsFXlaV0Wjg0K97HLA6kDPmYtCIQCqjlhfM7pcnW1PSWKmcgj7ym8nbuURZpeLmGiRK8lEMHLL81eFHDgeTai6LqHTA%3Ffife%3Ds16383",
+          "/api/proxy-image?url=https%3A%2F%2Fmymaps.usercontent.google.com%2Fhostedimage%2Fm%2F%2A%2F3ABkJAZidEPS8XmoFt1937Hj1T9tWlPohRvsNJtYjd0vPY-XL19eJEJ5hREmFc-tQQ5BJyUaA8tfjxhXoDMrMWZW2cvem_cXVUr7o3-qLs1_W5KWMUm7CQVl76_3B1-wY-S4gwBDMGQSe3-Ftv7MWip6iBgx9zpY3dpTlZaojn8ri1tHmB6cmw140OJvtWvMKm8dSwPzqu2nyzNYE9Yc_LYGz7WqfKrSOp7duQ1fXhHeRRkl3SFExCVnAvYHa8Y4%3Ffife%3Ds16383",
+          "/api/proxy-image?url=https%3A%2F%2Fmymaps.usercontent.google.com%2Fhostedimage%2Fm%2F%2A%2F3ABkJAZgTlD8C_9U8UkmxleMb8KgRRLEEL8Xltwyyx1O3vBl6KFv_-UixM05tdH9OXdsP4r333YotgxPBmXwuJODnAtLV4Dfq1Rnofo1HksZeLPC5hNjcNCmL6pupiNDn3qrJu80gA4BoPYAfM_o_FEfhQlWNMcEnfUdBpSp4qa_9tfyw8HWUcRqSJXmrXWJ6iXNMnTIHdBD0Kgbwn3esulOyxuzqqy-L9-_Y93TD0g0c2ihfn-sxdMhyYyojE5E%3Ffife%3Ds16383",
+          "/api/proxy-image?url=https%3A%2F%2Fmymaps.usercontent.google.com%2Fhostedimage%2Fm%2F%2A%2F3ABkJAZi-egurbGqPyGcbjK-xVqT0USpWuJFJfcberWhwMMCabG4k0-egbvCb9dII8SA3LjWb0qx9wudLj2bg6nHIp1k8ekLGXcjLQC4qPND9aGWARlqRwFuL9xVBgArvmJ1d8ICFJiKuMyiolPYXYrCocO2O4J5WNbY1Nx9BI4EMOsDtRtxxqsiWdW5PxTFQOsJVx3X8FJG-mScprJa_WrGziCnPkWJA3wRbPfqYVPRhY6aVoaL6xxRN022CLds%3Ffife%3Ds16383",
+          "/api/proxy-image?url=https%3A%2F%2Fmymaps.usercontent.google.com%2Fhostedimage%2Fm%2F%2A%2F3ABkJAZgYLLfMVb6TChLaSjfFSmbQQDAklYnXZ6j0mY8UPNN39FSPxqTqjyNrAT_hsrcnNJbFSKoVAI83ur9sESFLszYijQac_lqw5dLlNe9SiCbmaRGhh4iLcTeGwKAQQivzFMXFYw9GJz6ZT-WPQvWIHtCRcaKPDjUcb5xuSJss2L4L2jXywXzzz3_BiFm7cA17j4Whr4m8AB1KGuEBtzO-yQChY9Qc22ku-SfDHRDovO_MHplrzCARUa0TsuU%3Ffife%3Ds16383",
+          "/api/proxy-image?url=https%3A%2F%2Fmymaps.usercontent.google.com%2Fhostedimage%2Fm%2F%2A%2F3ABkJAZhXzk9n2epOlkDAf73QhU4Uukh9RCleQDkHYm7J6w0YUKGpRfCE5goiCfzNXTKxm4G1CGRxzdWwNuy-XyE3_MZNm6_hoKZ1xdVE_S6IMg9gDf3632KJQVtcPNHj2Lcb5J4X6HgM7kDn8__O0KHC7R1a2TiyLib9sj2hjtme1OiEA89ql9FRdSccO85pq-hgyaN7UcJ22_tE5Aod2FVfR4BagRlECfn8KalaNhl-oyQ_j3XRxXMASUeVR5s%3Ffife%3Ds16383",
+          "/api/proxy-image?url=https%3A%2F%2Fmymaps.usercontent.google.com%2Fhostedimage%2Fm%2F%2A%2F3ABkJAZjVmOElrYRsvVz0ZbaUQrKUqmDGfDwHdRBCXEB9PklJ7HJDYF3q0GTQdFNlAH0ApEO3awDO2PuxMeRJJxDWdUHZ1ku3Cw5vjewMCgjVd1h9kSF9rzIslLlRo-f4wqYBfGd9Rm7pjKzK59IIno4NA2wrEIC1uZpgE0O37iYWuZr5V8jxy2ijFwNTk65_qcwQdFtM_gLUVHRt0pRD1ottQJ9Vw-ppod2dkCrq_yGyy_c0pSeAOfaIIp06hI4%3Ffife%3Ds16383",
+          "/api/proxy-image?url=https%3A%2F%2Fmymaps.usercontent.google.com%2Fhostedimage%2Fm%2F%2A%2F3ABkJAZg6_0IJp3K9UZ-6eNRkYQ-tsLnKwK0HJbVlJmKnMxo5E5BamaGKM3tVAtIGfDQKvhhGy46gW8kIOYEluWCXBpCjHqMeOlkE5cxCl2hZBfmyEh6V7a9wYDAeGCOdWiFBJ12pHjBqQtoNsVIIa2ZOMTWAhhgEZIn5r8qSL3tZoPH4klNgNurARK-XDg3m3ilobvVOPlrb6wUN1gkeyEKIRs7mspD5V5CBgNO0AmUfBD6dtS5rQuwsBiKgvag%3Ffife%3Ds16383",
+          "/api/proxy-image?url=https%3A%2F%2Fmymaps.usercontent.google.com%2Fhostedimage%2Fm%2F%2A%2F3ABkJAZiakCRrqrbfEqx0JZpgDiFSLL1FuR1OFy1YmlEgZXMDeDfzRVjQKF1jHsiyKEJscsi3U2msqIgNGZpv6B_9vta1r1_dHEvaONx9L809h77Ko6O7BTT8nmoXcQHdpnhBmyRWGMPuXZbvCG1nv7mXYkz0d01zX0QHqsPe5SotVOQiqoi4qOZgpNtviIKpV4QK__JaWyLQaJh0D7GYRm5L5Ztf_PjplHkNpSyur7JernFRJiSllHh3bI_TJf8%3Ffife%3Ds16383",
+          "/api/proxy-image?url=https%3A%2F%2Fmymaps.usercontent.google.com%2Fhostedimage%2Fm%2F%2A%2F3ABkJAZghK8WKi0YVw7twcPVphYmsPrBIh-JOnDBShQk1Pe0qXo2CF8BfBRYcXGXowC4292THuJmKG5oXwNKmnrOBbVG2mzzpqTtToQEYXPkC43smwsz4oKaD-901dkwu8qxwE3MqBU6V1_UFcm5mn4gHzKlD1rHeRKZBQrU8sjqYbDjgaogcKNXOLwfM9CicBNqQUKzHMxK5k7hjJNxUUDdydXCMZV0sdXUMVpqlHxPuQ9lYOcWMsZR6hVqzipI%3Ffife%3Ds16383",
+          "/api/proxy-image?url=https%3A%2F%2Fmymaps.usercontent.google.com%2Fhostedimage%2Fm%2F%2A%2F3ABkJAZgwxnfZvQgA4WU2dP2NHrhy-pIxIX4XeKGvtWRkPF7xsHRK_xU_9eAO9tbHvjvnvVPiPn0vGyrovunUkGNLF_x96i-NknvodhVDRuLDhGiIcWp2a-J5bx826ct7eF65DrNBy2yWU3p8TRP-QOipDbSJCnp5PEHFeBvQDO8TSAMDca76Xi2r9U4fkzRaginvz2u8f93o-heZKjKyb8rBXEUubemJNLRA1iLvW-lBClZuKkieky11IH-fK5U%3Ffife%3Ds16383"
         ],
         "members": [],
         "source": {
@@ -263626,7 +263288,411 @@
             "日向坂46",
             "映画・ドラマ・TV番組・雑誌・新聞"
           ],
-          "name": "Sky Hop Bus Tokyo (Hop on & Hop off)",
+          "name": "STUDIO FROD(1)",
+          "group": "日向坂46"
+        },
+        "classification": {
+          "category": "映画・ドラマ・TV番組・雑誌・新聞",
+          "subcategory": "映画・ドラマ・TV番組・雑誌・新聞",
+          "method": "source-layer",
+          "status": "source"
+        },
+        "classificationCandidates": {
+          "members": [],
+          "projects": [],
+          "contentTypes": []
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          139.7862639,
+          35.6757774
+        ]
+      },
+      "properties": {
+        "id": "mymaps:14Otcijw10dc-Fyu1P-q-BygLgiLK2sQ:0b253ce263e650b64eeb",
+        "sourceKey": "mymaps:14Otcijw10dc-Fyu1P-q-BygLgiLK2sQ:0b253ce263e650b64eeb",
+        "name": "スタジオフロード",
+        "category": "写真集関連",
+        "subcategory": "写真集関連",
+        "categoryColor": "#5BC2AE",
+        "address": "",
+        "sceneTitle": "スタジオフロード",
+        "sceneNote": "藤嶌果歩1st写真集『果実の歩幅』 SNS企画の撮影地 https://x.com/kahorin1st/status/2063788098941779998",
+        "sourceLabel": "清水ひなた 日向坂46聖地マイマップ",
+        "sourceUrl": "https://www.google.com/maps/d/viewer?mid=14Otcijw10dc-Fyu1P-q-BygLgiLK2sQ",
+        "referenceUrl": "https://www.google.com/maps/d/viewer?mid=14Otcijw10dc-Fyu1P-q-BygLgiLK2sQ",
+        "tags": [
+          "日向坂46",
+          "写真集関連"
+        ],
+        "images": [
+          "/api/proxy-image?url=https%3A%2F%2Fmymaps.usercontent.google.com%2Fhostedimage%2Fm%2F%2A%2F3AAjQbR7LFt8z3amJjM8DGHG7wPtuftcnhHyDLsJ3Rai7BBn3tKtCngAHs_rQlN1adta6U8qHVs9ppXe8gVak7oyjN5sQFMvxbbe6j6ndV7jKOYEjDqvgTtselPL5hU8XjGHQA4pqTB9ti4iq02m0nS-y-0EWWvV08N7fFIQ5JajbDo4GlFwJgdWFk-7x8f8Tvchr0kfcyEC7VhAGg_7R4Cns4cT8Ovfe3taCFj_flDmkAYLPxMU10jDY_jSE4J0%3Ffife%3Ds16383"
+        ],
+        "members": [],
+        "source": {
+          "provider": "清水ひなた 日向坂46聖地マイマップ",
+          "url": "https://www.google.com/maps/d/viewer?mid=14Otcijw10dc-Fyu1P-q-BygLgiLK2sQ",
+          "mapId": "14Otcijw10dc-Fyu1P-q-BygLgiLK2sQ",
+          "layer": "写真集関連",
+          "tags": [
+            "日向坂46",
+            "写真集関連"
+          ],
+          "name": "スタジオフロード",
+          "group": "日向坂46"
+        },
+        "classification": {
+          "category": "写真集関連",
+          "subcategory": "写真集関連",
+          "method": "source-layer",
+          "status": "source"
+        },
+        "classificationCandidates": {
+          "members": [],
+          "projects": [],
+          "contentTypes": []
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          139.7863688,
+          35.6757302
+        ]
+      },
+      "properties": {
+        "id": "mymaps:14Otcijw10dc-Fyu1P-q-BygLgiLK2sQ:ea325176f597ab32ab52",
+        "sourceKey": "mymaps:14Otcijw10dc-Fyu1P-q-BygLgiLK2sQ:c4e5b17d6d3465c26474",
+        "name": "中央区立新川公園(3)",
+        "category": "写真集関連",
+        "subcategory": "写真集関連",
+        "categoryColor": "#5BC2AE",
+        "address": "",
+        "sceneTitle": "中央区立新川公園(3)",
+        "sceneNote": "藤嶌果歩1st写真集『果実の歩幅』 写真集発売まであと42日の撮影地 https://x.com/kahorin1st/status/2069223915965022281",
+        "sourceLabel": "清水ひなた 日向坂46聖地マイマップ",
+        "sourceUrl": "https://www.google.com/maps/d/viewer?mid=14Otcijw10dc-Fyu1P-q-BygLgiLK2sQ",
+        "referenceUrl": "https://www.google.com/maps/d/viewer?mid=14Otcijw10dc-Fyu1P-q-BygLgiLK2sQ",
+        "tags": [
+          "日向坂46",
+          "写真集関連"
+        ],
+        "images": [
+          "/api/proxy-image?url=https%3A%2F%2Fmymaps.usercontent.google.com%2Fhostedimage%2Fm%2F%2A%2F3AAjQbR7I7xYhz0F3YJtzTUz3O__kRTqoJxp8bj_LlcSEijVLdJAxfQDT9bzePfH2PT-u_HYMk3eOkOXnzsUCy_CPRIUruseWgjvdfATVXVNYfRu7BMBGUc4M9gROZe5teF8hX6SyBbIv2VOBgzSG9crCb1gnmDl-rHLJBkxKVv0EmcurWFcU5Q0VVIcfKzA5ROcmc4DUDmFAzgfV1Azikfqa5l5zksOSovs3pJHUlD6Xpc8X4xmxDddzDLsa_U8%3Ffife%3Ds16383"
+        ],
+        "members": [],
+        "source": {
+          "provider": "清水ひなた 日向坂46聖地マイマップ",
+          "url": "https://www.google.com/maps/d/viewer?mid=14Otcijw10dc-Fyu1P-q-BygLgiLK2sQ",
+          "mapId": "14Otcijw10dc-Fyu1P-q-BygLgiLK2sQ",
+          "layer": "写真集関連",
+          "tags": [
+            "日向坂46",
+            "写真集関連"
+          ],
+          "name": "中央区立新川公園(3)",
+          "group": "日向坂46"
+        },
+        "classification": {
+          "category": "写真集関連",
+          "subcategory": "写真集関連",
+          "method": "source-layer",
+          "status": "source"
+        },
+        "classificationCandidates": {
+          "members": [],
+          "projects": [],
+          "contentTypes": []
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          139.7863876,
+          35.675752
+        ]
+      },
+      "properties": {
+        "id": "mymaps:14Otcijw10dc-Fyu1P-q-BygLgiLK2sQ:c05182eff714680e8564",
+        "sourceKey": "mymaps:14Otcijw10dc-Fyu1P-q-BygLgiLK2sQ:623ae0e360c296716b46",
+        "name": "中央区立新川公園(4)",
+        "category": "写真集関連",
+        "subcategory": "写真集関連",
+        "categoryColor": "#5BC2AE",
+        "address": "",
+        "sceneTitle": "中央区立新川公園(4)",
+        "sceneNote": "藤嶌果歩1st写真集『果実の歩幅』 写真集発売まであと38日の撮影地 https://x.com/kahorin1st/status/2070673466744037677",
+        "sourceLabel": "清水ひなた 日向坂46聖地マイマップ",
+        "sourceUrl": "https://www.google.com/maps/d/viewer?mid=14Otcijw10dc-Fyu1P-q-BygLgiLK2sQ",
+        "referenceUrl": "https://www.google.com/maps/d/viewer?mid=14Otcijw10dc-Fyu1P-q-BygLgiLK2sQ",
+        "tags": [
+          "日向坂46",
+          "写真集関連"
+        ],
+        "images": [
+          "/api/proxy-image?url=https%3A%2F%2Fmymaps.usercontent.google.com%2Fhostedimage%2Fm%2F%2A%2F3AAjQbR6WAzj9VtweCHJxGtWf00IkpkPcEgUz77Onj8Cu7kOU0MShXoi103Q4jwU2MFsmzjwzP6IxAGsuY2NZ8Th9SejgzHlX_dKK1BrA6nVMnMir-TXKcyP3oe1JBo-BfMpdscwGJ_n3gtQa3V3GstwrrQsHvh39Smp6ZLOhMe2c62_G9I010aHmcw5GH87wsGf4zhXYcaMtFy1WkSejviT9m-x8fMBU_LN9xpuMaSufgxpIOck0BCJHovP4XJM%3Ffife%3Ds16383"
+        ],
+        "members": [],
+        "source": {
+          "provider": "清水ひなた 日向坂46聖地マイマップ",
+          "url": "https://www.google.com/maps/d/viewer?mid=14Otcijw10dc-Fyu1P-q-BygLgiLK2sQ",
+          "mapId": "14Otcijw10dc-Fyu1P-q-BygLgiLK2sQ",
+          "layer": "写真集関連",
+          "tags": [
+            "日向坂46",
+            "写真集関連"
+          ],
+          "name": "中央区立新川公園(4)",
+          "group": "日向坂46"
+        },
+        "classification": {
+          "category": "写真集関連",
+          "subcategory": "写真集関連",
+          "method": "source-layer",
+          "status": "source"
+        },
+        "classificationCandidates": {
+          "members": [],
+          "projects": [],
+          "contentTypes": []
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          139.7864422,
+          35.675913
+        ]
+      },
+      "properties": {
+        "id": "mymaps:14Otcijw10dc-Fyu1P-q-BygLgiLK2sQ:c71f45d1a2312d420724",
+        "sourceKey": "mymaps:14Otcijw10dc-Fyu1P-q-BygLgiLK2sQ:8b8098fd7803f257e37d",
+        "name": "中央区立新川公園(5)",
+        "category": "写真集関連",
+        "subcategory": "写真集関連",
+        "categoryColor": "#5BC2AE",
+        "address": "",
+        "sceneTitle": "中央区立新川公園(5)",
+        "sceneNote": "藤嶌果歩1st写真集『果実の歩幅』 写真集発売まであと34日の撮影地 https://x.com/kahorin1st/status/2072123028197323136",
+        "sourceLabel": "清水ひなた 日向坂46聖地マイマップ",
+        "sourceUrl": "https://www.google.com/maps/d/viewer?mid=14Otcijw10dc-Fyu1P-q-BygLgiLK2sQ",
+        "referenceUrl": "https://www.google.com/maps/d/viewer?mid=14Otcijw10dc-Fyu1P-q-BygLgiLK2sQ",
+        "tags": [
+          "日向坂46",
+          "写真集関連"
+        ],
+        "images": [
+          "/api/proxy-image?url=https%3A%2F%2Fmymaps.usercontent.google.com%2Fhostedimage%2Fm%2F%2A%2F3AAjQbR51jrSsyYuOsAv1xRzTaKAi8-j1mkWfmfL9ysRiBig2uHh_rbnqHgSYyrhzWnhxhpdanivke-vOKXAxhRpbwkcSvBsnUhsloqBOaOCQ7VmXoClYAG4n2DF4gPBHxnYLclNU77PYWKXQxZe4LtPK24bJ6eIZGEm6J9guqTcSegOMpt8QSLz-bmV6SdYg5ZYYyAZnoI_fcSCSBG-kInBxT1rd7tmTq4uLGw5GWNjfySQwxa0Pk44JkEqSEgA%3Ffife%3Ds16383"
+        ],
+        "members": [],
+        "source": {
+          "provider": "清水ひなた 日向坂46聖地マイマップ",
+          "url": "https://www.google.com/maps/d/viewer?mid=14Otcijw10dc-Fyu1P-q-BygLgiLK2sQ",
+          "mapId": "14Otcijw10dc-Fyu1P-q-BygLgiLK2sQ",
+          "layer": "写真集関連",
+          "tags": [
+            "日向坂46",
+            "写真集関連"
+          ],
+          "name": "中央区立新川公園(5)",
+          "group": "日向坂46"
+        },
+        "classification": {
+          "category": "写真集関連",
+          "subcategory": "写真集関連",
+          "method": "source-layer",
+          "status": "source"
+        },
+        "classificationCandidates": {
+          "members": [],
+          "projects": [],
+          "contentTypes": []
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          139.7866139,
+          35.6761864
+        ]
+      },
+      "properties": {
+        "id": "mymaps:14Otcijw10dc-Fyu1P-q-BygLgiLK2sQ:b1773b2527d8cffcd5ba",
+        "sourceKey": "mymaps:14Otcijw10dc-Fyu1P-q-BygLgiLK2sQ:c9a50fece84a0997c045",
+        "name": "中央区立新川公園(6)",
+        "category": "写真集関連",
+        "subcategory": "写真集関連",
+        "categoryColor": "#5BC2AE",
+        "address": "",
+        "sceneTitle": "中央区立新川公園(6)",
+        "sceneNote": "藤嶌果歩1st写真集『果実の歩幅』 写真集発売まであと26日の撮影地 https://x.com/kahorin1st/status/2075022121324236909",
+        "sourceLabel": "清水ひなた 日向坂46聖地マイマップ",
+        "sourceUrl": "https://www.google.com/maps/d/viewer?mid=14Otcijw10dc-Fyu1P-q-BygLgiLK2sQ",
+        "referenceUrl": "https://www.google.com/maps/d/viewer?mid=14Otcijw10dc-Fyu1P-q-BygLgiLK2sQ",
+        "tags": [
+          "日向坂46",
+          "写真集関連"
+        ],
+        "images": [
+          "/api/proxy-image?url=https%3A%2F%2Fmymaps.usercontent.google.com%2Fhostedimage%2Fm%2F%2A%2F3AAjQbR6Elvc_M5W6E3ihpYkqQVFJ9R4J-flrV1Pf8DYf2hjoWWlA9Ex4j5TQiR_Yy6Muca7s3crQ_TFdoRHei_5l1qZZdW5nTEY1pvLqrJVmeBuM_om2oQLOfAi71algfsdnb8X7nrFjE5AbS-NrqcR7IVXsnBbWymx2Ycb4mhVcl2UDi8c_VovgjrRjPfdI5Kdj9YM7eLczWxOx16scOIamdp1renZH_S0UOUL46ZSY4TjQM9iY_O_7cjbqyvs%3Ffife%3Ds16383"
+        ],
+        "members": [],
+        "source": {
+          "provider": "清水ひなた 日向坂46聖地マイマップ",
+          "url": "https://www.google.com/maps/d/viewer?mid=14Otcijw10dc-Fyu1P-q-BygLgiLK2sQ",
+          "mapId": "14Otcijw10dc-Fyu1P-q-BygLgiLK2sQ",
+          "layer": "写真集関連",
+          "tags": [
+            "日向坂46",
+            "写真集関連"
+          ],
+          "name": "中央区立新川公園(6)",
+          "group": "日向坂46"
+        },
+        "classification": {
+          "category": "写真集関連",
+          "subcategory": "写真集関連",
+          "method": "source-layer",
+          "status": "source"
+        },
+        "classificationCandidates": {
+          "members": [],
+          "projects": [],
+          "contentTypes": []
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          139.7862639,
+          35.6757774
+        ]
+      },
+      "properties": {
+        "id": "mymaps:14Otcijw10dc-Fyu1P-q-BygLgiLK2sQ:05697966476e09beefc2",
+        "sourceKey": "mymaps:14Otcijw10dc-Fyu1P-q-BygLgiLK2sQ:05697966476e09beefc2",
+        "name": "STUDIO FROD",
+        "category": "映画・ドラマ・TV番組・雑誌・新聞",
+        "subcategory": "映画・ドラマ・TV番組・雑誌・新聞",
+        "categoryColor": "#5BC2AE",
+        "address": "",
+        "sceneTitle": "STUDIO FROD",
+        "sceneNote": "2018.12.26発売「FLASHスペシャルグラビアBEST」2019新年号 齊藤京子ソログラビア撮影場所。",
+        "sourceLabel": "清水ひなた 日向坂46聖地マイマップ",
+        "sourceUrl": "https://www.google.com/maps/d/viewer?mid=14Otcijw10dc-Fyu1P-q-BygLgiLK2sQ",
+        "referenceUrl": "https://www.google.com/maps/d/viewer?mid=14Otcijw10dc-Fyu1P-q-BygLgiLK2sQ",
+        "tags": [
+          "日向坂46",
+          "映画・ドラマ・TV番組・雑誌・新聞"
+        ],
+        "images": [
+          "/api/proxy-image?url=https%3A%2F%2Fmymaps.usercontent.google.com%2Fhostedimage%2Fm%2F%2A%2F3ABkJAZg-Xx95rxfLE6I-pBQ7v0D4bm-IqMGC9cf9uqunA-tLnXeU6lI1c4Ar7Tk0vJrc8jsGGSjWSQsNbnVN9UyoFoQZyPtSS06vQVTYqAj2mf8NaAZ7qdYwfqNl1eCTrBlkQuKxmt_PunziCNUn_0Qorx1hEzB1LT8xwc6tfUOV1PoHF4O6R3YXgSJkOQ2Hf7388Y0gUBqMJnqOUe2IOpB1A8J7dzuSpVsmdVr0pyM5JvHA9nDfTUKVx-5m6ZQ%3Ffife%3Ds16383",
+          "/api/proxy-image?url=https%3A%2F%2Fmymaps.usercontent.google.com%2Fhostedimage%2Fm%2F%2A%2F3ABkJAZhUYxm-Kq-jIEMYgZHBFDQBLMJ5EKhTkESSrQJR5tASQpCuvNG3P585ZIOx0vtDYSc715_WWeXzsu3Zl_awr0URsHpWZv24LOj2Gle-WZ5-G3AcMAucnqLngcRGvHz72wDwx4X2Dui97a0faGVQCc1lPZJ1fSEnJGe1gsy_HJ0aVxSrMrqh1qGR-XypDPV_BXob55LRw34ZNBAPpJToZM7-dgV8dzHpuo4SikUTTcwYnnpEMIVVuMorY6w%3Ffife%3Ds16383",
+          "/api/proxy-image?url=https%3A%2F%2Fmymaps.usercontent.google.com%2Fhostedimage%2Fm%2F%2A%2F3ABkJAZi9kLls7sM1W2uFgsMnJrAeTL_tLE9IoowGGzT7RwRYR3FEjPvzUA9zmW1otCm5KxGFpoiFzlI5KC4vyixcsBez1MOMhJySnY5vXGcrCVqCuGN_zf9Noga5HhTUK-rl9WsLNtydCGIcewY97GR-FVrLiPA3xN6KoNYMKQjIDtUydw4FdBqM1x1azn2-GHfQ11iu9XJFzcOawjgcjpPp-qjYfGumKJgVXpbH01kYRXo0MYshanSKZk9Zyno%3Ffife%3Ds16383",
+          "/api/proxy-image?url=https%3A%2F%2Fmymaps.usercontent.google.com%2Fhostedimage%2Fm%2F%2A%2F3ABkJAZhzLog6iDTBRNpNCYNMrJP2_i2plt6yh4wAEC4vn27bUdFPN_KGHG28zrvNbhDkcOaPU_1YVlGkAIL9jK7Kzhdx4UruGR1dOov21TKqzsQnnwzMS1pbeCDHksYbOVp_36JlzhVRi9OHZakbJ7HG1D_TaXlcJC990EE7RVpTH0YIDzjfdApMw3XAMjzBBTmMT5Jy0d5t6FQUeKEtB5pS_naL6aJ4HIwb9Tz0E6poAkxM-2kP68Vkubc7Hpk%3Ffife%3Ds16383",
+          "/api/proxy-image?url=https%3A%2F%2Fmymaps.usercontent.google.com%2Fhostedimage%2Fm%2F%2A%2F3ABkJAZjG_ZmfcTj6AezoJYel9MwoTjBGUEGxLDnc0izt9K_I1yrZNalj0GN7KVa7rn5PjqceE3GUhDYC5kr5N134yIjfe-RbSUl-PRBIfKuwHzePKNNZSvdtXNgrp1a-H1TR9g4wlbvg5oT6XsAGyGXYGEY9KTz0NvnGoOC0cXvH0C9GxqUZIF9m89l3Ejl3dbe8GNppgUCco4ZmaIH3hTKS_y5qI9JyI6K9pMCosJeOKvZT89_khlS5GgJI0Ds%3Ffife%3Ds16383",
+          "/api/proxy-image?url=https%3A%2F%2Fmymaps.usercontent.google.com%2Fhostedimage%2Fm%2F%2A%2F3ABkJAZiocmaMx7jDnjDBidBFZbtnLgZvWImVAs3TNdBu1E-kWeZiEZABufIflVZczZrWaSPjaTaF5S7vZbzDEmGQ0nMFxI-JpVL5k8hZGJiQ9Vd1h9cA1mUBlhnYXEl0OVfAIwLGidRKmE34M3bLddMtaSVbMSgV5-lqmu-Kf7GqofsAJ5lDDBo5OJM9cP5_R5R7WU6siHxpWnNG-A4YYnkLKaTOXOsh1ahcP_hBUCcGtDXoL0deuWRaDq0hUsc%3Ffife%3Ds16383"
+        ],
+        "members": [],
+        "source": {
+          "provider": "清水ひなた 日向坂46聖地マイマップ",
+          "url": "https://www.google.com/maps/d/viewer?mid=14Otcijw10dc-Fyu1P-q-BygLgiLK2sQ",
+          "mapId": "14Otcijw10dc-Fyu1P-q-BygLgiLK2sQ",
+          "layer": "映画・ドラマ・TV番組・雑誌・新聞",
+          "tags": [
+            "日向坂46",
+            "映画・ドラマ・TV番組・雑誌・新聞"
+          ],
+          "name": "STUDIO FROD",
+          "group": "日向坂46"
+        },
+        "classification": {
+          "category": "映画・ドラマ・TV番組・雑誌・新聞",
+          "subcategory": "映画・ドラマ・TV番組・雑誌・新聞",
+          "method": "source-layer",
+          "status": "source"
+        },
+        "classificationCandidates": {
+          "members": [],
+          "projects": [],
+          "contentTypes": []
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          139.7862438,
+          35.6757769
+        ]
+      },
+      "properties": {
+        "id": "mymaps:14Otcijw10dc-Fyu1P-q-BygLgiLK2sQ:8a01fc95d19fdd2a3f3b",
+        "sourceKey": "mymaps:14Otcijw10dc-Fyu1P-q-BygLgiLK2sQ:8a01fc95d19fdd2a3f3b",
+        "name": "STUDIO FROD",
+        "category": "映画・ドラマ・TV番組・雑誌・新聞",
+        "subcategory": "映画・ドラマ・TV番組・雑誌・新聞",
+        "categoryColor": "#5BC2AE",
+        "address": "",
+        "sceneTitle": "STUDIO FROD",
+        "sceneNote": "2019.12.26発売「FLASHスペシャルグラビアBEST」2020年新年号 加藤史帆、齊藤京子、小坂菜緒のグラビア撮影場所。2Fと４Fを使用。",
+        "sourceLabel": "清水ひなた 日向坂46聖地マイマップ",
+        "sourceUrl": "https://www.google.com/maps/d/viewer?mid=14Otcijw10dc-Fyu1P-q-BygLgiLK2sQ",
+        "referenceUrl": "https://www.google.com/maps/d/viewer?mid=14Otcijw10dc-Fyu1P-q-BygLgiLK2sQ",
+        "tags": [
+          "日向坂46",
+          "映画・ドラマ・TV番組・雑誌・新聞"
+        ],
+        "images": [
+          "/api/proxy-image?url=https%3A%2F%2Fmymaps.usercontent.google.com%2Fhostedimage%2Fm%2F%2A%2F3ABkJAZi3KLy8br6RjQf4sC3GNSrhNOcg-U__F5XU5t4ndvGfWij2iyGN40T936wIVFgq7q_wp_cMOhUi_PluZ_PucXJUsAsV2ci-1YvBbLjco2qXZZtFQK1ZucO0v7WyMFbYeVphHBHGMnOSGlBTtGDHTmGtqSViXy1sgkLjzi28Vh6Voyv-KSComrOLlgNKmesITTuqkWBaKA1N4GGa-VPKsBy0QbgqAAGGmBzMQbZOU_iD3dznfjS5pYTNdiI%3Ffife%3Ds16383",
+          "/api/proxy-image?url=https%3A%2F%2Fmymaps.usercontent.google.com%2Fhostedimage%2Fm%2F%2A%2F3ABkJAZg_pOgGwUxOglXEwHpzkaYC4YR6PyU9UkcZ9Jkj6mGEIpM3zGhmjwbHzPws1vIUF8FHUsqvZI2VGb6a0zosumzRUMBMMctR4TEcaNPurQrUOUo-UW_Wsi0Z4BdLg_QL6iVJvz8JhnEUQKiT4vLRzpHBl6YaHImNFhIn6yTxiQeZpzaC7EDuqU8URxKgG8-DELp3G0GPvbYV1B1_BcbpWoqxaMhvEhMihsue1T5mjoxvUWCGIL-wVhb5n-Q%3Ffife%3Ds16383",
+          "/api/proxy-image?url=https%3A%2F%2Fmymaps.usercontent.google.com%2Fhostedimage%2Fm%2F%2A%2F3ABkJAZivqHhGf-NhgSFL8ax7qWRM4kgOxsIcc-zLyAnCdQqh0A5kw45H3x7mdzLSU01dYQAyMa3f6Gqb4RXEK6h2zCZ87Ao_6g2Wmr630fBD59t76ecF_D-YugcW8zMVHXklpCN1n1BzRga0KwVAmDDngwowGSNwk9COIvoP04QQwVJCNU5GlARlJmXPXpoDIur-XdiBCw-FvWfmfL4LfhA8113OdQtWjlc690WVXG6lwKYVPiCFjPoXaiHzBio%3Ffife%3Ds16383",
+          "/api/proxy-image?url=https%3A%2F%2Fmymaps.usercontent.google.com%2Fhostedimage%2Fm%2F%2A%2F3ABkJAZhhJHrSaxjGQg-KOxFnJlKXtjLUOjbbfhDY0Bq7jiqSwcrSTbnilLARunEg6DU2EKK-7k-VRiuRGhAl6zuwSr8nAHeFCgJN1PLPj4VN9Cui3Tf2xyA91DaaFu21-auRmTR_U7ZywtOQJ8EujKcPzVwkz-i04aLO12rwXIqS208p1lih9BSBYCT3n31teUD6UIe6oF82z32YHPcuGnfNJhlXM4HFJqlW_E1mOtZu9lI2Gmo3t8Aq1ZaPLYU%3Ffife%3Ds16383",
+          "/api/proxy-image?url=https%3A%2F%2Fmymaps.usercontent.google.com%2Fhostedimage%2Fm%2F%2A%2F3ABkJAZjyvvd6Xalm1DUnd4fv_PAVb2qBsN9eTbwKake9u31k84vsOzoguZKAEU0gxnot-zqclazJym11B1KLgqQQMRH08P7-L5u8ATX1eBe7EpDbqrJK2jBybl72wqT6xuORKlrvkLREGPS0WCAfjABlcee65kg_kGRPESRgTVB17rjEBE3cfZWZfQqgj4zX2rVUyrEyHR54M7Pv5FmGrEFjX7UNDeguahKbPlthwUR2Y_3O_-iCWkhSzAQChow%3Ffife%3Ds16383",
+          "/api/proxy-image?url=https%3A%2F%2Fmymaps.usercontent.google.com%2Fhostedimage%2Fm%2F%2A%2F3ABkJAZiVP5M2hoqIS0hfi4WDCLRELRF58vwvdPKtJveTynCoScWk4rEc6zPliTuIPyUFXR0MSGmeer2myOJaQfubpfqTM333fkiSX6VrjNRkpEy9ALsJCuYdK8kXcAXot-sg07RRxv3NtnMMRnVgP1WslZGZmQkeGwlx-WRdxS4bRPJSu8I5IKVoBuANKQQpA2SFcCfiJdu_vi1YKObr7cS61g4xt-qPNqe1AIFhfCl_8e1FxW3dWps3l7QmVLc%3Ffife%3Ds16383",
+          "/api/proxy-image?url=https%3A%2F%2Fmymaps.usercontent.google.com%2Fhostedimage%2Fm%2F%2A%2F3ABkJAZhjX8PUgEcGw26AlA08QgFgQN1Xczdck9kRZafQVa8DlP9DAd7AhrnbZHjN5X4AHFAZwzXIJps-XRYKESmf5nSGkO-CXy4xPU7EQ6p3pKhZ0kShJj8y8YprL662Z8CAmbGbqLJdjsCo1bm-0Gm-a0LmXx8sEuaPTgNG7qkC9L4f1dGLU8uyQbXIwR5tJn5Hp_ZdJ6-ctHw7Xc3hJf7pty9yQnyRYqkuPIHY2a7nN8MVQdx20_sjCzE1VSA%3Ffife%3Ds16383",
+          "/api/proxy-image?url=https%3A%2F%2Fmymaps.usercontent.google.com%2Fhostedimage%2Fm%2F%2A%2F3ABkJAZh0CDLmrFyBSt6YC1scZ7N_JOi7GJt_XnyX0O1YDuaoUP1AOt3yjtbFfKUxzDEonvLjEgRRNmgdGwgoNTacG-7dD4PWHWPYOjNh2ijb_bSD4uUDPzN-p07YMzQiwct_NuAloQdcpBFYfd6uuRYm2zangOxNiI_ZW_K0xQQyaykvS4qp9LJbXsQMobCkAFb5GdbUfnvF2rzxGuZzL5b_tkZfQPJ2B2_YtEYfPZ2YOLA9N170z6gp3FE71Hk%3Ffife%3Ds16383",
+          "/api/proxy-image?url=https%3A%2F%2Fmymaps.usercontent.google.com%2Fhostedimage%2Fm%2F%2A%2F3ABkJAZiuoyviM3NVe86gxhEfsRMBLO1DNFYyt7VYoYmlebw48tz0B3EKoAinKS1yU3hBdbZAC-xFi7KHfdO_Winwb_lduAPjybv6Qrh_6v0CVKqPnsVT862O6h2AKx2lxtTUAjn1j5fb3fkzFgBtGYueBGa7v7gWlC5UGOe_gjTCcNtib47KeaQl5xK_zOVW1Pq6nVonJDgstx_ZO-ZuKfKZv6xALlocSrT2Bhnu9TnkIEgNnVo6i46QXye8zTM%3Ffife%3Ds16383",
+          "/api/proxy-image?url=https%3A%2F%2Fmymaps.usercontent.google.com%2Fhostedimage%2Fm%2F%2A%2F3ABkJAZhRRMK6-7Gb11vxWRcpy_o8YXSFzLe9LIW7PuHmTFGRpx9K3swVhlrfWtCLjde1lnv_Wiq0HLcyrnsv8V5qjnBlyBTnmm3x4FlhPtiytNG2Se3GpCCPsZNQZb8QEEkB4ctN3gZY-BuudqfoFYnY1zAKFC71taNbVMlZRsgzTmdD8XN1-c5cK6dauWUqwrI4lD5kDgvuf-fKIaDGb3e9-CXcSX17gxU92o9RIM6bKqK5dG5h1756HbCNXuw%3Ffife%3Ds16383",
+          "/api/proxy-image?url=https%3A%2F%2Fmymaps.usercontent.google.com%2Fhostedimage%2Fm%2F%2A%2F3ABkJAZj6aHyAMkqXE_RN28bFTRzsA_Kev7k47hTOG01ZhKDY9SH5Y7MYMtigfsHIgSEeMEHrFHv0XGArfoMbkB9l-Qd3biwfJa_rtVoqxuaOFDZxgSEKy-JbtEyj3iZY9KGUHdGlr2XnTtsQj6Xk1rWFAizUL3e5d_FClfPTmUnUl1WoK8zlXHcRn5I_SgFtGt981-9UfPafnPfmyqajWFJUdQoOLAjF4b_gImhdeOogIFjiBE5y42_7-T_Gk7s%3Ffife%3Ds16383",
+          "/api/proxy-image?url=https%3A%2F%2Fmymaps.usercontent.google.com%2Fhostedimage%2Fm%2F%2A%2F3ABkJAZjD6yQHiyaILA33pH5pKTAn6HVNNsOI71MoFk82xiKX9FTkqg4Gazwg7F2L715qBdQCnXlUCA6Rb8yJrT3fIYddX-bDMozVu-Gb2DtRF_O77S98UIf_XY8CckMZTlL5OImuSYwDIPKs60f76wabo-MFE5db7gFQHjsvxcnuIYu9izU5UvZVqhlmJFCx2_v6rKNAas-jRGCh5pJ_wLWYqMujFkU5s40BJPpqPu7KHu1nOe02Podb0mPoXHo%3Ffife%3Ds16383",
+          "/api/proxy-image?url=https%3A%2F%2Fmymaps.usercontent.google.com%2Fhostedimage%2Fm%2F%2A%2F3ABkJAZgZdooc48QZkAs83WiuZbXyciXGoLd01dMgKvXMzY-ul3H2fRCNAifVF4Y6sdZZFV7Cbz60dHaRxRCogy8ESRA7GM_zUOxomXYvCk2JFKeo3duagCIquIxQ5nnpKSksp0HHa_ZLFtqY20WT6e-HNqoRuha18S1g3eF7QWSgMoPpaUJ-tzkzcdO740cuOBMw-UVj3V1n1w69PFh4X4p4zQOWKWKse8MA-BFVkPwWTjaX92kkEH6iP6YyOlc%3Ffife%3Ds16383",
+          "/api/proxy-image?url=https%3A%2F%2Fmymaps.usercontent.google.com%2Fhostedimage%2Fm%2F%2A%2F3ABkJAZixIS46-vhlLEiWHQ04P_Xwo-sbcRBxnYXiLVi65u1FuW62g7hprQouVmDZAmVatyKZyUacsS2rV6IrdZfrHhQh6enOJPyPMuDvBcs37qMxiwQDP7Y8eimK5HNhTwZX6ydmQWXmh0tRoV7xpkgJ6D8nYrG7TfqB8f7uX6gJefsHfebneMWeSAU6RPDXEMiwo4cAuerJsZWjpwdCuwJlMn9_EsOtVvsbDL9mjx0cTsn0F22_NlxiTvHx_j8%3Ffife%3Ds16383",
+          "/api/proxy-image?url=https%3A%2F%2Fmymaps.usercontent.google.com%2Fhostedimage%2Fm%2F%2A%2F3ABkJAZgQGWGvlreoCrm9uXfMeDUxPhwSBcMTDIAeKt3tP2TrRmE8rg4aD9rVKheKl-SQZwKxcR2TlzdeVMCBV-vlre0nobTxenD3Lg9_qTwX-8OfnKGwPoe1c60t52pWbuk4OMIF_d7sl5Iz7eXh4njlSf13MkWbqgcqZSFQyOACCOlddhyFiGgFI4vEYXSBfEm8yGQSw0RR2p6ebWR1rDCROk5NXUo2lb3EZIDcs_cWYEX47vlCx1u-zjsmRqM%3Ffife%3Ds16383"
+        ],
+        "members": [],
+        "source": {
+          "provider": "清水ひなた 日向坂46聖地マイマップ",
+          "url": "https://www.google.com/maps/d/viewer?mid=14Otcijw10dc-Fyu1P-q-BygLgiLK2sQ",
+          "mapId": "14Otcijw10dc-Fyu1P-q-BygLgiLK2sQ",
+          "layer": "映画・ドラマ・TV番組・雑誌・新聞",
+          "tags": [
+            "日向坂46",
+            "映画・ドラマ・TV番組・雑誌・新聞"
+          ],
+          "name": "STUDIO FROD",
           "group": "日向坂46"
         },
         "classification": {
