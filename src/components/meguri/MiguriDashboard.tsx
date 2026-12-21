@@ -960,7 +960,7 @@ export default function MiguriDashboard({
                 </div>
               </div>
             </div>
-            <OrderCheckNotice count={dashboard.unverifiedMusic} legacy={dashboard.legacyMusic} />
+            <OrderCheckNotice count={dashboard.unverifiedMusic} />
             {hasMeetsEntries ? (
               <div className="block border-t border-[var(--border-primary)] pt-4">
                 <span className="flex items-center justify-between gap-4 text-sm font-bold text-[var(--text-primary)]">
