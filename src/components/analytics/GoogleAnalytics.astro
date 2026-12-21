@@ -1,0 +1,28 @@
+---
+// Google Analytics 4 (2026-12-21), beside the site's own statistics (ActivityBeacon.astro). Production host only, never
+// under Do Not Track / Global Privacy Control, never on /auth/ (its links carry login tokens). No User-ID, Google signals
+// or ad features. GA's own enhanced measurement counts page views, ClientRouter navigations included (history events),
+// so nothing here sends page_view. The first page's address goes without query; GA reads later ones from the address bar.
+---
+<script>
+  import { GA4_MEASUREMENT_ID } from '@/utils/constants';
+
+  type Gtag = (...args: unknown[]) => void;
+  const w = window as Window & { dataLayer?: unknown[]; gtag?: Gtag };
+  const nav = navigator as Navigator & { globalPrivacyControl?: boolean };
+  const optedOut = nav.doNotTrack === '1' || nav.globalPrivacyControl === true;
+  const allowedPage = location.hostname === '46log.com' && !location.pathname.startsWith('/auth/');
+
+  if (GA4_MEASUREMENT_ID && allowedPage && !optedOut) {
+    w.dataLayer = w.dataLayer || [];
+    // gtag.js reads the arguments object itself, so this must stay a plain function.
+    w.gtag = function () { w.dataLayer!.push(arguments); };
+    w.gtag('set', { page_location: location.origin + location.pathname, page_referrer: document.referrer.split(/[?#]/)[0] });
+    w.gtag('js', new Date());
+    w.gtag('config', GA4_MEASUREMENT_ID, { allow_google_signals: false, allow_ad_personalization_signals: false });
+    const script = document.createElement('script');
+    script.async = true;
+    script.src = `https://www.googletagmanager.com/gtag/js?id=${encodeURIComponent(GA4_MEASUREMENT_ID)}`;
+    document.head.appendChild(script);
+  }
+</script>
