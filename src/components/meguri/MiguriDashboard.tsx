@@ -320,7 +320,7 @@ function ImportSetup({ state, freshness }: {
           </>
         ) : (
           <div className="mg-sync-actions">
-            <a href="/downloads/46log-miguri-sync.zip?v=1.1.29.7" download className="mg-primary">
+            <a href="/downloads/46log-miguri-sync.zip?v=1.1.29.8" download className="mg-primary">
               <Download size={16} /> {tr("downloadZip")}
             </a>
             <a href="/miguri-support/" className="mg-text-action">{tr("installGuide")}</a>
@@ -337,7 +337,7 @@ function ImportSetup({ state, freshness }: {
           <button type="button" className="mg-text-action" onClick={() => { setIncludePay(false); startAppPay(lang); }}>
             {tr("payOnly")}
           </button>
-        </> : extensionVersion && <a className="mg-text-action" href="/downloads/46log-miguri-sync.zip?v=1.1.29.7" download>{tr("payUpdate")}</a>}
+        </> : extensionVersion && <a className="mg-text-action" href="/downloads/46log-miguri-sync.zip?v=1.1.29.8" download>{tr("payUpdate")}</a>}
         <AppPaySummary tr={tr} revision={payRevision} />
         {shopAvailable ? (
           <div className="mg-shop">
@@ -403,7 +403,7 @@ function ImportSetup({ state, freshness }: {
               </button>
             ) : null}
             <a
-              href="/downloads/46log-miguri-sync.zip?v=1.1.29.7"
+              href="/downloads/46log-miguri-sync.zip?v=1.1.29.8"
               download
               className="inline-flex min-h-11 items-center justify-center gap-2 rounded-xl bg-indigo-600 px-4 text-xs font-bold text-white hover:bg-indigo-700"
             >
