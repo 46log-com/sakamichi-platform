@@ -62,4 +62,4 @@ export const CONTENT_LEVELS = {
 } as const;
 
 /** Google Analytics 4 measurement ID (G-…). Empty: GA4 is not loaded at all. See /privacy §2 and §8. */
-export const GA4_MEASUREMENT_ID = '';
+export const GA4_MEASUREMENT_ID = 'G-2HJX2QV5KT';

@@ -9,15 +9,16 @@ const layouts = ['BaseLayout', 'BlogLayout'].map((name) => readFileSync(new URL(
 
 test('GA4 loads only on 46log.com with an ID, never under Do Not Track / GPC', () => {
   assert.match(constants, /export const GA4_MEASUREMENT_ID = '(?:G-[A-Z0-9]+)?';/);
-  assert.match(source, /GA4_MEASUREMENT_ID && location\.hostname === '46log\.com' && !optedOut/);
+  assert.match(source, /location\.hostname === '46log\.com' && !location\.pathname\.startsWith\('\/auth\/'\)/);
+  assert.match(source, /GA4_MEASUREMENT_ID && allowedPage && !optedOut/);
   assert.match(source, /doNotTrack === '1' \|\| nav\.globalPrivacyControl === true/);
   for (const layout of layouts) assert.match(layout, /<GoogleAnalytics \/>/);
 });
 
-test('GA4 gets no account, no Google signals, no query string, one page_view per navigation', () => {
-  assert.match(source, /send_page_view: false, allow_google_signals: false, allow_ad_personalization_signals: false/);
-  assert.match(source, /addEventListener\('astro:page-load'/);
+test('GA4 gets no account, no Google signals, and counts page views itself', () => {
+  assert.match(source, /allow_google_signals: false, allow_ad_personalization_signals: false/);
   assert.match(source, /page_location: location\.origin \+ location\.pathname/);
+  assert.doesNotMatch(source, /'page_view'|send_page_view/);
   assert.doesNotMatch(source, /user_id|\$auth|access_token/);
 });
 
