@@ -27,21 +27,6 @@ export type MiguriOrderCheck = {
   last: { state: "checked" | "disabled"; orders: number; pages: number; at: string } | null;
 };
 
-export type MiguriOrderNotice = "legacy" | "off" | "pending" | "left";
-
-/**
- * Which notice to show for unverified Music wins.
- * legacy: no extension, or one that cannot report order checks → the plain text hint.
- * off: order checks are not enabled → offer to open the extension options.
- * pending: enabled, but no sync has read the order history yet → sync again.
- * left: the order history was read and these wins still have no matching order.
- */
-export function orderCheckNotice(orderCheck: MiguriOrderCheck | null): MiguriOrderNotice {
-  if (!orderCheck) return "legacy";
-  if (!orderCheck.enabled) return "off";
-  return orderCheck.last?.state === "checked" ? "left" : "pending";
-}
-
 function parseOrderCheck(value: unknown): MiguriOrderCheck | null {
   if (!value || typeof value !== "object") return null;
   const { enabled, last } = value as { enabled?: unknown; last?: Record<string, unknown> | null };
@@ -83,11 +68,6 @@ export function requestMiguriExtensionResult() {
 
 export function acknowledgeMiguriExtensionResult(completedAt?: string) {
   post("ACK_RESULT", { completedAt: completedAt || "" });
-}
-
-/** Opens the extension's own options page (needs a user click). The permission is granted there, never from this page. */
-export function openMiguriExtensionOptions() {
-  post("OPEN_OPTIONS");
 }
 
 export function startShop(shop: string, lang: string) {
