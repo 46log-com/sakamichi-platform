@@ -15977,61 +15977,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          139.739776,
-          35.6983579
-        ]
-      },
-      "properties": {
-        "id": "mymaps:14Otcijw10dc-Fyu1P-q-BygLgiLK2sQ:56f7ed7745ed167795e4",
-        "sourceKey": "mymaps:14Otcijw10dc-Fyu1P-q-BygLgiLK2sQ:56f7ed7745ed167795e4",
-        "name": "東京日仏学院（旧アンスティチュ・フランセ 東京）",
-        "category": "シングル・アルバム（ロケ地）",
-        "subcategory": "シングル・アルバム（ロケ地）",
-        "categoryColor": "#5BC2AE",
-        "address": "",
-        "sceneTitle": "東京日仏学院（旧アンスティチュ・フランセ 東京）",
-        "sceneNote": "19th『アーカイブ』ティザー https://x.com/hinatazaka46/status/2124104681156935892 題名: 19thシングル",
-        "sourceLabel": "清水ひなた 日向坂46聖地マイマップ",
-        "sourceUrl": "https://www.google.com/maps/d/viewer?mid=14Otcijw10dc-Fyu1P-q-BygLgiLK2sQ",
-        "referenceUrl": "https://www.google.com/maps/d/viewer?mid=14Otcijw10dc-Fyu1P-q-BygLgiLK2sQ",
-        "tags": [
-          "日向坂46",
-          "シングル・アルバム（ロケ地）"
-        ],
-        "images": [
-          "/api/proxy-image?url=https%3A%2F%2Fmymaps.usercontent.google.com%2Fhostedimage%2Fm%2F%2A%2F3ABkJAZg7GDJtdIzw69C82MDfFqd3ImLBO5V4GqQ4bJUGJtEWJGl1x_X8MWPdAKCivMvYFESlFV7stNoPC2Q2NLX6uir8EdnfCTq41oZcSxb_1MCjRRpAQqTRPIhPWoofhnl6nvSd_A_scAU-xNY9MwtZ86mjfM1_8T4XUldWPPggjaD1S1tcU2Zq2_xaUZJdY470stphXczaaCp5pRWAooMPuWrq0uy9sVFyR9qMTC5YNT4sFq0GBXFL_I0z5tc%3Ffife%3Ds16383"
-        ],
-        "members": [],
-        "source": {
-          "provider": "清水ひなた 日向坂46聖地マイマップ",
-          "url": "https://www.google.com/maps/d/viewer?mid=14Otcijw10dc-Fyu1P-q-BygLgiLK2sQ",
-          "mapId": "14Otcijw10dc-Fyu1P-q-BygLgiLK2sQ",
-          "layer": "シングル・アルバム（ロケ地）",
-          "tags": [
-            "日向坂46",
-            "シングル・アルバム（ロケ地）"
-          ],
-          "name": "東京日仏学院（旧アンスティチュ・フランセ 東京）",
-          "group": "日向坂46"
-        },
-        "classification": {
-          "category": "シングル・アルバム（ロケ地）",
-          "subcategory": "シングル・アルバム（ロケ地）",
-          "method": "source-layer",
-          "status": "source"
-        },
-        "classificationCandidates": {
-          "members": [],
-          "projects": [],
-          "contentTypes": []
-        }
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           139.0461723,
           35.2381242
         ]
@@ -263294,6 +263239,243 @@
         "classification": {
           "category": "映画・ドラマ・TV番組・雑誌・新聞",
           "subcategory": "映画・ドラマ・TV番組・雑誌・新聞",
+          "method": "source-layer",
+          "status": "source"
+        },
+        "classificationCandidates": {
+          "members": [],
+          "projects": [],
+          "contentTypes": []
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          139.7593673,
+          35.6707417
+        ]
+      },
+      "properties": {
+        "id": "mymaps:14Otcijw10dc-Fyu1P-q-BygLgiLK2sQ:ddfd530e8fe3f668dac4",
+        "sourceKey": "mymaps:14Otcijw10dc-Fyu1P-q-BygLgiLK2sQ:ddfd530e8fe3f668dac4",
+        "name": "日比谷OKUROJI",
+        "category": "映画・ドラマ・TV番組・雑誌・新聞",
+        "subcategory": "映画・ドラマ・TV番組・雑誌・新聞",
+        "categoryColor": "#5BC2AE",
+        "address": "",
+        "sceneTitle": "日比谷OKUROJI",
+        "sceneNote": "2026.12.20 O.A.「有吉ぃぃeeeee!」#370ロケのスタート地点。(丹生明里）",
+        "sourceLabel": "清水ひなた 日向坂46聖地マイマップ",
+        "sourceUrl": "https://www.google.com/maps/d/viewer?mid=14Otcijw10dc-Fyu1P-q-BygLgiLK2sQ",
+        "referenceUrl": "https://www.google.com/maps/d/viewer?mid=14Otcijw10dc-Fyu1P-q-BygLgiLK2sQ",
+        "tags": [
+          "日向坂46",
+          "映画・ドラマ・TV番組・雑誌・新聞"
+        ],
+        "images": [
+          "/api/proxy-image?url=https%3A%2F%2Fmymaps.usercontent.google.com%2Fhostedimage%2Fm%2F%2A%2F3ABkJAZjkyQfRJoqHIBovO41vEExcRSb6IhkAL6r-gAuX3_VefMdY2ZOohnFbZqCYE49S2pHNfPJM42dLqomGn0Rp5N5pLAIboq0Au-gcRRUcO5omeq6v2xELPMaI-YjyzlfLs0a5i3fwv4Y80WyOJXMyRlOsH9f6aY3egS4ILX-Dmj0XXY85dIK8sjw_w01a1uRizIVWaf-Ty84nrKEvuC3QMKHN42tmLq4VL0sUt0HQbcjFEaUFaaqizGoYgxA%3Ffife%3Ds16383",
+          "/api/proxy-image?url=https%3A%2F%2Fmymaps.usercontent.google.com%2Fhostedimage%2Fm%2F%2A%2F3ABkJAZiRgbWGtZbyTkpORL2RtEp9QkiRcM_jpc4yd2z0XWPx8bsX-GvTVQS3kxQSoVNmH8CJ8nKNMsHlTmQcz1IF5QRz8sh_YdjWn7LPoHcC_7hWml_J4uWlpKhokynjGH8l5LsTPfpaTLgzm9eU9T4RVtK8Bwk9ovD1Tta8IU0kLpJaTBwtEbbMrDdwm1v4ghCZH2MXAU9jt4La1eWyaf65LG_e96_ZQjEJyaL6undqKyt1XDSh2QIuYT5yVlo%3Ffife%3Ds16383",
+          "/api/proxy-image?url=https%3A%2F%2Fmymaps.usercontent.google.com%2Fhostedimage%2Fm%2F%2A%2F3ABkJAZhdMZwjs99wYaW61st4Hob4e0GuSsUCIqa-kQwH0ZTu7W_yoa81vL5jvdllNtRaf_q-KDXnhYzNoE4FzTzDbY1oYP9KuC9pFke5TrnySDo2ldYYkLrDCEjv57V8u3JPsc5gm8pWQ_VlKHvMZBFAXj-z0ROQiBgf4wP4RUDotDeCLc0Ihf2uS8qRk5a-CI51-l8lSISsgV0LwDJ7J14B-3OO1OvReWIfCwLh-JSgOHG3I8vWzlZHCdgyViM%3Ffife%3Ds16383"
+        ],
+        "members": [],
+        "source": {
+          "provider": "清水ひなた 日向坂46聖地マイマップ",
+          "url": "https://www.google.com/maps/d/viewer?mid=14Otcijw10dc-Fyu1P-q-BygLgiLK2sQ",
+          "mapId": "14Otcijw10dc-Fyu1P-q-BygLgiLK2sQ",
+          "layer": "映画・ドラマ・TV番組・雑誌・新聞",
+          "tags": [
+            "日向坂46",
+            "映画・ドラマ・TV番組・雑誌・新聞"
+          ],
+          "name": "日比谷OKUROJI",
+          "group": "日向坂46"
+        },
+        "classification": {
+          "category": "映画・ドラマ・TV番組・雑誌・新聞",
+          "subcategory": "映画・ドラマ・TV番組・雑誌・新聞",
+          "method": "source-layer",
+          "status": "source"
+        },
+        "classificationCandidates": {
+          "members": [],
+          "projects": [],
+          "contentTypes": []
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          139.7588194,
+          35.6697753
+        ]
+      },
+      "properties": {
+        "id": "mymaps:14Otcijw10dc-Fyu1P-q-BygLgiLK2sQ:a1ff4ee531f5ab84bfd4",
+        "sourceKey": "mymaps:14Otcijw10dc-Fyu1P-q-BygLgiLK2sQ:a1ff4ee531f5ab84bfd4",
+        "name": "COCO-MAT TOKYO",
+        "category": "映画・ドラマ・TV番組・雑誌・新聞",
+        "subcategory": "映画・ドラマ・TV番組・雑誌・新聞",
+        "categoryColor": "#5BC2AE",
+        "address": "",
+        "sceneTitle": "COCO-MAT TOKYO",
+        "sceneNote": "2026.12.20 O.A.「有吉ぃぃeeeee!」#370で丹生明里の自宅のベッド事情が俎上に載せられたお店。",
+        "sourceLabel": "清水ひなた 日向坂46聖地マイマップ",
+        "sourceUrl": "https://www.google.com/maps/d/viewer?mid=14Otcijw10dc-Fyu1P-q-BygLgiLK2sQ",
+        "referenceUrl": "https://www.google.com/maps/d/viewer?mid=14Otcijw10dc-Fyu1P-q-BygLgiLK2sQ",
+        "tags": [
+          "日向坂46",
+          "映画・ドラマ・TV番組・雑誌・新聞"
+        ],
+        "images": [
+          "/api/proxy-image?url=https%3A%2F%2Fmymaps.usercontent.google.com%2Fhostedimage%2Fm%2F%2A%2F3ABkJAZh3ue-8vtAwfAHvuwqR7WcUn5pbg2sQwVHx4uP9WVgJgZUjeUWslWFhvvs9NsPd9Ri-x6ho1P_1owOdR8l3vjWetiMHx_W2XytiAbR5oJlmB00zmgKYxq9YVoP38z7SozP9BfQddo1HQQJVIlbCTvhikDeQC6kpbTQGurB-DHJrgmq31PMgI43sMrU7gpnyH1NQBgPLUfKDUqj2ZomWhMfURhMvx0EJCCggrjpKj0Sd2Q_DnWzj21T4mrs%3Ffife%3Ds16383",
+          "/api/proxy-image?url=https%3A%2F%2Fmymaps.usercontent.google.com%2Fhostedimage%2Fm%2F%2A%2F3ABkJAZhjhCGodrTOMhUSMknoHrudSiZb0oGymE2gNUy_9aCbUPL33bKZMyM5yzcbBwR7Vaf-EAw4nZqRmYZILVPZOs7K6u0Dg4KQn8hdDCGiNh3dQdT4cYko4qnJQFJjzE9wXhpz6X3BpDnDU9QjdG3LQbMevvap_SdU0MWvyZA8wCzypocz-0wTowHEnGYpfrIxNNARYuLokDe1xm6fPCmkavlsMLrfAOKI31SuGY1TQ6M4Ud5g4LkpZ952ttc%3Ffife%3Ds16383",
+          "/api/proxy-image?url=https%3A%2F%2Fmymaps.usercontent.google.com%2Fhostedimage%2Fm%2F%2A%2F3ABkJAZjB88xk6fhrX2TjT4l4vfFjuSousjOe1cfQoEnlv-yF_y2165e6MAGkDSAJz81mxpTTS05ktYzA_MiMWwosKG7jP83vGB-xOmGBUa5r_MDt6aWuBOd2zWelvoy-zaxc6i1PbVtuk7gZZw8Vnrw8-fONbvDayUmeUDZzkpsgr7nJwMF5V5ozYr2jOo4GQERzR8CRtfXxvLmgKdVzA2j6Nj31s3BbHF1Y1FUDBMaLwUhWFFni7uJzCNn0ikw%3Ffife%3Ds16383",
+          "/api/proxy-image?url=https%3A%2F%2Fmymaps.usercontent.google.com%2Fhostedimage%2Fm%2F%2A%2F3ABkJAZjLKBGvMEA0iHH6JZeNQa49vegNge4J6tKZDtl1Jw9r8vQjkGXcTpUElVcqz6cvx1lJkhXjTAeWuJqM5wGYa28vi7l-SVFJg3i4h_nJ1BKIZnxxArHZbtcCfjqkMJzqtaybnFwKjamOUzPsvPU0Thixl9LLzr6sZoiz1sV_rCUYk7NUZfrMZghIuP6TUe-vu2XGebW3dy0U0TYa6tYVyW3z9uxQz5a3c6pJVI4NC0_MHjc8DnKShcD5O5o%3Ffife%3Ds16383",
+          "/api/proxy-image?url=https%3A%2F%2Fmymaps.usercontent.google.com%2Fhostedimage%2Fm%2F%2A%2F3ABkJAZj84NjjK9vAbPlSxAGSRABjYqQI78JWy_rwqnhyqKvriPPIITrwN8AAjWEKre6abRoVhZluAIiWB7Em82qgck2IMVvowU4nmE0NcWvCSdgbfIgvnuMAbd3jwFBp-3ZaJMVDfsNUii4SAe5se7FLeULyPCChoNdaMl3tqRBlJRZgo4bJIVU_c0XozzaG_hUFB3UE8R2Ow90x0veINOeeURIZvapGLqQ9qrEks3juDE1XKFaJjDafIfdjm6w%3Ffife%3Ds16383",
+          "/api/proxy-image?url=https%3A%2F%2Fmymaps.usercontent.google.com%2Fhostedimage%2Fm%2F%2A%2F3ABkJAZjm_YZYujNewUO-s6Q6iSSVZIQ2rgWQoI7v-rtGg7eNTqiUNhdifJ6z3C3CIN4tQ3GHzLoa5QniiUIqOp3TezwkqbXtVj9gl5xEbycyIrT_RYbfjM__yK0L-d55BYlmrq_UtBtWm7Q44G1I5J4gfT0jjhkoVIIsfdIEw4wtj1i_N9rYqvVojPvNWoOOanKh-MHUd4yX1_R5PvDu30k67_JAwFK8w88aWiqSdT0_qaaj3K82I9es6sILs9U%3Ffife%3Ds16383",
+          "/api/proxy-image?url=https%3A%2F%2Fmymaps.usercontent.google.com%2Fhostedimage%2Fm%2F%2A%2F3ABkJAZgcXbqMm4zFd2rEHnSoHkXdDi6-2mMgoHF_HSJuHZTD0F8MBJR3SrsVlR1c8BIVLvFyRuQ31NnU6-f-oEa1SvVf9k1zF8jckMimBR2Jo6pk50pwJshq-TBloOU8fW-XuV6z73F1ZbofVwjrAj9zLNpSO9iwR2VWSLu0IupNpMx6JNyf_U3zoZImfQdGacUty28u_H_ZLpsH8SCfAHTpUjz7qWQfufI2Gu0btuuk7cgzdkQLhquhjl6nbdY%3Ffife%3Ds16383",
+          "/api/proxy-image?url=https%3A%2F%2Fmymaps.usercontent.google.com%2Fhostedimage%2Fm%2F%2A%2F3ABkJAZinh0wGfTsToZ-hDZ-Ltpk9MMju0QSQ8vhMooAtgus1fnRc7_dicD40GqR3jJRCoDNPz-JblwkWFgWwiSuoK1xZv5MD_yMDgZySUp9aI8rqgcNyOaajiWyUP49fBRMjBlLamXNGmPevQYHFdhv1D9MxU7Crvfcu0HUH2W-NsvAQpLV7py2SiVj5nHWAo8sEajJITM0QxU8qRolKTqXFQVDb4MIIbjsY1J-HeTKYF0vmeNCFwxXrwJU1FWA%3Ffife%3Ds16383"
+        ],
+        "members": [],
+        "source": {
+          "provider": "清水ひなた 日向坂46聖地マイマップ",
+          "url": "https://www.google.com/maps/d/viewer?mid=14Otcijw10dc-Fyu1P-q-BygLgiLK2sQ",
+          "mapId": "14Otcijw10dc-Fyu1P-q-BygLgiLK2sQ",
+          "layer": "映画・ドラマ・TV番組・雑誌・新聞",
+          "tags": [
+            "日向坂46",
+            "映画・ドラマ・TV番組・雑誌・新聞"
+          ],
+          "name": "COCO-MAT TOKYO",
+          "group": "日向坂46"
+        },
+        "classification": {
+          "category": "映画・ドラマ・TV番組・雑誌・新聞",
+          "subcategory": "映画・ドラマ・TV番組・雑誌・新聞",
+          "method": "source-layer",
+          "status": "source"
+        },
+        "classificationCandidates": {
+          "members": [],
+          "projects": [],
+          "contentTypes": []
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          139.7593854,
+          35.6707981
+        ]
+      },
+      "properties": {
+        "id": "mymaps:14Otcijw10dc-Fyu1P-q-BygLgiLK2sQ:ed6f93349c118ddd6814",
+        "sourceKey": "mymaps:14Otcijw10dc-Fyu1P-q-BygLgiLK2sQ:ed6f93349c118ddd6814",
+        "name": "さばめしの鯖匠 極 日比谷店",
+        "category": "映画・ドラマ・TV番組・雑誌・新聞",
+        "subcategory": "映画・ドラマ・TV番組・雑誌・新聞",
+        "categoryColor": "#5BC2AE",
+        "address": "",
+        "sceneTitle": "さばめしの鯖匠 極 日比谷店",
+        "sceneNote": "2026.12.20 O.A.「有吉ぃぃeeeee!」#370で丹生明里が訪れたサバ料理のお店。",
+        "sourceLabel": "清水ひなた 日向坂46聖地マイマップ",
+        "sourceUrl": "https://www.google.com/maps/d/viewer?mid=14Otcijw10dc-Fyu1P-q-BygLgiLK2sQ",
+        "referenceUrl": "https://www.google.com/maps/d/viewer?mid=14Otcijw10dc-Fyu1P-q-BygLgiLK2sQ",
+        "tags": [
+          "日向坂46",
+          "映画・ドラマ・TV番組・雑誌・新聞"
+        ],
+        "images": [
+          "/api/proxy-image?url=https%3A%2F%2Fmymaps.usercontent.google.com%2Fhostedimage%2Fm%2F%2A%2F3ABkJAZjAN8HTVIwSunXaq8Cc8kCNSsBaLn5J9RhAOnOZHLJ0CxVfERWB3VbZZWeTH4aNW6fKzoXS48RajYST_7HYJFyVS-3APLmfGCj9VZNJqr2rOHJrN8UXURwBlbVeJJLdoc4FIdH9_M2g58hdQ5puLePsxZe45CMtc84hMcSPhreO5MJxKTRT5V5QVhgxDcOmd05cscFxrQP3vXHY1nxQZxzW7DvWgruvuOuADuGCIMzusPaWLyIvmb0g3OE%3Ffife%3Ds16383",
+          "/api/proxy-image?url=https%3A%2F%2Fmymaps.usercontent.google.com%2Fhostedimage%2Fm%2F%2A%2F3ABkJAZiOcFl962N6xTyt8vKfNqz2u_P5B9tL8RvoFbu3RHERzfQWMrV5xwyDfXEBucLcYbU1f8CwbqxmLXU88JU0kCXTgzui6Enxs0OfgW0_bLP4nG1h-yE6lOxCqzUCokz3nCVajDUByIyZwtw3KwhT6AoA-xO4g4B0y-NZlFE6NPaI9SH4HXK_8cwBi5Lc9We3bcQcc1E3V1wOm6fwFit9M2ibf17_DlolC_NPueJG42j4ZUypwpGRl3u11ww%3Ffife%3Ds16383",
+          "/api/proxy-image?url=https%3A%2F%2Fmymaps.usercontent.google.com%2Fhostedimage%2Fm%2F%2A%2F3ABkJAZgjf_wgjSFdyTbRINVIbIni0Aac4Hs3Ny5Vkved9IJcuc__rHg-cQBTRQq1KjI5RhTJZaF_rn_7OQHgDUEUcRMwJtj5dPH5Q--7gGs4Ag9Qc4RZBeSgwk20EgbK5xorI_JA6Y_dTFBBimPgiDswpQKuOzvc_b1F1sUUHiTUFEx_cyDWWVq958y1f3BHfYty4eQTujoB0rw8W-S3UVy7dfgsQT7QZ0quuGY7Ae9zexZOXEB2SjF-a3lZd9Q%3Ffife%3Ds16383",
+          "/api/proxy-image?url=https%3A%2F%2Fmymaps.usercontent.google.com%2Fhostedimage%2Fm%2F%2A%2F3ABkJAZga35p8TzOVC--6uNj9F35jg5YN83almO2-p5PBivCS4Np-YVWuFnBPaxBzsiszFso3cwDbYzqD_t3_EsOhVWa_RM7PAcjCW7XlNehuBT5JhToaS-3LcLFJnh4xV0p3sZoUVgWQev3UP0pctUXWvmaem7e_Lr13q0sjGJSG9_sMi5PFVol1kYxMwB7qpiPOVyGaoXHojYnruSODoVqr-nYXWGY19xyUsJA15FN9PF8LjafHK3vVH9K3v5A%3Ffife%3Ds16383",
+          "/api/proxy-image?url=https%3A%2F%2Fmymaps.usercontent.google.com%2Fhostedimage%2Fm%2F%2A%2F3ABkJAZhoHmhFpeqBdV85xBoGf4MqF7BooHNoc5r7w05_wQ9jNVtLot0rgNQeF1vUQeFFEM2q8usmZeaRtMIX_CN2OWg_mlSAPYhC-6CxEYKdCSgymly4UC1Rt7kCLj_yEatN6fCNQkJ-4e4We3h2HblK9ceWVEkVljAxiqT9E_ovWSdOaRPx2FwxMz4W9Are3Wgmp8aPgmvq-Rnj6_STICmgCMP7_4GEyCnozoZx952UHfePz8iqWPmWY8pwQfw%3Ffife%3Ds16383",
+          "/api/proxy-image?url=https%3A%2F%2Fmymaps.usercontent.google.com%2Fhostedimage%2Fm%2F%2A%2F3ABkJAZgJelzG_2kHlx6vcKrClrX_yFVV5PVvOBL410cPsldFGpPtXUGcP-zW62flejFMM_d3gOBR0hOBQNqOjn5xJKGwhyufLbuzSRM76kxeQQpcIVDYNNJINBrOlBbe5o_57N4kNOfSrGMsIV9q4XlUpyD_GLk410V2sarbj3J6TM_OLZa3T1hyuxj6xN1pGc5jdR65M1655Tv5Fi8qR6SotM6LKhWuJynTLNOg8-Q0Gph11Tzdl_elzqGDrSc%3Ffife%3Ds16383",
+          "/api/proxy-image?url=https%3A%2F%2Fmymaps.usercontent.google.com%2Fhostedimage%2Fm%2F%2A%2F3ABkJAZjeOWR-IeWcDiW9cf0CpyVcTV_KrqUjsuc5wIM1-6_XpYZJKk7NLtJL6BcJS3N5vpfP-nUamcdcppHjfPfvMzKIijpR23nCpqHCi8urZWEOsI8p9w2sTus38X7sMn8jZmwkODYk_6z7Ys1_s-ZVGpJkB-jyZ0tJ1cJt8fmrDOHLhSW7qv4hT6u0Y_iTlyEAlBZQb2uHz9eiElvqaOCbuEkmU_0UST7JPrxeSE6H_Yb2s0g1ITyo-d2ksb4%3Ffife%3Ds16383",
+          "/api/proxy-image?url=https%3A%2F%2Fmymaps.usercontent.google.com%2Fhostedimage%2Fm%2F%2A%2F3ABkJAZjBlglRBFfintG1CVQLptdVhqX_hu3cQQnCV0r75PsWDnLrjMKWD-0vWsMNIIVOS0yJQmrNuGDMSaFfdFA8d9NujvASBTNgZDPYYKvDMfpS_NcCHTrBihZxfiVwQFBEJxbPWroWa4EVpZC4McAfOD4khPcBfwT2kjjc5tKcz505Uee3gLTNbahfFd18bQX2vtrfokthv8jZuU-v_KkZRU3SRzElOWfC1M5vQWW0POjotjHC3LKdd0H1zH8%3Ffife%3Ds16383",
+          "/api/proxy-image?url=https%3A%2F%2Fmymaps.usercontent.google.com%2Fhostedimage%2Fm%2F%2A%2F3ABkJAZgvX-lNmXbIt0iUzd6a4p84YVuXC7asPXQc07s7tnB5_DCK3p8BiO4OlqE5uxRdefpuvmgtVugHtpg1QQnRQnIqM6KHzeNIWht_USS3MWS4IiswVbc4LxveqKuYtA7RMehAc4Tc-uG5YHItC3bBJ5YtBRWazUAXP9BAAKfeLVNihOn5FyNGbemk-kGLukqEHuMFkbNAIsPI4ZWiKmaG_luLsq10MY8h2y6WEcZLrUyDTPTpRaxHLtyMxEY%3Ffife%3Ds16383"
+        ],
+        "members": [],
+        "source": {
+          "provider": "清水ひなた 日向坂46聖地マイマップ",
+          "url": "https://www.google.com/maps/d/viewer?mid=14Otcijw10dc-Fyu1P-q-BygLgiLK2sQ",
+          "mapId": "14Otcijw10dc-Fyu1P-q-BygLgiLK2sQ",
+          "layer": "映画・ドラマ・TV番組・雑誌・新聞",
+          "tags": [
+            "日向坂46",
+            "映画・ドラマ・TV番組・雑誌・新聞"
+          ],
+          "name": "さばめしの鯖匠 極 日比谷店",
+          "group": "日向坂46"
+        },
+        "classification": {
+          "category": "映画・ドラマ・TV番組・雑誌・新聞",
+          "subcategory": "映画・ドラマ・TV番組・雑誌・新聞",
+          "method": "source-layer",
+          "status": "source"
+        },
+        "classificationCandidates": {
+          "members": [],
+          "projects": [],
+          "contentTypes": []
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          139.739776,
+          35.6983579
+        ]
+      },
+      "properties": {
+        "id": "mymaps:14Otcijw10dc-Fyu1P-q-BygLgiLK2sQ:56f7ed7745ed167795e4",
+        "sourceKey": "mymaps:14Otcijw10dc-Fyu1P-q-BygLgiLK2sQ:56f7ed7745ed167795e4",
+        "name": "東京日仏学院（旧アンスティチュ・フランセ 東京）",
+        "category": "シングル・アルバム（ロケ地）",
+        "subcategory": "シングル・アルバム（ロケ地）",
+        "categoryColor": "#5BC2AE",
+        "address": "",
+        "sceneTitle": "東京日仏学院（旧アンスティチュ・フランセ 東京）",
+        "sceneNote": "19th『アーカイブ』ティザー https://x.com/hinatazaka46/status/2124104681156935892 題名: 19thシングル",
+        "sourceLabel": "清水ひなた 日向坂46聖地マイマップ",
+        "sourceUrl": "https://www.google.com/maps/d/viewer?mid=14Otcijw10dc-Fyu1P-q-BygLgiLK2sQ",
+        "referenceUrl": "https://www.google.com/maps/d/viewer?mid=14Otcijw10dc-Fyu1P-q-BygLgiLK2sQ",
+        "tags": [
+          "日向坂46",
+          "シングル・アルバム（ロケ地）"
+        ],
+        "images": [
+          "/api/proxy-image?url=https%3A%2F%2Fmymaps.usercontent.google.com%2Fhostedimage%2Fm%2F%2A%2F3ABkJAZg7GDJtdIzw69C82MDfFqd3ImLBO5V4GqQ4bJUGJtEWJGl1x_X8MWPdAKCivMvYFESlFV7stNoPC2Q2NLX6uir8EdnfCTq41oZcSxb_1MCjRRpAQqTRPIhPWoofhnl6nvSd_A_scAU-xNY9MwtZ86mjfM1_8T4XUldWPPggjaD1S1tcU2Zq2_xaUZJdY470stphXczaaCp5pRWAooMPuWrq0uy9sVFyR9qMTC5YNT4sFq0GBXFL_I0z5tc%3Ffife%3Ds16383"
+        ],
+        "members": [],
+        "source": {
+          "provider": "清水ひなた 日向坂46聖地マイマップ",
+          "url": "https://www.google.com/maps/d/viewer?mid=14Otcijw10dc-Fyu1P-q-BygLgiLK2sQ",
+          "mapId": "14Otcijw10dc-Fyu1P-q-BygLgiLK2sQ",
+          "layer": "シングル・アルバム（ロケ地）",
+          "tags": [
+            "日向坂46",
+            "シングル・アルバム（ロケ地）"
+          ],
+          "name": "東京日仏学院（旧アンスティチュ・フランセ 東京）",
+          "group": "日向坂46"
+        },
+        "classification": {
+          "category": "シングル・アルバム（ロケ地）",
+          "subcategory": "シングル・アルバム（ロケ地）",
           "method": "source-layer",
           "status": "source"
         },
