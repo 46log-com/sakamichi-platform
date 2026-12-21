@@ -5,14 +5,14 @@ import type { Language } from '@/stores/language';
 
 // One-time popup (2026-10-28): desktop only, marked seen as soon as it shows. Bump the id for the next one.
 const STORAGE_KEY = 'feature-announcement-seen';
-const ANNOUNCEMENT_ID = 'miguri-sync-1.1.29.7-2026-12-20';
+const ANNOUNCEMENT_ID = 'miguri-sync-1.1.29.8-2026-12-21';
 const DESKTOP = '(min-width: 1024px) and (hover: hover) and (pointer: fine)';
 
 const COPY: Record<Language, { title: string; lead: string; points: string[]; note: string; go: string; close: string; x: string }> = {
   zh: {
     title: 'Music 履历已更新：请再同步一次',
     lead: 'Music 的中签数和保有数现在分开统计。',
-    points: ['中签率按抽选结果计算。只有已核实付款或保有的券才计入持券和金额。', '以前年份的持券显示为 0？请更新到扩展 1.1.29.7，在扩展设置里启用「Music 订单核对」，再到「咪咕力管理」同步 Music。'],
+    points: ['中签率按抽选结果计算。只有已核实付款或保有的券才计入持券和金额。', '以前年份的持券显示为 0？请更新到扩展 1.1.29.8（Chrome 会请你接受新权限），再到「咪咕力管理」同步 Music。'],
     note: '已付款但没使用的券仍计入。Meets 的应募费用计算方式不变。',
     go: '去同步',
     close: '知道了',
@@ -21,7 +21,7 @@ const COPY: Record<Language, { title: string; lead: string; points: string[]; no
   ja: {
     title: 'Music 履歴を修正しました：もう一度同期してください',
     lead: 'Music の当選数と保有数を分けて集計します。',
-    points: ['当選率は抽選結果から算出し、保有枚数と金額には入金または保有を確認できた分だけを含めます。', '過去の年の保有枚数が 0 のままの方は、拡張機能を 1.1.29.7 に更新し、拡張機能の設定で「Music 注文履歴の照合」を有効にしてから、「ミーグリ管理」で Music を再同期してください。'],
+    points: ['当選率は抽選結果から算出し、保有枚数と金額には入金または保有を確認できた分だけを含めます。', '過去の年の保有枚数が 0 のままの方は、拡張機能を 1.1.29.8 に更新し（Chrome が新しい権限の承認を求めます）、「ミーグリ管理」で Music を再同期してください。'],
     note: '支払い済みの未使用券も含みます。Meets の応募費用の計算方法は変わりません。',
     go: '同期する',
     close: 'OK',
@@ -30,7 +30,7 @@ const COPY: Record<Language, { title: string; lead: string; points: string[]; no
   en: {
     title: 'Music history fixed: please sync again',
     lead: 'Music now separates lottery wins from ticket holdings.',
-    points: ['Win rates use the original draw. Only confirmed payments or holdings count toward tickets and spending.', 'Past years showing 0 tickets? Update the extension to 1.1.29.7, turn on the Music order check (Music 注文履歴の照合) in its settings, then sync Music again in Miguri Manager.'],
+    points: ['Win rates use the original draw. Only confirmed payments or holdings count toward tickets and spending.', 'Past years showing 0 tickets? Update the extension to 1.1.29.8 (Chrome asks you to accept a new permission), then sync Music again in Miguri Manager.'],
     note: 'Paid tickets still count if unused. Meets application costs are unchanged.',
     go: 'Go sync',
     close: 'Got it',
