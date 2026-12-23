@@ -184107,6 +184107,59 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          139.7527577,
+          35.668128
+        ]
+      },
+      "properties": {
+        "id": "mymaps:14Otcijw10dc-Fyu1P-q-BygLgiLK2sQ:03a0180389ff4b8bc3dc",
+        "sourceKey": "mymaps:14Otcijw10dc-Fyu1P-q-BygLgiLK2sQ:03a0180389ff4b8bc3dc",
+        "name": "カレーノトリコ新橋出張所",
+        "category": "映画・ドラマ・TV番組・雑誌・新聞",
+        "subcategory": "映画・ドラマ・TV番組・雑誌・新聞",
+        "categoryColor": "#5BC2AE",
+        "address": "",
+        "sceneTitle": "カレーノトリコ新橋出張所",
+        "sceneNote": "2025.05.11 O.A.「有吉ぃぃeeeee!」で丹生明里が同番組に日向坂46卒業後初出演を果たし、カレーを食べたお店。",
+        "sourceLabel": "清水ひなた 日向坂46聖地マイマップ",
+        "sourceUrl": "https://www.google.com/maps/d/viewer?mid=14Otcijw10dc-Fyu1P-q-BygLgiLK2sQ",
+        "referenceUrl": "https://www.google.com/maps/d/viewer?mid=14Otcijw10dc-Fyu1P-q-BygLgiLK2sQ",
+        "tags": [
+          "日向坂46",
+          "映画・ドラマ・TV番組・雑誌・新聞"
+        ],
+        "images": [],
+        "members": [],
+        "source": {
+          "provider": "清水ひなた 日向坂46聖地マイマップ",
+          "url": "https://www.google.com/maps/d/viewer?mid=14Otcijw10dc-Fyu1P-q-BygLgiLK2sQ",
+          "mapId": "14Otcijw10dc-Fyu1P-q-BygLgiLK2sQ",
+          "layer": "映画・ドラマ・TV番組・雑誌・新聞",
+          "tags": [
+            "日向坂46",
+            "映画・ドラマ・TV番組・雑誌・新聞"
+          ],
+          "name": "カレーノトリコ新橋出張所",
+          "group": "日向坂46"
+        },
+        "classification": {
+          "category": "映画・ドラマ・TV番組・雑誌・新聞",
+          "subcategory": "映画・ドラマ・TV番組・雑誌・新聞",
+          "method": "source-layer",
+          "status": "source"
+        },
+        "classificationCandidates": {
+          "members": [],
+          "projects": [],
+          "contentTypes": []
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           136.922372,
           35.2396281
         ]
@@ -185388,6 +185441,116 @@
             "映画・ドラマ・TV番組・雑誌・新聞"
           ],
           "name": "アドレス・サービス株式会社 東金サービスセンター",
+          "group": "日向坂46"
+        },
+        "classification": {
+          "category": "映画・ドラマ・TV番組・雑誌・新聞",
+          "subcategory": "映画・ドラマ・TV番組・雑誌・新聞",
+          "method": "source-layer",
+          "status": "source"
+        },
+        "classificationCandidates": {
+          "members": [],
+          "projects": [],
+          "contentTypes": []
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          140.3796915,
+          35.5615742
+        ]
+      },
+      "properties": {
+        "id": "mymaps:14Otcijw10dc-Fyu1P-q-BygLgiLK2sQ:2eb1b37535e0770dcaae",
+        "sourceKey": "mymaps:14Otcijw10dc-Fyu1P-q-BygLgiLK2sQ:2eb1b37535e0770dcaae",
+        "name": "アドレス・サービス（株）東金第３センター",
+        "category": "映画・ドラマ・TV番組・雑誌・新聞",
+        "subcategory": "映画・ドラマ・TV番組・雑誌・新聞",
+        "categoryColor": "#5BC2AE",
+        "address": "",
+        "sceneTitle": "アドレス・サービス（株）東金第３センター",
+        "sceneNote": "https://www.youtube.com/embed/_piQVqj-jAE 2025.08.16 O.A.「カンニング竹山のイチバン研究所」＃109で平岡海月が取材に訪れた企業。番組内では「アイロボット関東テクニカルセンター」として登場。https://www.youtube.com/watch?v=_piQVqj-jAE&t=1s",
+        "sourceLabel": "清水ひなた 日向坂46聖地マイマップ",
+        "sourceUrl": "https://www.google.com/maps/d/viewer?mid=14Otcijw10dc-Fyu1P-q-BygLgiLK2sQ",
+        "referenceUrl": "https://www.google.com/maps/d/viewer?mid=14Otcijw10dc-Fyu1P-q-BygLgiLK2sQ",
+        "tags": [
+          "日向坂46",
+          "映画・ドラマ・TV番組・雑誌・新聞"
+        ],
+        "images": [
+          "https://img.youtube.com/vi/_piQVqj-jAE/hqdefault.jpg"
+        ],
+        "members": [],
+        "source": {
+          "provider": "清水ひなた 日向坂46聖地マイマップ",
+          "url": "https://www.google.com/maps/d/viewer?mid=14Otcijw10dc-Fyu1P-q-BygLgiLK2sQ",
+          "mapId": "14Otcijw10dc-Fyu1P-q-BygLgiLK2sQ",
+          "layer": "映画・ドラマ・TV番組・雑誌・新聞",
+          "tags": [
+            "日向坂46",
+            "映画・ドラマ・TV番組・雑誌・新聞"
+          ],
+          "name": "アドレス・サービス（株）東金第３センター",
+          "group": "日向坂46"
+        },
+        "classification": {
+          "category": "映画・ドラマ・TV番組・雑誌・新聞",
+          "subcategory": "映画・ドラマ・TV番組・雑誌・新聞",
+          "method": "source-layer",
+          "status": "source"
+        },
+        "classificationCandidates": {
+          "members": [],
+          "projects": [],
+          "contentTypes": []
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          140.3024057,
+          35.6596497
+        ]
+      },
+      "properties": {
+        "id": "mymaps:14Otcijw10dc-Fyu1P-q-BygLgiLK2sQ:450282f4f8f24f427fbc",
+        "sourceKey": "mymaps:14Otcijw10dc-Fyu1P-q-BygLgiLK2sQ:450282f4f8f24f427fbc",
+        "name": "アドレスサービス株式会社 千葉COC",
+        "category": "映画・ドラマ・TV番組・雑誌・新聞",
+        "subcategory": "映画・ドラマ・TV番組・雑誌・新聞",
+        "categoryColor": "#5BC2AE",
+        "address": "",
+        "sceneTitle": "アドレスサービス株式会社 千葉COC",
+        "sceneNote": "https://www.youtube.com/embed/_piQVqj-jAE 2025.08.16 O.A.「カンニング竹山のイチバン研究所」＃109で平岡海月が取材に訪れた企業。番組内では「LOVOT病院」として登場。https://www.youtube.com/watch?v=_piQVqj-jAE&t=1s",
+        "sourceLabel": "清水ひなた 日向坂46聖地マイマップ",
+        "sourceUrl": "https://www.google.com/maps/d/viewer?mid=14Otcijw10dc-Fyu1P-q-BygLgiLK2sQ",
+        "referenceUrl": "https://www.google.com/maps/d/viewer?mid=14Otcijw10dc-Fyu1P-q-BygLgiLK2sQ",
+        "tags": [
+          "日向坂46",
+          "映画・ドラマ・TV番組・雑誌・新聞"
+        ],
+        "images": [
+          "https://img.youtube.com/vi/_piQVqj-jAE/hqdefault.jpg"
+        ],
+        "members": [],
+        "source": {
+          "provider": "清水ひなた 日向坂46聖地マイマップ",
+          "url": "https://www.google.com/maps/d/viewer?mid=14Otcijw10dc-Fyu1P-q-BygLgiLK2sQ",
+          "mapId": "14Otcijw10dc-Fyu1P-q-BygLgiLK2sQ",
+          "layer": "映画・ドラマ・TV番組・雑誌・新聞",
+          "tags": [
+            "日向坂46",
+            "映画・ドラマ・TV番組・雑誌・新聞"
+          ],
+          "name": "アドレスサービス株式会社 千葉COC",
           "group": "日向坂46"
         },
         "classification": {
@@ -199893,59 +200056,6 @@
             "映画・ドラマ・TV番組・雑誌・新聞"
           ],
           "name": "日向市美々津児童遊園",
-          "group": "日向坂46"
-        },
-        "classification": {
-          "category": "映画・ドラマ・TV番組・雑誌・新聞",
-          "subcategory": "映画・ドラマ・TV番組・雑誌・新聞",
-          "method": "source-layer",
-          "status": "source"
-        },
-        "classificationCandidates": {
-          "members": [],
-          "projects": [],
-          "contentTypes": []
-        }
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          139.7527577,
-          35.668128
-        ]
-      },
-      "properties": {
-        "id": "mymaps:14Otcijw10dc-Fyu1P-q-BygLgiLK2sQ:03a0180389ff4b8bc3dc",
-        "sourceKey": "mymaps:14Otcijw10dc-Fyu1P-q-BygLgiLK2sQ:03a0180389ff4b8bc3dc",
-        "name": "カレーノトリコ新橋出張所",
-        "category": "映画・ドラマ・TV番組・雑誌・新聞",
-        "subcategory": "映画・ドラマ・TV番組・雑誌・新聞",
-        "categoryColor": "#5BC2AE",
-        "address": "",
-        "sceneTitle": "カレーノトリコ新橋出張所",
-        "sceneNote": "有吉eeeeeeで丹生明里がカレーを食べたお店",
-        "sourceLabel": "清水ひなた 日向坂46聖地マイマップ",
-        "sourceUrl": "https://www.google.com/maps/d/viewer?mid=14Otcijw10dc-Fyu1P-q-BygLgiLK2sQ",
-        "referenceUrl": "https://www.google.com/maps/d/viewer?mid=14Otcijw10dc-Fyu1P-q-BygLgiLK2sQ",
-        "tags": [
-          "日向坂46",
-          "映画・ドラマ・TV番組・雑誌・新聞"
-        ],
-        "images": [],
-        "members": [],
-        "source": {
-          "provider": "清水ひなた 日向坂46聖地マイマップ",
-          "url": "https://www.google.com/maps/d/viewer?mid=14Otcijw10dc-Fyu1P-q-BygLgiLK2sQ",
-          "mapId": "14Otcijw10dc-Fyu1P-q-BygLgiLK2sQ",
-          "layer": "映画・ドラマ・TV番組・雑誌・新聞",
-          "tags": [
-            "日向坂46",
-            "映画・ドラマ・TV番組・雑誌・新聞"
-          ],
-          "name": "カレーノトリコ新橋出張所",
           "group": "日向坂46"
         },
         "classification": {
@@ -263711,20 +263821,20 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          140.3796915,
-          35.5615742
+          139.649866,
+          35.705095
         ]
       },
       "properties": {
-        "id": "mymaps:14Otcijw10dc-Fyu1P-q-BygLgiLK2sQ:2eb1b37535e0770dcaae",
-        "sourceKey": "mymaps:14Otcijw10dc-Fyu1P-q-BygLgiLK2sQ:2eb1b37535e0770dcaae",
-        "name": "アドレス・サービス（株）東金第３センター",
+        "id": "mymaps:14Otcijw10dc-Fyu1P-q-BygLgiLK2sQ:74a81899c125534ce4d5",
+        "sourceKey": "mymaps:14Otcijw10dc-Fyu1P-q-BygLgiLK2sQ:74a81899c125534ce4d5",
+        "name": "高円寺駅南口",
         "category": "映画・ドラマ・TV番組・雑誌・新聞",
         "subcategory": "映画・ドラマ・TV番組・雑誌・新聞",
         "categoryColor": "#5BC2AE",
         "address": "",
-        "sceneTitle": "アドレス・サービス（株）東金第３センター",
-        "sceneNote": "https://www.youtube.com/embed/_piQVqj-jAE 2025.08.16 O.A.「カンニング竹山のイチバン研究所」＃109で平岡海月が取材に訪れた企業。番組内では「アイロボット関東テクニカルセンター」として登場。https://www.youtube.com/watch?v=_piQVqj-jAE&t=1s",
+        "sceneTitle": "高円寺駅南口",
+        "sceneNote": "2025.10.31発売「BUBKA」2025年12月号 大野愛実ソログラビア撮影場所。",
         "sourceLabel": "清水ひなた 日向坂46聖地マイマップ",
         "sourceUrl": "https://www.google.com/maps/d/viewer?mid=14Otcijw10dc-Fyu1P-q-BygLgiLK2sQ",
         "referenceUrl": "https://www.google.com/maps/d/viewer?mid=14Otcijw10dc-Fyu1P-q-BygLgiLK2sQ",
@@ -263733,7 +263843,7 @@
           "映画・ドラマ・TV番組・雑誌・新聞"
         ],
         "images": [
-          "https://img.youtube.com/vi/_piQVqj-jAE/hqdefault.jpg"
+          "/api/proxy-image?url=https%3A%2F%2Fmymaps.usercontent.google.com%2Fhostedimage%2Fm%2F%2A%2F3ABkJAZhp4o5z24K-1SM7Gp1xUvpOXaMPj5pyk2jtzcyMTotId2U8xLs8PA1_6yX7b6Io5081YU2BWHSwTXzg8cpdT3DQSOFU1QOmgEUUi5vBEbTsxMEyu7WcZp4d6BYdjsidJlkJtakUJ0mhY64ATQ2xs5dN91ZeAQAY84MUCj39nAWd6tnc9TKEfXQmU3sizEJZJvHQhMSTg55WK1J-F2NtYRZ9aZgm7DPI_4I8bpBJMJPwiFfYRfPQgzSPboc%3Ffife%3Ds16383"
         ],
         "members": [],
         "source": {
@@ -263745,7 +263855,7 @@
             "日向坂46",
             "映画・ドラマ・TV番組・雑誌・新聞"
           ],
-          "name": "アドレス・サービス（株）東金第３センター",
+          "name": "高円寺駅南口",
           "group": "日向坂46"
         },
         "classification": {
@@ -263766,20 +263876,20 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          140.3024057,
-          35.6596497
+          139.6493555,
+          35.7058609
         ]
       },
       "properties": {
-        "id": "mymaps:14Otcijw10dc-Fyu1P-q-BygLgiLK2sQ:450282f4f8f24f427fbc",
-        "sourceKey": "mymaps:14Otcijw10dc-Fyu1P-q-BygLgiLK2sQ:450282f4f8f24f427fbc",
-        "name": "アドレスサービス株式会社 千葉COC",
+        "id": "mymaps:14Otcijw10dc-Fyu1P-q-BygLgiLK2sQ:1667a9a36b991276e9d1",
+        "sourceKey": "mymaps:14Otcijw10dc-Fyu1P-q-BygLgiLK2sQ:1667a9a36b991276e9d1",
+        "name": "お惣菜倉持",
         "category": "映画・ドラマ・TV番組・雑誌・新聞",
         "subcategory": "映画・ドラマ・TV番組・雑誌・新聞",
         "categoryColor": "#5BC2AE",
         "address": "",
-        "sceneTitle": "アドレスサービス株式会社 千葉COC",
-        "sceneNote": "https://www.youtube.com/embed/_piQVqj-jAE 2025.08.16 O.A.「カンニング竹山のイチバン研究所」＃109で平岡海月が取材に訪れた企業。番組内では「LOVOT病院」として登場。https://www.youtube.com/watch?v=_piQVqj-jAE&t=1s",
+        "sceneTitle": "お惣菜倉持",
+        "sceneNote": "2025.10.31発売「BUBKA」2025年12月号 大野愛実ソログラビア撮影場所。",
         "sourceLabel": "清水ひなた 日向坂46聖地マイマップ",
         "sourceUrl": "https://www.google.com/maps/d/viewer?mid=14Otcijw10dc-Fyu1P-q-BygLgiLK2sQ",
         "referenceUrl": "https://www.google.com/maps/d/viewer?mid=14Otcijw10dc-Fyu1P-q-BygLgiLK2sQ",
@@ -263788,7 +263898,7 @@
           "映画・ドラマ・TV番組・雑誌・新聞"
         ],
         "images": [
-          "https://img.youtube.com/vi/_piQVqj-jAE/hqdefault.jpg"
+          "/api/proxy-image?url=https%3A%2F%2Fmymaps.usercontent.google.com%2Fhostedimage%2Fm%2F%2A%2F3ABkJAZhe1bpcR8JJ39PORFNBv7_3UhN2ebJ7s6K3NBE_XTTZMQnfDmIGdM-7v5taTEPXgxIQAmu8X4q2wv5ETRbnPEq4cVg-OBPZlaoXWAfE_JQt4vtwxrDFTzWKE22MZDOCvSepZbvjzZUayksUw6hUbiOT9N6NCaPEiqKgA8SX1PSeCMzd7zCTJFgs21bk0S9XeeFz35rjCMh2pVAOiktGcRPGfqm4SCo-nBiIb3PFiB6lj6be43jQK2S2rYk%3Ffife%3Ds16383"
         ],
         "members": [],
         "source": {
@@ -263800,7 +263910,7 @@
             "日向坂46",
             "映画・ドラマ・TV番組・雑誌・新聞"
           ],
-          "name": "アドレスサービス株式会社 千葉COC",
+          "name": "お惣菜倉持",
           "group": "日向坂46"
         },
         "classification": {
