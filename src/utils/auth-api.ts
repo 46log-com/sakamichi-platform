@@ -31,6 +31,8 @@ export interface ApiResponse<T = unknown> {
   message?: string;
   error?: string;
   data?: T;
+  /** HTTP status of the answer; absent when no JSON answer arrived (network error, timeout, non-JSON body). */
+  httpStatus?: number;
 }
 
 export interface LoginResponse {
@@ -540,11 +542,11 @@ async function apiFetch<T>(
           },
           ...options,
         });
-        return await retry.json() as ApiResponse<T>;
+        return { ...await retry.json() as ApiResponse<T>, httpStatus: retry.status };
       }
     }
 
-    return data;
+    return { ...data, httpStatus: res.status };
   } catch (err) {
     console.error('[apiFetch]', url, err);
     return { success: false, error: 'network_error', message: '网络连接失败，请检查网络或稍后重试' };
