@@ -124,3 +124,26 @@ test('writes need JSON; refresh and the Ko-fi webhook keep working without it', 
   assert.equal((await call(e, '/api/webhook/kofi', { method: 'POST', body: kofi })).status, 200);
   assert.equal((await call(e, '/api/auth/me')).status, 401);
 });
+
+test('the Ko-fi webhook is ignored unless it carries the configured verification token', async () => {
+  const payment = { message_id: 'm', type: 'Donation', email: 'victim@example.com', amount: '5.00', currency: 'USD', kofi_transaction_id: 'tx-1' };
+  const post = async (e, data) => {
+    let queries = 0;
+    const prepare = e.DB.prepare;
+    e.DB.prepare = sql => { queries++; return prepare(sql); };
+    const res = await call(e, '/api/webhook/kofi', { method: 'POST', body: new URLSearchParams({ data: JSON.stringify(data) }) });
+    assert.equal(res.status, 200);
+    return queries;
+  };
+  // Secret not configured: nothing is processed, with or without a token in the body.
+  for (const configured of [undefined, '']) {
+    for (const data of [payment, { ...payment, verification_token: '' }, { ...payment, verification_token: null }]) {
+      assert.equal(await post({ ...env(), KOFI_VERIFICATION_TOKEN: configured }, data), 0);
+    }
+  }
+  // Secret configured: missing, wrong or non-string tokens are ignored; the right one is processed.
+  for (const data of [payment, { ...payment, verification_token: 'wrong' }, { ...payment, verification_token: ['kofi'] }, null]) {
+    assert.equal(await post(env(), data), 0);
+  }
+  assert.ok(await post(env(), { ...payment, verification_token: 'kofi' }) > 0);
+});
