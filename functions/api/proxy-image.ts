@@ -10,7 +10,8 @@
  * - 限制响应大小 ≤ 10MB
  * - 设置 24h 浏览器 + Cloudflare CDN 缓存
  * - 只返回位图（jpg/png/gif/webp/avif）：HTML / SVG 都能跑脚本，经本代理就成了 46log.com 同源内容（2026-10-10 安全修复）
- * - 跟随重定向，但最终地址也必须在白名单内
+ * - 只代理 https 地址
+ * - 手动跟随重定向（最多 3 次）：每一跳在请求之前都必须是白名单内的 https 地址
  */
 
 const ALLOWED_HOSTS = [
@@ -41,6 +42,7 @@ function rasterType(upstreamType: string | null, url: URL): string | null {
   return ['', 'application/octet-stream', 'binary/octet-stream'].includes(type) ? RASTER_BY_EXT[ext] ?? null : null;
 }
 const CACHE_TTL = 86400; // 24h
+const MAX_REDIRECTS = 3;
 
 function isAllowed(url: URL): boolean {
   return ALLOWED_HOSTS.some(
@@ -64,8 +66,8 @@ export const onRequest: PagesFunction = async (context) => {
     return new Response('Invalid URL', { status: 400 });
   }
 
-  if (!['http:', 'https:'].includes(targetUrl.protocol)) {
-    return new Response('Only http/https allowed', { status: 403 });
+  if (targetUrl.protocol !== 'https:') {
+    return new Response('Only https allowed', { status: 403 });
   }
 
   if (!isAllowed(targetUrl)) {
@@ -73,16 +75,35 @@ export const onRequest: PagesFunction = async (context) => {
   }
 
   try {
-    const upstream = await fetch(targetUrl.href, {
-      headers: { 'User-Agent': 'sakamichi-platform-image-proxy/1.0' },
-      cf: { cacheTtl: CACHE_TTL },
-    });
+    // Follow redirects by hand so that a host outside the allowlist is never requested.
+    let current = targetUrl;
+    let upstream: Response;
+    for (let hops = 0; ; hops++) {
+      upstream = await fetch(current.href, {
+        headers: { 'User-Agent': 'sakamichi-platform-image-proxy/1.0' },
+        cf: { cacheTtl: CACHE_TTL },
+        redirect: 'manual',
+      });
+      const location = [301, 302, 303, 307, 308].includes(upstream.status) ? upstream.headers.get('location') : null;
+      if (!location) break;
+      await upstream.body?.cancel();
+      if (hops >= MAX_REDIRECTS) {
+        return new Response('Too many redirects', { status: 502 });
+      }
+      let next: URL;
+      try {
+        next = new URL(location, current);
+      } catch {
+        return new Response('Invalid redirect', { status: 502 });
+      }
+      if (next.protocol !== 'https:' || !isAllowed(next)) {
+        return new Response('Redirected to a host that is not allowed', { status: 403 });
+      }
+      current = next;
+    }
 
     if (!upstream.ok) {
       return new Response(`Upstream error: ${upstream.status}`, { status: upstream.status });
-    }
-    if (upstream.url && !isAllowed(new URL(upstream.url))) {
-      return new Response('Redirected to a host that is not allowed', { status: 403 });
     }
     const contentType = rasterType(upstream.headers.get('content-type'), targetUrl);
     if (!contentType) {
