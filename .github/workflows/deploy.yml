@@ -9,8 +9,12 @@ on:
     branches: [sakamichi-platform]
   push:
     branches: [sakamichi-platform]
-    # Homeserver 每天约 4 次推送这个文件；网站直接从 GitHub 读取它，不需要部署。
-    paths-ignore: [public/seichi/hinatazaka-all.geojson]
+    # Homeserver 每天多次推送这些文件；网站直接从 GitHub 读取它们（functions/api/seichi-data/[map].ts 的 SOURCES），不需要部署。
+    paths-ignore:
+      - public/seichi/hinatazaka-all.geojson
+      - public/seichi/oversea.geojson
+      - public/seichi/sakurazaka-all.geojson
+      - public/seichi/yamakawa-ui.geojson
   workflow_dispatch:
 
 permissions:
