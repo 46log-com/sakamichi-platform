@@ -121,3 +121,12 @@ test('Replay defaults to the season year: December and the following January bot
   assert.equal(pickReplayYear(2027, [2027, 2026], december), 2027);
   assert.equal(pickReplayYear(2024, [2027, 2026], december), null);
 });
+
+test('保有日数 counts the days of the tickets in 保有: a サイン会 day is not one', () => {
+  const sign = { id: 's', member: '谷口愛季', date: '2026-07-01', slot: 0, tickets: 1, status: 'won', source: 'fortunemeets', category: 'サイン会', group: 'sakurazaka', signLots: 1 };
+  const signOnly = card(2026, [sign]);
+  assert.equal(signOnly.won, 0);
+  assert.equal(signOnly.wonMembers, 0);
+  assert.equal(signOnly.wonDays, 0);
+  assert.equal(card(2026, [sign, music('a', '山川宇衣', '2026-03-02', 4, 3)]).wonDays, 1);
+});

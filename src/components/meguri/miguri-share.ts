@@ -123,7 +123,7 @@ export function buildMiguriShareCard({ entries, dashboard, period, group, catego
     rate: dashboard.totalApplied > 0 ? dashboard.winRate : null,
     wonMembers: won.size,
     topGroup,
-    wonDays: new Set(entries.filter((entry) => yearOf(entry.date) !== null && heldOf(entry) > 0).map((entry) => entry.date)).size,
+    wonDays: new Set(entries.filter((entry) => isMiguriLotteryResult(entry) && yearOf(entry.date) !== null && heldOf(entry) > 0).map((entry) => entry.date)).size,
     // Without prices the shares fall back to ticket counts, and 推しタイプ (a spend concentration) would say DD.
     oshiType: spent ? ja(`oshi_${dashboard.oshiType}` as Parameters<typeof ja>[0]) : '—',
     ranking: [...won.entries()]
