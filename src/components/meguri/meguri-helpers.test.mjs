@@ -939,3 +939,17 @@ test('下一站 and member counts schedule only held tickets: a 失効 applicati
   assert.deepEqual(dashboard.nextStops.map((stop) => [stop.date, stop.tickets]), [['2026-10-31', 2]]);
   assert.deepEqual(dashboard.nextStops[0].rows.map((r) => [r.member, r.tickets]), [['谷口愛季', 2]]);
 });
+
+test('成员排行 leaves out applications without a result yet, like the totals', () => {
+  const row = (id, extra) => ({
+    id, member: '山川宇衣', date: '2026-12-27', slot: 1, tickets: 4, status: 'won', source: 'fortunemusic', category: '個別ミーグリ',
+    appliedTickets: 4, wonTickets: 2, paidTickets: 2, ...extra,
+  });
+  const dashboard = aggregateMiguriDashboard([
+    row('drawn'),
+    row('pending', { slot: 2, tickets: 6, status: 'planned', appliedTickets: 6, wonTickets: 0, paidTickets: 0 }),
+  ], '2026-12-25');
+  assert.deepEqual([dashboard.totalApplied, dashboard.totalWon], [4, 2]);
+  const [member] = dashboard.memberResults;
+  assert.deepEqual([member.member, member.applied, member.won], ['山川宇衣', 4, 2]);
+});

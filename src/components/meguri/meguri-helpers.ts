@@ -498,7 +498,8 @@ export function aggregateMiguriDashboard(
     categorySpend.set(category, (categorySpend.get(category) || 0) + spendYen);
     const members = laneMembers(entry);
     if (members.length > 1) hasSharedLanes = true;
-    const counts = entryLotteryCounts(entry);
+    // An application without a result yet is not part of a member's 中签率, as in 中签率推移.
+    const counts = entry.status === 'planned' ? { applied: 0, won: 0 } : entryLotteryCounts(entry);
     members.forEach((member, index) => {
       // Split AFTER discounts and rescue deductions. Assign leftover yen in lane order.
       const share = members.length === 1 ? spendYen
