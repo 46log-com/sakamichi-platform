@@ -53,3 +53,33 @@ test('regional restriction only exempts requests whose Origin or Referer is exac
   // Other regions are not restricted.
   assert.equal((await get({}, 'TW')).status, 200);
 });
+
+test('a failed precondition answers 304 or 412 with validators instead of an empty 200', async () => {
+  const notModified = [
+    { 'If-None-Match': '"abc"' },
+    { 'If-Modified-Since': 'Tue, 02 Jun 2026 00:00:00 GMT' },
+  ];
+  const preconditionFailed = [
+    { 'If-Match': '"other"' },
+    { 'If-Unmodified-Since': 'Sun, 31 May 2026 00:00:00 GMT' },
+  ];
+  for (const [status, cases] of [[304, notModified], [412, preconditionFailed]]) {
+    for (const headers of cases) {
+      const res = await get(headers);
+      assert.equal(res.status, status, JSON.stringify(headers));
+      assert.equal(res.headers.get('etag'), '"abc"');
+      assert.equal(res.headers.get('Last-Modified'), 'Mon, 01 Jun 2026 00:00:00 GMT');
+      assert.equal(res.headers.get('Content-Length'), null);
+      assert.equal(res.headers.get('Access-Control-Allow-Origin'), 'https://46log.com');
+      assert.equal(await res.text(), '');
+    }
+  }
+
+  // Preconditions that hold, and unconditional requests, still return the body.
+  for (const headers of [{}, { 'If-None-Match': '"other"' }, { 'If-Match': '"abc"' }]) {
+    const res = await get(headers);
+    assert.equal(res.status, 200, JSON.stringify(headers));
+    assert.equal(res.headers.get('Content-Length'), '5');
+    assert.equal(await res.text(), 'hello');
+  }
+});

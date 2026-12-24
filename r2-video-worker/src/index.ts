@@ -14,6 +14,22 @@ function originOf(value: string): string | null {
   }
 }
 
+/**
+ * Status for a conditional request whose precondition failed (R2 returned the object without a body):
+ * 412 when If-Match / If-Unmodified-Since is the one that failed, otherwise 304.
+ */
+function preconditionFailedStatus(requestHeaders: Headers, object: R2Object): 304 | 412 {
+  const ifMatch = requestHeaders.get('If-Match');
+  if (ifMatch !== null) {
+    const tags = ifMatch.split(',').map((tag) => tag.trim().replace(/^W\//, ''));
+    if (!tags.includes('*') && !tags.includes(object.httpEtag)) return 412;
+  } else {
+    const since = Date.parse(requestHeaders.get('If-Unmodified-Since') || '');
+    if (!Number.isNaN(since) && object.uploaded.getTime() > since) return 412;
+  }
+  return 304;
+}
+
 export default {
   async fetch(request: Request, env: Env): Promise<Response> {
     const url = new URL(request.url);
@@ -123,6 +139,13 @@ export default {
     headers.set('etag', object.httpEtag);
     headers.set('Accept-Ranges', 'bytes');
     headers.set('Cache-Control', 'public, max-age=86400');
+
+    // A failed precondition yields the object's metadata without a body.
+    if (!('body' in object)) {
+      headers.delete('Content-Type');
+      headers.set('Last-Modified', object.uploaded.toUTCString());
+      return new Response(null, { status: preconditionFailedStatus(request.headers, object), headers });
+    }
 
     if (object.range) {
       const r = object.range as { offset: number; length: number };
