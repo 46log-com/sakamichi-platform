@@ -1389,7 +1389,8 @@ export default function UserDashboard() {
   }, []);
 
   useEffect(() => {
-    if (!auth.isLoggedIn && !auth.loading) {
+    // $auth starts signed out; wait for the server's answer before treating the visitor as signed out.
+    if (!auth.isLoggedIn && !auth.loading && auth.initialized) {
       window.location.href = '/auth/login';
       return;
     }
@@ -1401,7 +1402,7 @@ export default function UserDashboard() {
         setLoading(false);
       });
     }
-  }, [auth.isLoggedIn, auth.loading]);
+  }, [auth.isLoggedIn, auth.loading, auth.initialized]);
 
   if (auth.loading || loading) {
     return (
