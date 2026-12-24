@@ -80,12 +80,13 @@ async function verifyToken(token: string, secret: string): Promise<JwtPayload | 
   const [headerB64, payloadB64, sigB64] = parts;
   const key = await getKey(secret);
   const sigData = encoder.encode(`${headerB64}.${payloadB64}`);
-  const sig = base64urlDecode(sigB64);
 
-  const valid = await crypto.subtle.verify('HMAC', key, sig, sigData);
-  if (!valid) return null;
-
+  // Decoding stays inside the try: a malformed token is an invalid token, not an error.
   try {
+    const sig = base64urlDecode(sigB64);
+    const valid = await crypto.subtle.verify('HMAC', key, sig, sigData);
+    if (!valid) return null;
+
     const payload: JwtPayload = JSON.parse(
       new TextDecoder().decode(base64urlDecode(payloadB64)),
     );
