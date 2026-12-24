@@ -4,6 +4,8 @@ import assert from 'node:assert/strict';
 import test from 'node:test';
 import { fileURLToPath } from 'node:url';
 import { build } from 'esbuild';
+import { signAccessToken } from './utils/jwt.ts';
+import { hashPassword } from './utils/password.ts';
 
 const out = await build({ entryPoints: [fileURLToPath(new URL('./index.ts', import.meta.url))], bundle: true, format: 'esm', platform: 'neutral', write: false, logLevel: 'silent', tsconfig: fileURLToPath(new URL('../tsconfig.json', import.meta.url)) });
 const worker = (await import(`data:text/javascript;base64,${Buffer.from(out.outputFiles[0].text).toString('base64')}`)).default;
@@ -167,4 +169,38 @@ test('logout revokes the presented refresh token even without a valid access tok
   }
   // No session at all: still succeeds and clears cookies, without touching the database.
   assert.deepEqual(await logout(null), []);
+});
+
+test('changing the password revokes every refresh token and re-issues the current session', async () => {
+  const e = env();
+  e.DB.users[0].password_hash = await hashPassword('old-password');
+  const tokens = [{ id: 'this-device', user_id: 'victim', revoked: 0 }, { id: 'other-device', user_id: 'victim', revoked: 0 }, { id: 'someone-else', user_id: 'other', revoked: 0 }];
+  const prepare = e.DB.prepare;
+  e.DB.prepare = sql => {
+    if (!sql.includes('refresh_tokens')) return prepare(sql);
+    return { bind: (...args) => ({ async run() {
+      if (sql.startsWith('INSERT INTO refresh_tokens')) tokens.push({ id: args[0], user_id: args[1], revoked: 0 });
+      else if (/^UPDATE refresh_tokens SET revoked = 1 WHERE user_id = \?/.test(sql)) tokens.forEach(t => { if (t.user_id === args[0]) t.revoked = 1; });
+      else throw new Error(`unexpected ${sql}`);
+      return { meta: { changes: 1 } };
+    } }) };
+  };
+  const put = body => call(e, '/api/user/password', { method: 'PUT', headers: { 'Content-Type': 'application/json', Cookie: `access_token=${access}` }, body: JSON.stringify(body) });
+  const access = await signAccessToken('victim', 'admin', e.JWT_SECRET);
+
+  // A wrong current password changes nothing.
+  assert.equal((await put({ currentPassword: 'nope', newPassword: 'new-password' })).status, 401);
+  assert.ok(tokens.every(t => !t.revoked));
+
+  const res = await put({ currentPassword: 'old-password', newPassword: 'new-password' });
+  assert.equal(res.status, 200);
+  assert.equal((await res.json()).success, true);
+  assert.deepEqual(tokens.filter(t => t.revoked).map(t => t.id), ['this-device', 'other-device']);
+  // The caller gets a fresh, unrevoked refresh token (scoped like login's) and a fresh access token.
+  const cookies = res.headers.getSetCookie();
+  const refresh = cookies.find(c => c.startsWith('refresh_token='));
+  assert.match(refresh, /; Path=\/api\/auth; Domain=\.46log\.com$/);
+  const issued = tokens.find(t => t.id === refresh.split(';')[0].split('=')[1]);
+  assert.deepEqual({ user_id: issued.user_id, revoked: issued.revoked }, { user_id: 'victim', revoked: 0 });
+  assert.equal(sub(loggedInAs(res)), 'victim');
 });

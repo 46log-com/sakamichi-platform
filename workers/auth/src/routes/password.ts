@@ -1,7 +1,8 @@
 import type { Env, UserRow } from '../types';
 import { verifyPassword, hashPassword } from '../utils/password';
-import { verifyAccessToken } from '../utils/jwt';
-import { error, success } from '../utils/response';
+import { signAccessToken, verifyAccessToken } from '../utils/jwt';
+import { error, success, setCookies } from '../utils/response';
+import { createRefreshCredential } from '../utils/refresh-token';
 
 function getAccessToken(req: Request): string | null {
   const cookie = req.headers.get('Cookie') || '';
@@ -60,5 +61,17 @@ export async function handleChangePassword(req: Request, env: Env): Promise<Resp
     .bind(newHash, userId)
     .run();
 
-  return success({ message: '密码已修改' });
+  // Sign every session out, then re-issue cookies so the current one keeps working.
+  // (refresh_token is scoped to /api/auth, so the current session cannot be singled out here.)
+  await env.DB.prepare('UPDATE refresh_tokens SET revoked = 1 WHERE user_id = ? AND revoked = 0')
+    .bind(userId)
+    .run();
+
+  const accessToken = await signAccessToken(user.id, user.role, env.JWT_SECRET);
+  const refresh = await createRefreshCredential(env, user.id, user.role);
+
+  return setCookies(success({ message: '密码已修改' }), [
+    { name: 'access_token', value: accessToken, maxAge: 15 * 60, domain: '.46log.com' },
+    { name: 'refresh_token', value: refresh.token, maxAge: refresh.maxAge, path: '/api/auth', domain: '.46log.com' },
+  ]);
 }
