@@ -84,5 +84,13 @@ jobs:
           --project-name sakamichi-platform --branch=sakamichi-platform
           --commit-hash "$GITHUB_SHA" --commit-message "GitHub Actions run $GITHUB_RUN_ID"
       # 46log.com challenges non-browser clients (Cloudflare bot protection), so check the project's own address.
+      # /miguri/ 是静态页面；其余地址由 Functions 处理（_middleware.ts 总会加上 X-46log-Source，seichi-data 是独立的 Function）。
       - name: Production answers
-        run: curl -fsS --retry 5 --retry-all-errors --retry-delay 5 -o /dev/null https://sakamichi-platform-test.pages.dev/miguri/
+        run: |
+          base=https://sakamichi-platform-test.pages.dev
+          check() { curl -fsS --retry 5 --retry-all-errors --retry-delay 5 "$@"; }
+          check -o /dev/null "$base/miguri/"
+          check -o /dev/null "$base/api/seichi-data/yamakawa-ui"
+          for path in /sitemap.xml /member/; do
+            check -o /dev/null -D - "$base$path" | grep -i '^x-46log-source:'
+          done
