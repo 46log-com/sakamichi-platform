@@ -4,6 +4,16 @@ interface Env {
   FETCH_SECRET: string;
 }
 
+/** Origin of a URL or Origin header value, or null when it is not a valid absolute URL. */
+function originOf(value: string): string | null {
+  try {
+    const { origin } = new URL(value);
+    return origin === 'null' ? null : origin;
+  } catch {
+    return null;
+  }
+}
+
 export default {
   async fetch(request: Request, env: Env): Promise<Response> {
     const url = new URL(request.url);
@@ -27,7 +37,12 @@ export default {
     const country = cf?.country || '';
     if (country === 'JP' && url.pathname !== '/fetch') {
       const referer = request.headers.get('Referer') || '';
-      const isFromOurSite = allowedOrigins.some((o) => origin.startsWith(o) || referer.startsWith(o));
+      // Compare whole origins: a prefix match would also accept look-alike hosts.
+      const allowed = new Set(allowedOrigins.map(originOf));
+      const isFromOurSite = [origin, referer].some((value) => {
+        const o = originOf(value);
+        return o !== null && allowed.has(o);
+      });
       if (!isFromOurSite) {
         return new Response(JSON.stringify({ error: 'Access restricted in your region' }), {
           status: 403,
