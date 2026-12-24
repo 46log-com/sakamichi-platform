@@ -170,7 +170,7 @@ export function addFavorite(member: { name: string; group: string; imageUrl: str
   persist(next);
 }
 
-export function replaceFavorites(members: { name: string; group: string; imageUrl: string }[]) {
+export function replaceFavorites(members: { name: string; group: string; imageUrl: string }[], options?: { syncRemote?: boolean }) {
   const current = $favorites.get();
   const auth = $auth.get();
   const currentMap = new Map(current.map((favorite) => [favorite.name, favorite]));
@@ -191,7 +191,7 @@ export function replaceFavorites(members: { name: string; group: string; imageUr
   });
 
   $favorites.set(normalized);
-  persist(normalized);
+  persist(normalized, options);
 }
 
 export function removeFavorite(name: string) {

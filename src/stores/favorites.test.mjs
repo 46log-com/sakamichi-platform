@@ -11,7 +11,7 @@ globalThis.localStorage = {
 };
 
 const { $auth } = await import('./auth.ts');
-const { $favorites, initFavorites } = await import('./favorites.ts');
+const { $favorites, initFavorites, replaceFavorites } = await import('./favorites.ts');
 
 const LS_KEY = 'sakamichi_favorites';
 const signedOut = { ...$auth.get() };
@@ -90,5 +90,26 @@ test('local favorites are still backfilled when the server list is really empty'
   });
   $auth.set({ ...signedIn });
   await initFavorites();
+  assert.equal(favoritesCalls(calls, 'PUT').length, 1);
+});
+
+test('replaceFavorites can update the local list without another server write', async () => {
+  const calls = mockFetch((path, method) => {
+    if (method === 'PUT') return json({ success: true });
+    if (path.endsWith('/favorites')) return json({ success: true, data: { favorites: remote } });
+    return json({ success: true, data: { oshiMember: null, followedMembers: [] } });
+  });
+  $auth.set({ ...signedIn });
+  await initFavorites();
+  calls.length = 0;
+
+  replaceFavorites(local, { syncRemote: false });
+  await new Promise((resolve) => setImmediate(resolve));
+  assert.deepEqual(favoritesCalls(calls, 'PUT'), []);
+  assert.deepEqual($favorites.get().map((favorite) => favorite.name), ['山川宇衣']);
+  assert.deepEqual(JSON.parse(storage.get(LS_KEY)).map((favorite) => favorite.name), ['山川宇衣']);
+
+  replaceFavorites(local);
+  await new Promise((resolve) => setImmediate(resolve));
   assert.equal(favoritesCalls(calls, 'PUT').length, 1);
 });
