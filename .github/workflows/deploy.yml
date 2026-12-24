@@ -34,6 +34,11 @@ jobs:
           node-version: 24
           cache: npm
       - run: npm ci --no-audit --no-fund
+      - run: npm run functions:typecheck
+      - run: npx astro check
+      # workers/community 和 workers/miguri 的 node_modules 是指向 workers/auth 的符号链接。
+      - run: npm ci --prefix workers/auth --no-audit --no-fund
+      - run: npm run workers:typecheck
       - run: git ls-files -z '*.test.mjs' | xargs -0 node --test
       - run: npm run build
       - run: npm run check:seo
