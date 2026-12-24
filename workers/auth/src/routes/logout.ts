@@ -10,8 +10,25 @@ function getAccessToken(req: Request): string | null {
   return match ? match[1] : null;
 }
 
+/** Extract refresh_token from cookie */
+function getRefreshToken(req: Request): string | null {
+  const cookie = req.headers.get('Cookie') || '';
+  const match = cookie.match(/refresh_token=([^;]+)/);
+  return match ? match[1] : null;
+}
+
 export async function handleLogout(req: Request, env: Env): Promise<Response> {
   const token = getAccessToken(req);
+  const refreshToken = getRefreshToken(req);
+
+  // Revoke the presented refresh token even when the access token has expired
+  if (refreshToken) {
+    await runBestEffortDuringD1Quota(() =>
+      env.DB.prepare('UPDATE refresh_tokens SET revoked = 1 WHERE id = ? AND revoked = 0')
+        .bind(refreshToken)
+        .run(),
+    );
+  }
 
   if (token) {
     const payload = await verifyAccessToken(token, env.JWT_SECRET);

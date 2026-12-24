@@ -147,3 +147,24 @@ test('the Ko-fi webhook is ignored unless it carries the configured verification
   }
   assert.ok(await post(env(), { ...payment, verification_token: 'kofi' }) > 0);
 });
+
+test('logout revokes the presented refresh token even without a valid access token', async () => {
+  const logout = async cookie => {
+    const e = env();
+    const writes = [];
+    e.DB.prepare = sql => ({ bind: (...args) => ({ run: async () => { writes.push({ sql, args }); return { meta: { changes: 1 } }; } }) });
+    const res = await call(e, '/api/auth/logout', { method: 'POST', headers: { 'Content-Type': 'application/json', ...(cookie ? { Cookie: cookie } : {}) } });
+    assert.equal(res.status, 200);
+    const cleared = res.headers.getSetCookie();
+    for (const name of ['access_token', 'refresh_token']) assert.ok(cleared.some(c => c.startsWith(`${name}=;`) && c.includes('Max-Age=0')), name);
+    return writes;
+  };
+  for (const cookie of ['refresh_token=rt-1', 'access_token=expired.or.garbage; refresh_token=rt-1']) {
+    const writes = await logout(cookie);
+    assert.equal(writes.length, 1, cookie);
+    assert.match(writes[0].sql, /UPDATE refresh_tokens SET revoked = 1 WHERE id = \?/);
+    assert.deepEqual(writes[0].args, ['rt-1']);
+  }
+  // No session at all: still succeeds and clears cookies, without touching the database.
+  assert.deepEqual(await logout(null), []);
+});
