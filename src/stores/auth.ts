@@ -26,6 +26,8 @@ export interface AuthState {
   loading: boolean;
   /** True once the server has given a definite answer (signed in or signed out) at least once. */
   initialized: boolean;
+  /** True when the last check could not reach the server and no definite answer has arrived yet. */
+  unreachable: boolean;
 }
 
 const defaultAuth: AuthState = {
@@ -42,6 +44,7 @@ const defaultAuth: AuthState = {
   paymentStatus: null,
   loading: false,
   initialized: false,
+  unreachable: false,
 };
 
 export const $auth = atom<AuthState>(defaultAuth);
@@ -63,6 +66,7 @@ function userToState(user: AuthUser): AuthState {
     paymentStatus: user.paymentStatus,
     loading: false,
     initialized: true,
+    unreachable: false,
   };
 }
 
@@ -85,7 +89,7 @@ export function initAuth(): Promise<void> {
 
 async function runInitAuth(): Promise<void> {
   // A user who is already signed in is revalidated silently, so the UI does not flash its loading state on each navigation.
-  if (!$auth.get().isLoggedIn) setAuth({ loading: true });
+  if (!$auth.get().isLoggedIn) setAuth({ loading: true, unreachable: false });
   const res = await fetchMe();
   if (res.success && res.data?.user) {
     $auth.set(userToState(res.data.user));
@@ -93,7 +97,7 @@ async function runInitAuth(): Promise<void> {
     $auth.set({ ...defaultAuth, initialized: true });
   } else {
     // Network error, timeout or server fault: the session is unknown, so keep what we had.
-    setAuth({ loading: false });
+    setAuth({ loading: false, unreachable: !$auth.get().initialized });
   }
 }
 

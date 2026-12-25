@@ -8,6 +8,7 @@ import {
 import { $auth, initAuth } from '@/stores/auth';
 import { formatVerificationTime } from '@/utils/admin-verification-time';
 import ActivityTab from './ActivityTab';
+import ConnectionFailed from '@/components/auth/ConnectionFailed';
 import {
   getAdminStats, getAdminVerifications, resolveVerification,
   getAdminSubscriptions, getAdminInviteCodes, createInviteCode,
@@ -617,6 +618,8 @@ export default function AdminDashboard() {
       void getAdminActivity(30).then(r => { if (r.error !== 'Forbidden' && r.error !== 'unauthorized') setActivity({ data: r.data, error: r.success ? undefined : r.error }); });
     }
   }, [auth.isLoggedIn, auth.role, loadStats]);
+
+  if (auth.unreachable) return <ConnectionFailed />;
 
   // Loading ($auth starts signed out, so also wait for the server's first answer)
   if (auth.loading || !auth.initialized) {
