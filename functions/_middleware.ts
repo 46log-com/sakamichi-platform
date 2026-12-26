@@ -1,7 +1,7 @@
 // Only the public hosts read the released data. A preview cannot change production.
 const production = new Set(['46log.com', 'sakamichi-platform-test.pages.dev']);
 const preview = 'preview-member-history-20261.sakamichi-platform-test.pages.dev';
-const origin = 'https://raw.githubusercontent.com/Yoru0908/sakamichi-platform/refs/heads/';
+const origin = 'https://raw.githubusercontent.com/46log-com/sakamichi-platform/refs/heads/';
 const templates: [RegExp,string][] = [
   [/^\/member\/$/, '/member/'],
   [/^\/member\/[a-z-]+\/$/, '/member/yamakawa-ui/'],

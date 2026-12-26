@@ -9,3 +9,10 @@
   Content-Security-Policy: frame-ancestors 'self'; object-src 'none'; base-uri 'self'
   Permissions-Policy: camera=(), microphone=(), geolocation=(self), payment=(), usb=()
   ! Access-Control-Allow-Origin
+
+# The project's own address and its preview aliases mirror 46log.com: keep them out of search results.
+# Absolute rules match the host, so they never apply to 46log.com. Functions set this header themselves.
+https://sakamichi-platform-test.pages.dev/*
+  X-Robots-Tag: noindex
+https://:version.sakamichi-platform-test.pages.dev/*
+  X-Robots-Tag: noindex
