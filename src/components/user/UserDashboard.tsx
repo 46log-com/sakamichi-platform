@@ -7,6 +7,7 @@ import {
   RefreshCw,
 } from 'lucide-react';
 import { $auth, initAuth, setAuth } from '@/stores/auth';
+import ConnectionFailed from '@/components/auth/ConnectionFailed';
 import {
   $favorites, addFavorite, removeFavorite, replaceFavorites, toggleFavorite,
 } from '@/stores/favorites';
@@ -1403,6 +1404,8 @@ export default function UserDashboard() {
       });
     }
   }, [auth.isLoggedIn, auth.loading, auth.initialized]);
+
+  if (auth.unreachable) return <ConnectionFailed />;
 
   if (auth.loading || loading) {
     return (

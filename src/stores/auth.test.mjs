@@ -130,3 +130,19 @@ test('initAuth shows the loading state while a signed-out visitor is checked', a
   assert.equal(seen[0], true);
   assert.equal($auth.get().loading, false);
 });
+
+test('a first check that cannot reach the server is reported as unreachable, and a retry clears it', async () => {
+  mockFetch(() => { throw new TypeError('fetch failed'); });
+  await initAuth();
+  assert.equal($auth.get().unreachable, true);
+  assert.equal($auth.get().loading, false);
+  await signIn();
+  assert.equal($auth.get().unreachable, false);
+});
+
+test('a signed-in user is not shown as unreachable when a later check fails', async () => {
+  await signIn();
+  mockFetch(() => { throw new TypeError('fetch failed'); });
+  await initAuth();
+  assert.equal($auth.get().unreachable, false);
+});

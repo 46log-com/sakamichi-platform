@@ -3,7 +3,8 @@ import { useStore } from '@nanostores/react';
 import { Star, Search, ChevronRight, Sparkles, AlertCircle } from 'lucide-react';
 import { $auth, setAuth } from '@/stores/auth';
 import { replaceFavorites } from '@/stores/favorites';
-import { syncFavorites, updatePreferences, type ApiResponse } from '@/utils/auth-api';
+import { syncFavorites, updatePreferences } from '@/utils/auth-api';
+import { saveProblem, type SaveProblem } from './onboarding-save';
 import { useLanguage } from '@/i18n/use-language';
 import { t } from '@/i18n';
 import {
@@ -226,11 +227,6 @@ function FollowStep({
   );
 }
 
-// A visitor without a session gets 401 and keeps the selection in this browser only; anything else that fails is a lost save.
-function saveFailed(res: ApiResponse): boolean {
-  return !res.success && res.httpStatus !== 401;
-}
-
 // ── Main Wizard ──
 export default function OnboardingWizard() {
   const lang = useLanguage();
@@ -238,7 +234,7 @@ export default function OnboardingWizard() {
   const [members, setMembers] = useState<MemberInfo[]>([]);
   const [loading, setLoading] = useState(true);
   const [saving, setSaving] = useState(false);
-  const [saveError, setSaveError] = useState(false);
+  const [saveError, setSaveError] = useState<SaveProblem | null>(null);
   const [step, setStep] = useState(0); // 0 = oshi, 1 = follow
   const [oshi, setOshi] = useState<string | null>(null);
   const [followed, setFollowed] = useState<Set<string>>(new Set());
@@ -285,18 +281,20 @@ export default function OnboardingWizard() {
     ];
 
     // Save preferences to server
-    setSaveError(false);
+    setSaveError(null);
+    const wasSignedIn = $auth.get().isLoggedIn;
     const prefsRes = await updatePreferences({
       oshiMember: oshi,
       followedMembers: Array.from(followed),
     });
-    const favoritesRes = saveFailed(prefsRes) ? prefsRes : await syncFavorites(mergedFavorites.map((member) => ({
+    const favoritesRes = saveProblem(prefsRes, wasSignedIn) ? prefsRes : await syncFavorites(mergedFavorites.map((member) => ({
       name: member.name,
       group: member.group,
     })));
-    if (saveFailed(prefsRes) || saveFailed(favoritesRes)) {
+    const problem = saveProblem(favoritesRes, wasSignedIn);
+    if (problem) {
       setSaving(false);
-      setSaveError(true);
+      setSaveError(problem);
       return;
     }
 
@@ -314,11 +312,13 @@ export default function OnboardingWizard() {
   }, [oshi, followed, members]);
 
   const handleSkip = useCallback(async () => {
-    setSaveError(false);
+    setSaveError(null);
+    const wasSignedIn = $auth.get().isLoggedIn;
     const prefsRes = await updatePreferences({ oshiMember: null, followedMembers: [] });
-    const favoritesRes = saveFailed(prefsRes) ? prefsRes : await syncFavorites([]);
-    if (saveFailed(prefsRes) || saveFailed(favoritesRes)) {
-      setSaveError(true);
+    const favoritesRes = saveProblem(prefsRes, wasSignedIn) ? prefsRes : await syncFavorites([]);
+    const problem = saveProblem(favoritesRes, wasSignedIn);
+    if (problem) {
+      setSaveError(problem);
       return;
     }
     setAuth({ isFirstLogin: false });
@@ -384,7 +384,12 @@ export default function OnboardingWizard() {
         {saveError && (
           <div role="alert" className="mt-6 p-3 rounded-lg bg-red-50 dark:bg-red-900/20 border border-red-200 dark:border-red-800 flex items-center gap-2">
             <AlertCircle size={14} className="text-red-500 shrink-0" />
-            <p className="text-xs text-red-600 dark:text-red-400">{t('auth.onboarding.save_failed', lang)}</p>
+            <p className="text-xs text-red-600 dark:text-red-400">
+              {t(saveError === 'expired' ? 'auth.onboarding.session_expired' : 'auth.onboarding.save_failed', lang)}
+              {saveError === 'expired' && (
+                <a href="/auth/login" target="_blank" rel="noopener" className="ml-1 underline">{t('auth.onboarding.sign_in', lang)}</a>
+              )}
+            </p>
           </div>
         )}
 
