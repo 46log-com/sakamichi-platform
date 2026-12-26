@@ -151,18 +151,19 @@ export function parseFortuneImportText(text: string): FortuneImportRow[] {
   return results;
 }
 
+/** Window strings and event dates are JST wall-clock times, whatever the browser's time zone is. */
 function parseWindowDate(value: string): Date | null {
   const match = value.match(/(\d{4})年\s*(\d{1,2})月\s*(\d{1,2})日.*?(\d{1,2})[：:](\d{2})/);
   if (!match) return null;
 
   const [, year, month, day, hour, minute] = match;
-  const date = new Date(
+  const date = new Date(Date.UTC(
     Number(year),
     Number(month) - 1,
     Number(day),
-    Number(hour),
+    Number(hour) - 9,
     Number(minute),
-  );
+  ));
 
   return Number.isNaN(date.getTime()) ? null : date;
 }
@@ -172,7 +173,7 @@ type SortableEventLike = Pick<MiguriEvent, 'slug' | 'dates' | 'windows' | 'synce
 function getLastEventTimestamp(event: Pick<SortableEventLike, 'dates' | 'windows' | 'syncedAt'>): number {
   const lastDate = event.dates[event.dates.length - 1];
   if (lastDate) {
-    const timestamp = new Date(`${lastDate}T23:59:59`).getTime();
+    const timestamp = new Date(`${lastDate}T23:59:59+09:00`).getTime();
     if (Number.isFinite(timestamp)) return timestamp;
   }
 
@@ -206,7 +207,7 @@ export function inferEventState(
   if (hasUpcoming) return 'upcoming';
 
   if (lastEventDate) {
-    const lastDate = new Date(`${lastEventDate}T23:59:59`);
+    const lastDate = new Date(`${lastEventDate}T23:59:59+09:00`);
     if (!Number.isNaN(lastDate.getTime()) && lastDate > now) return 'waiting';
   }
 
@@ -497,7 +498,8 @@ export function aggregateMiguriDashboard(
     categorySpend.set(category, (categorySpend.get(category) || 0) + spendYen);
     const members = laneMembers(entry);
     if (members.length > 1) hasSharedLanes = true;
-    const counts = entryLotteryCounts(entry);
+    // An application without a result yet is not part of a member's 中签率, as in 中签率推移.
+    const counts = entry.status === 'planned' ? { applied: 0, won: 0 } : entryLotteryCounts(entry);
     members.forEach((member, index) => {
       // Split AFTER discounts and rescue deductions. Assign leftover yen in lane order.
       const share = members.length === 1 ? spendYen
@@ -763,7 +765,7 @@ export function sortEventsForDisplay<T extends SortableEventLike>(events: T[]): 
 
 export function hasEventDatePassed(dateValue?: string, now = new Date()): boolean {
   if (!dateValue) return false;
-  const endOfDay = new Date(`${dateValue}T23:59:59`);
+  const endOfDay = new Date(`${dateValue}T23:59:59+09:00`);
   if (Number.isNaN(endOfDay.getTime())) return false;
   return endOfDay < now;
 }

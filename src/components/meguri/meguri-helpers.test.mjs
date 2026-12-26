@@ -8,6 +8,7 @@ import {
   countPendingDraftRecords,
   groupEntriesByDateAndSlot,
   groupEntriesForCalendar,
+  hasEventDatePassed,
   inferEventState,
   preferOfficialMusicEntries,
   prepareEntriesForCalendar,
@@ -49,7 +50,7 @@ test('resolveMiguriCdPriceYen follows the reference release-price catalog', () =
 });
 
 test('inferEventState returns active when a window is currently open', () => {
-  const now = new Date('2026-04-26T12:30:00');
+  const now = new Date('2026-04-26T12:30:00+09:00');
   const state = inferEventState([
     {
       label: '第1次受付',
@@ -72,6 +73,27 @@ test('inferEventState returns waiting when windows are closed but event dates re
   ], '2026-05-31', now);
 
   assert.equal(state, 'waiting');
+});
+
+test('application windows and event dates are JST, whatever the local time zone is', () => {
+  const windows = [{ label: '第1次受付', start: '2026年12月25日（金）10:00', end: '2026年12月25日（金）14:00' }];
+  assert.equal(inferEventState(windows, undefined, new Date('2026-12-25T04:59:00Z')), 'active'); // 13:59 JST
+  assert.equal(inferEventState(windows, undefined, new Date('2026-12-25T05:30:00Z')), 'ended'); // 14:30 JST
+  assert.equal(inferEventState(windows, undefined, new Date('2026-12-25T00:59:00Z')), 'upcoming'); // 09:59 JST
+  assert.equal(inferEventState(windows, undefined, new Date('2026-12-25T01:00:00Z')), 'active'); // 10:00 JST
+
+  // The event day ends at 23:59:59 JST = 14:59:59 UTC.
+  assert.equal(inferEventState([], '2026-12-25', new Date('2026-12-25T14:59:00Z')), 'waiting');
+  assert.equal(inferEventState([], '2026-12-25', new Date('2026-12-25T15:00:00Z')), 'ended');
+  assert.equal(hasEventDatePassed('2026-12-25', new Date('2026-12-25T14:59:00Z')), false);
+  assert.equal(hasEventDatePassed('2026-12-25', new Date('2026-12-25T15:00:00Z')), true);
+
+  // Without dates, an event sorts by its window end: 14:00 JST is after 04:30 UTC (13:30 JST) the same day.
+  const event = (slug, end, syncedAt) => ({ slug, dates: [], windows: end ? [{ label: '', start: '', end }] : [], syncedAt });
+  assert.deepEqual(
+    sortEventsForDisplay([event('synced', '', '2026-12-25T04:30:00.000Z'), event('window', '2026年12月25日（金）14:00', '2026-01-01T00:00:00.000Z')]).map((e) => e.slug),
+    ['window', 'synced'],
+  );
 });
 
 test('summarizeEntries counts tickets, slots, members, and dates', () => {
@@ -916,4 +938,18 @@ test('下一站 and member counts schedule only held tickets: a 失効 applicati
   const dashboard = aggregateMiguriDashboard([row('a', '山崎天', 3), row('b', '谷口愛季', 1)], '2026-10-28');
   assert.deepEqual(dashboard.nextStops.map((stop) => [stop.date, stop.tickets]), [['2026-10-31', 2]]);
   assert.deepEqual(dashboard.nextStops[0].rows.map((r) => [r.member, r.tickets]), [['谷口愛季', 2]]);
+});
+
+test('成员排行 leaves out applications without a result yet, like the totals', () => {
+  const row = (id, extra) => ({
+    id, member: '山川宇衣', date: '2026-12-27', slot: 1, tickets: 4, status: 'won', source: 'fortunemusic', category: '個別ミーグリ',
+    appliedTickets: 4, wonTickets: 2, paidTickets: 2, ...extra,
+  });
+  const dashboard = aggregateMiguriDashboard([
+    row('drawn'),
+    row('pending', { slot: 2, tickets: 6, status: 'planned', appliedTickets: 6, wonTickets: 0, paidTickets: 0 }),
+  ], '2026-12-25');
+  assert.deepEqual([dashboard.totalApplied, dashboard.totalWon], [4, 2]);
+  const [member] = dashboard.memberResults;
+  assert.deepEqual([member.member, member.applied, member.won], ['山川宇衣', 4, 2]);
 });
