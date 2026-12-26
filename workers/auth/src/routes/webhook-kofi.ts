@@ -36,8 +36,9 @@ export async function handleKofiWebhook(req: Request, env: Env): Promise<Respons
     return new Response('Bad request', { status: 200 });
   }
 
-  // 1. Verify token
-  if (body.verification_token !== env.KOFI_VERIFICATION_TOKEN) {
+  // 1. Verify token (fail closed when the secret is not configured)
+  const expectedToken = env.KOFI_VERIFICATION_TOKEN;
+  if (!expectedToken || typeof body?.verification_token !== 'string' || body.verification_token !== expectedToken) {
     return new Response('OK', { status: 200 });
   }
 

@@ -4,6 +4,32 @@ interface Env {
   FETCH_SECRET: string;
 }
 
+/** Origin of a URL or Origin header value, or null when it is not a valid absolute URL. */
+function originOf(value: string): string | null {
+  try {
+    const { origin } = new URL(value);
+    return origin === 'null' ? null : origin;
+  } catch {
+    return null;
+  }
+}
+
+/**
+ * Status for a conditional request whose precondition failed (R2 returned the object without a body):
+ * 412 when If-Match / If-Unmodified-Since is the one that failed, otherwise 304.
+ */
+function preconditionFailedStatus(requestHeaders: Headers, object: R2Object): 304 | 412 {
+  const ifMatch = requestHeaders.get('If-Match');
+  if (ifMatch !== null) {
+    const tags = ifMatch.split(',').map((tag) => tag.trim().replace(/^W\//, ''));
+    if (!tags.includes('*') && !tags.includes(object.httpEtag)) return 412;
+  } else {
+    const since = Date.parse(requestHeaders.get('If-Unmodified-Since') || '');
+    if (!Number.isNaN(since) && object.uploaded.getTime() > since) return 412;
+  }
+  return 304;
+}
+
 export default {
   async fetch(request: Request, env: Env): Promise<Response> {
     const url = new URL(request.url);
@@ -27,7 +53,12 @@ export default {
     const country = cf?.country || '';
     if (country === 'JP' && url.pathname !== '/fetch') {
       const referer = request.headers.get('Referer') || '';
-      const isFromOurSite = allowedOrigins.some((o) => origin.startsWith(o) || referer.startsWith(o));
+      // Compare whole origins: a prefix match would also accept look-alike hosts.
+      const allowed = new Set(allowedOrigins.map(originOf));
+      const isFromOurSite = [origin, referer].some((value) => {
+        const o = originOf(value);
+        return o !== null && allowed.has(o);
+      });
       if (!isFromOurSite) {
         return new Response(JSON.stringify({ error: 'Access restricted in your region' }), {
           status: 403,
@@ -108,6 +139,13 @@ export default {
     headers.set('etag', object.httpEtag);
     headers.set('Accept-Ranges', 'bytes');
     headers.set('Cache-Control', 'public, max-age=86400');
+
+    // A failed precondition yields the object's metadata without a body.
+    if (!('body' in object)) {
+      headers.delete('Content-Type');
+      headers.set('Last-Modified', object.uploaded.toUTCString());
+      return new Response(null, { status: preconditionFailedStatus(request.headers, object), headers });
+    }
 
     if (object.range) {
       const r = object.range as { offset: number; length: number };

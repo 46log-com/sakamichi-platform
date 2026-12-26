@@ -580,19 +580,18 @@ export function diffArchivedEventSlugs(existingSlugs: string[], incomingSlugs: s
   return Array.from(new Set(existingSlugs)).filter((slug) => !incoming.has(slug));
 }
 
+// A full event is roughly 40 members × 7 dates × 6 slots ≈ 1,500 cells; allow about 10x that.
+export const MAX_SOLDOUT_IMPORT_CELLS = 15000;
+
 /**
  * Import sold-out snapshot from client-side Fortune Music page scrape.
  * Accepts: { eventSlug, roundLabel, cells: [{ date, slot, member }] }
  * Cells represent ALL currently sold-out member×date×slot combos for that event.
  */
 export async function handleMiguriSoldOutImport(req: Request, env: Env): Promise<Response> {
-  // Allow server-to-server auth via sync secret, or normal user auth
-  const syncSecret = req.headers.get('x-miguri-sync-secret');
-  const isServerAuth = syncSecret && env.MIGURI_SYNC_SECRET && syncSecret === env.MIGURI_SYNC_SECRET;
-  if (!isServerAuth) {
-    const user = await getAuthUser(req, env);
-    if (!user) return error('需要登录', 401);
-  }
+  // Allow server-to-server auth via sync secret, or an admin user
+  const allowed = await authorizeManageRequest(req, env);
+  if (!allowed) return error('权限不足', 403);
 
   let body: {
     eventSlug: string;
@@ -608,6 +607,10 @@ export async function handleMiguriSoldOutImport(req: Request, env: Env): Promise
 
   if (!body.eventSlug || !Array.isArray(body.cells)) {
     return error('缺少 eventSlug 或 cells', 400);
+  }
+
+  if (body.cells.length > MAX_SOLDOUT_IMPORT_CELLS) {
+    return error(`cells 数量超过上限（${MAX_SOLDOUT_IMPORT_CELLS}）`, 400);
   }
 
   const eventSlug = body.eventSlug;
