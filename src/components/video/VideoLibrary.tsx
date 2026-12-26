@@ -13,16 +13,10 @@ interface Episode {
   title: string;
 }
 
-interface EpisodeMetadata {
-  episodes: Record<string, { title?: string; duration_sec?: number; size_mb?: number }>;
-}
-
 interface Props {
   showId: string;
-  alistBase: string;
-  alistPath: string;
-  r2Base?: string;
-  r2Prefix?: string;
+  r2Base: string;
+  r2Prefix: string;
 }
 
 // ─── Helpers ────────────────────────────────────
@@ -67,7 +61,7 @@ function formatDuration(seconds: number): string {
 }
 
 // ─── Component ──────────────────────────────────
-export default function VideoLibrary({ showId, alistBase, alistPath, r2Base, r2Prefix }: Props) {
+export default function VideoLibrary({ showId, r2Base, r2Prefix }: Props) {
   const [episodes, setEpisodes] = useState<Episode[]>([]);
   const [loading, setLoading] = useState(true);
   const [error, setError] = useState('');
@@ -86,36 +80,10 @@ export default function VideoLibrary({ showId, alistBase, alistPath, r2Base, r2P
   const [videoLoading, setVideoLoading] = useState(false);
   const playerRef = useRef<HTMLDivElement>(null);
 
-  // Dev: proxy through Vite /alist-api → Homeserver:5244/api
-  const isDev = typeof window !== 'undefined' && window.location.hostname === 'localhost';
-  const apiPrefix = isDev ? '/alist-api' : `${alistBase}/api`;
-  const alistTokenRef = useRef<string>('');
-
-  async function getAlistToken(): Promise<string> {
-    if (alistTokenRef.current) return alistTokenRef.current;
-    try {
-      const resp = await fetch(`${apiPrefix}/auth/login`, {
-        method: 'POST',
-        headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify({ username: 'srzwyuu', password: 'admin123' }),
-      });
-      const data = await resp.json();
-      if (data.code === 200 && data.data?.token) {
-        alistTokenRef.current = data.data.token;
-        return data.data.token;
-      }
-    } catch { /* ignore */ }
-    return '';
-  }
-
   // ─── Fetch episodes ─────────────────
   useEffect(() => {
-    if (r2Base && r2Prefix) {
-      fetchEpisodesR2();
-    } else {
-      fetchEpisodesAlist();
-    }
-  }, [alistBase, alistPath, r2Base, r2Prefix]);
+    fetchEpisodesR2();
+  }, [r2Base, r2Prefix]);
 
   async function fetchEpisodesR2() {
     setLoading(true);
@@ -146,95 +114,6 @@ export default function VideoLibrary({ showId, alistBase, alistPath, r2Base, r2P
       }
     } catch (e: any) {
       setError(e.message || 'R2 error');
-    }
-    setLoading(false);
-  }
-
-  async function fetchEpisodesAlist() {
-    setLoading(true);
-    setError('');
-    try {
-      const token = await getAlistToken();
-      const authHeaders: Record<string, string> = { 'Content-Type': 'application/json' };
-      if (token) authHeaders['Authorization'] = token;
-
-      const resp = await fetch(`${apiPrefix}/fs/list`, {
-        method: 'POST',
-        headers: authHeaders,
-        body: JSON.stringify({ path: alistPath, password: '', page: 1, per_page: 100, refresh: false }),
-      });
-      const data = await resp.json();
-      if (data.code !== 200) {
-        setError(data.message || 'Failed to fetch');
-        setLoading(false);
-        return;
-      }
-      const content = data.data?.content || [];
-      const mp4s = content.filter((f: any) => f.name.endsWith('.mp4'));
-
-      // Fetch metadata.json for episode titles
-      let metadata: EpisodeMetadata | null = null;
-      try {
-        const metaResp = await fetch(`${apiPrefix}/fs/get`, {
-          method: 'POST',
-          headers: authHeaders,
-          body: JSON.stringify({ path: `${alistPath}/metadata.json`, password: '' }),
-        });
-        const metaData = await metaResp.json();
-        if (metaData.code === 200 && metaData.data?.raw_url) {
-          let metaUrl = metaData.data.raw_url;
-          if (isDev) metaUrl = metaUrl.replace(/https?:\/\/[^/]+\/p\//, '/alist-p/');
-          const metaJson = await fetch(metaUrl);
-          if (metaJson.ok) metadata = await metaJson.json();
-        }
-      } catch { /* metadata optional */ }
-
-      // Get raw_url for each file via fs/get
-      const eps: Episode[] = [];
-      for (const f of mp4s) {
-        const { epNum, date } = parseEpisodeName(f.name);
-        const filePath = `${alistPath}/${f.name}`;
-
-        // Get raw download URL
-        let rawUrl = '';
-        try {
-          const getResp = await fetch(`${apiPrefix}/fs/get`, {
-            method: 'POST',
-            headers: authHeaders,
-            body: JSON.stringify({ path: filePath, password: '' }),
-          });
-          const getData = await getResp.json();
-          if (getData.code === 200 && getData.data?.raw_url) {
-            rawUrl = getData.data.raw_url;
-            // In dev mode, rewrite Homeserver Alist /p/ URLs to proxy
-            if (isDev) {
-              rawUrl = rawUrl.replace(/https?:\/\/[^/]+\/p\//, '/alist-p/');
-            }
-          }
-        } catch { /* use fallback */ }
-
-        // Get title from metadata
-        const meta = metadata?.episodes?.[f.name];
-        const title = meta?.title || '';
-
-        eps.push({
-          name: f.name,
-          size: f.size,
-          modified: f.modified,
-          url: rawUrl,
-          epNum,
-          date,
-          title,
-        });
-      }
-
-      eps.sort((a, b) => a.epNum - b.epNum);
-      setEpisodes(eps);
-      if (eps.length > 0 && !selectedEp) {
-        setSelectedEp(eps[eps.length - 1]);
-      }
-    } catch (e: any) {
-      setError(e.message || 'Network error');
     }
     setLoading(false);
   }
