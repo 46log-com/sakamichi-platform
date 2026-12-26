@@ -162,12 +162,17 @@ const tabs = [
       dropdownMenu?.classList.toggle('hidden');
     });
 
-    document.addEventListener('click', (e) => {
+    // This script runs again on each visit; drop the document listener when the page is swapped out.
+    const closeDropdownOnOutsideClick = (e: MouseEvent) => {
       const wrapper = document.getElementById('group-dropdown-wrapper');
       if (wrapper && !wrapper.contains(e.target as Node)) {
         dropdownMenu?.classList.add('hidden');
       }
-    });
+    };
+    document.addEventListener('click', closeDropdownOnOutsideClick);
+    document.addEventListener('astro:before-swap', () => {
+      document.removeEventListener('click', closeDropdownOnOutsideClick);
+    }, { once: true });
 
     groupOptions.forEach((opt) => {
       opt.addEventListener('click', () => {

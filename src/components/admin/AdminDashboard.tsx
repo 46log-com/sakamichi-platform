@@ -618,8 +618,8 @@ export default function AdminDashboard() {
     }
   }, [auth.isLoggedIn, auth.role, loadStats]);
 
-  // Loading
-  if (auth.loading) {
+  // Loading ($auth starts signed out, so also wait for the server's first answer)
+  if (auth.loading || !auth.initialized) {
     return (
       <div className="max-w-4xl mx-auto py-16 text-center">
         <Loader2 size={24} className="animate-spin mx-auto text-[var(--text-tertiary)] mb-3" />

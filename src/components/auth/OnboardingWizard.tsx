@@ -1,9 +1,11 @@
 import { useState, useEffect, useCallback } from 'react';
 import { useStore } from '@nanostores/react';
-import { Star, Search, ChevronRight, Sparkles } from 'lucide-react';
+import { Star, Search, ChevronRight, Sparkles, AlertCircle } from 'lucide-react';
 import { $auth, setAuth } from '@/stores/auth';
 import { replaceFavorites } from '@/stores/favorites';
-import { syncFavorites, updatePreferences } from '@/utils/auth-api';
+import { syncFavorites, updatePreferences, type ApiResponse } from '@/utils/auth-api';
+import { useLanguage } from '@/i18n/use-language';
+import { t } from '@/i18n';
 import {
   getGroupColor, getOptimizedAvatarUrl, GROUP_CONFIG, sortedGenEntries,
   type MemberInfo,
@@ -224,12 +226,19 @@ function FollowStep({
   );
 }
 
+// A visitor without a session gets 401 and keeps the selection in this browser only; anything else that fails is a lost save.
+function saveFailed(res: ApiResponse): boolean {
+  return !res.success && res.httpStatus !== 401;
+}
+
 // ── Main Wizard ──
 export default function OnboardingWizard() {
+  const lang = useLanguage();
   const auth = useStore($auth);
   const [members, setMembers] = useState<MemberInfo[]>([]);
   const [loading, setLoading] = useState(true);
   const [saving, setSaving] = useState(false);
+  const [saveError, setSaveError] = useState(false);
   const [step, setStep] = useState(0); // 0 = oshi, 1 = follow
   const [oshi, setOshi] = useState<string | null>(null);
   const [followed, setFollowed] = useState<Set<string>>(new Set());
@@ -276,17 +285,23 @@ export default function OnboardingWizard() {
     ];
 
     // Save preferences to server
-    await updatePreferences({
+    setSaveError(false);
+    const prefsRes = await updatePreferences({
       oshiMember: oshi,
       followedMembers: Array.from(followed),
     });
-    await syncFavorites(mergedFavorites.map((member) => ({
+    const favoritesRes = saveFailed(prefsRes) ? prefsRes : await syncFavorites(mergedFavorites.map((member) => ({
       name: member.name,
       group: member.group,
     })));
+    if (saveFailed(prefsRes) || saveFailed(favoritesRes)) {
+      setSaving(false);
+      setSaveError(true);
+      return;
+    }
 
-    // Sync favorites immediately with oshi member pinned first
-    replaceFavorites(mergedFavorites);
+    // Update the local list with oshi member pinned first (already saved to the server above)
+    replaceFavorites(mergedFavorites, { syncRemote: false });
 
     // Update auth store locally (zero-delay)
     setAuth({
@@ -299,10 +314,15 @@ export default function OnboardingWizard() {
   }, [oshi, followed, members]);
 
   const handleSkip = useCallback(async () => {
+    setSaveError(false);
+    const prefsRes = await updatePreferences({ oshiMember: null, followedMembers: [] });
+    const favoritesRes = saveFailed(prefsRes) ? prefsRes : await syncFavorites([]);
+    if (saveFailed(prefsRes) || saveFailed(favoritesRes)) {
+      setSaveError(true);
+      return;
+    }
     setAuth({ isFirstLogin: false });
-    replaceFavorites([]);
-    await updatePreferences({ oshiMember: null, followedMembers: [] });
-    await syncFavorites([]);
+    replaceFavorites([], { syncRemote: false });
     window.location.href = '/';
   }, []);
 
@@ -359,6 +379,13 @@ export default function OnboardingWizard() {
             selected={followed}
             onToggle={toggleFollow}
           />
+        )}
+
+        {saveError && (
+          <div role="alert" className="mt-6 p-3 rounded-lg bg-red-50 dark:bg-red-900/20 border border-red-200 dark:border-red-800 flex items-center gap-2">
+            <AlertCircle size={14} className="text-red-500 shrink-0" />
+            <p className="text-xs text-red-600 dark:text-red-400">{t('auth.onboarding.save_failed', lang)}</p>
+          </div>
         )}
 
         {/* Navigation */}

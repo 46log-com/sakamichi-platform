@@ -7,7 +7,7 @@ import {
   type AuthUser,
   type LoginRequest,
   type RegisterRequest,
-} from '@/utils/auth-api';
+} from '../utils/auth-api.ts';
 
 export type UserRole = 'guest' | 'member' | 'verified' | 'translator' | 'admin';
 
@@ -24,6 +24,8 @@ export interface AuthState {
   geoStatus: string | null;
   paymentStatus: string | null;
   loading: boolean;
+  /** True once the server has given a definite answer (signed in or signed out) at least once. */
+  initialized: boolean;
 }
 
 const defaultAuth: AuthState = {
@@ -39,6 +41,7 @@ const defaultAuth: AuthState = {
   geoStatus: null,
   paymentStatus: null,
   loading: false,
+  initialized: false,
 };
 
 export const $auth = atom<AuthState>(defaultAuth);
@@ -59,6 +62,7 @@ function userToState(user: AuthUser): AuthState {
     geoStatus: user.geoStatus,
     paymentStatus: user.paymentStatus,
     loading: false,
+    initialized: true,
   };
 }
 
@@ -68,14 +72,28 @@ export function setAuth(state: Partial<AuthState>) {
 
 // ── Actions ──
 
+// Several islands call initAuth() on the same page; they share one /me request so that answers cannot arrive out of order.
+let pendingInit: Promise<void> | null = null;
+
 /** Initialize auth state from server (call on app load) */
-export async function initAuth(): Promise<void> {
-  setAuth({ loading: true });
+export function initAuth(): Promise<void> {
+  if (!pendingInit) {
+    pendingInit = runInitAuth().finally(() => { pendingInit = null; });
+  }
+  return pendingInit;
+}
+
+async function runInitAuth(): Promise<void> {
+  // A user who is already signed in is revalidated silently, so the UI does not flash its loading state on each navigation.
+  if (!$auth.get().isLoggedIn) setAuth({ loading: true });
   const res = await fetchMe();
   if (res.success && res.data?.user) {
     $auth.set(userToState(res.data.user));
+  } else if (res.httpStatus === 401 || res.error === 'user_not_found') {
+    $auth.set({ ...defaultAuth, initialized: true });
   } else {
-    $auth.set({ ...defaultAuth, loading: false });
+    // Network error, timeout or server fault: the session is unknown, so keep what we had.
+    setAuth({ loading: false });
   }
 }
 
@@ -103,5 +121,5 @@ export async function logout(): Promise<void> {
   await apiLogout();
   // 活跃度: a signed-out browser starts as a new visitor, so the next person's visits are not counted as this account's.
   try { localStorage.removeItem('46log-vid'); } catch { /* storage blocked */ }
-  $auth.set({ ...defaultAuth, loading: false });
+  $auth.set({ ...defaultAuth, initialized: true });
 }

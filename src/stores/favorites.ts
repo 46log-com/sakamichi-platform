@@ -1,7 +1,7 @@
 import { atom } from 'nanostores';
-import { $auth } from './auth';
-import { getFavorites, getPreferences, syncFavorites } from '@/utils/auth-api';
-import { mergeFavoriteSources } from './favorites-helpers';
+import { $auth } from './auth.ts';
+import { getFavorites, getPreferences, syncFavorites } from '../utils/auth-api.ts';
+import { mergeFavoriteSources } from './favorites-helpers.ts';
 
 // ── Types ──
 export interface FavoriteMember {
@@ -96,9 +96,11 @@ export async function initFavorites(): Promise<void> {
       getPreferences(),
     ]);
 
-    const remoteFavorites = favoritesRes.success && favoritesRes.data
-      ? favoritesRes.data.favorites
-      : [];
+    // Without the server's list we cannot tell what is missing there. Saving replaces the whole list, so a
+    // backfill from local data could wipe it; leave the user unhydrated and let a later call retry.
+    if (!favoritesRes.success || !favoritesRes.data) return;
+
+    const remoteFavorites = favoritesRes.data.favorites;
     const legacyFollowedFavorites = preferencesRes.success && preferencesRes.data
       ? preferencesRes.data.followedMembers.map((name) => ({
           name,
@@ -168,7 +170,7 @@ export function addFavorite(member: { name: string; group: string; imageUrl: str
   persist(next);
 }
 
-export function replaceFavorites(members: { name: string; group: string; imageUrl: string }[]) {
+export function replaceFavorites(members: { name: string; group: string; imageUrl: string }[], options?: { syncRemote?: boolean }) {
   const current = $favorites.get();
   const auth = $auth.get();
   const currentMap = new Map(current.map((favorite) => [favorite.name, favorite]));
@@ -189,7 +191,7 @@ export function replaceFavorites(members: { name: string; group: string; imageUr
   });
 
   $favorites.set(normalized);
-  persist(normalized);
+  persist(normalized, options);
 }
 
 export function removeFavorite(name: string) {
